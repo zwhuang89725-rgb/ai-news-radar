@@ -86,6 +86,44 @@ optional adapters without changing the public default.
   publication when the maintainer explicitly sets `EMAIL_DIGEST_PUBLISH=1` and
   understands the site/repo privacy implications.
 
+## Deployment Ops — fork 网络限制
+
+GitHub 会以 `Workflows are not currently being run on this fork due to the scale
+of GitHub Actions usage. A repository maintainer can choose to re-enable these.`
+停掉 **fork 仓库的全部工作流**，Pages 的 `pages-build-deployment` 一起停。表现是
+站点照常打得开但数据冻结——从外面看像"正常但没数据"。
+
+排查判据（按顺序）：
+
+1. `workflow_dispatch` 返回 **HTTP 422** + 上述 message → 几乎就是这个原因，不是 token 问题。
+2. `GET /repos/{owner}/{repo}/actions/permissions` 仍返回 `enabled:true`，**别被误导**；`PUT` 它返回 200 也无效，平台没给这条开 API。
+3. 以 **fork 页面横幅**为准：打开 `https://github.com/{owner}/{repo}/actions`，未登录也能读到顶部那句提示。
+4. 自查时间线：`journalctl --user -u <trigger>.service | grep -m1 "disabled for this repository"` 能定位第一次被停的时刻。
+
+一次性解法（代价：fork 关系断掉，页面 URL 不变）：
+
+```bash
+gh repo rename <repo>-archive -R <owner>/<repo> --yes      # 旧 fork 改名存档
+gh repo create <owner>/<repo> --public --description "..."  # 新建同名、非 fork
+# 推送代码后重建 Pages（legacy 分支构建）
+gh api -X POST /repos/<owner>/<repo>/pages \
+  --input pages.json   # {"build_type":"legacy","source":{"branch":"master","path":"/"}}
+```
+
+推送坑（实测踩过）：
+
+- **浅克隆**（`.git/shallow` 存在）推到空仓库会稳定报
+  `remote: fatal: did not receive expected object <sha>` + `index-pack failed`，
+  换 `pack.useThin=false` 也没用；`git fetch --unshallow` 在此仓库上返回 0 但不生效。
+- 本机网络若传不了大包（HTTPS 克隆直接失败、SSH 大包中途断连），别再硬试：
+  `git checkout --orphan` 提一个当前快照 commit 推送即可，旧历史留在 archive 仓库。
+  验证快照无损：新旧 commit 的 `^{tree}` 哈希应完全相等。
+- 新仓库默认分支可能是 `main`，推完要 `PATCH /repos/{o}/{r} -f default_branch=master`。
+
+迁移后必须实测三件：`gh run list` 出现成功的 `workflow_dispatch` run；
+`data/latest-24h-all.json` 的 `generated_at` 是当天；生产触发脚本（外部 timer）
+用 `systemctl --user start <trigger>.service` 手动跑一次能看到 `HTTP 204`。
+
 ## Add Personal Sources
 
 When the user has installed or forked the project but does not know how to start,
