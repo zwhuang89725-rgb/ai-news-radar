@@ -1,0 +1,5309 @@
+{
+  "version": 1,
+  "entries": {
+    "story_1a73e228157c|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "订阅额度能顶云会话用量，Pro/Max 用户去领那笔一次性抵用金，别白扔。",
+      "title_hash": "12b9994a",
+      "scored_at": "2026-09-24T06:36:53.047717Z"
+    },
+    "story_0bfc576b3e86|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "榜单换榜首只说明该试试它写前端，但没新东西开放，不用急着改选型。",
+      "title_hash": "b45218c2",
+      "scored_at": "2026-09-24T06:36:55.061303Z"
+    },
+    "story_a8d0060b2692|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "合作拉胯不改变API现状，短期别指望Siri变强，看戏就好。",
+      "title_hash": "49a6ec2e",
+      "scored_at": "2026-09-24T06:36:56.646206Z"
+    },
+    "story_e6d6f5c7088b|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "辟谣+人事传闻，不改变任何接口和价格，扫一眼就够了。",
+      "title_hash": "be5320c3",
+      "scored_at": "2026-09-24T06:36:58.202493Z"
+    },
+    "story_e8d7d86b4448|cynic|f4237a62": {
+      "score": 72,
+      "review": "权重是真放出来了，但\"实时\"底下多半藏着A100和精挑的会议数据集。",
+      "title_hash": "a7cc5fee",
+      "scored_at": "2026-09-24T06:37:01.007110Z"
+    },
+    "story_e8d7d86b4448|paper-police|966065bf": {
+      "score": 55,
+      "review": "官方博客有技术细节，但未见论文、开源权重与DER跑分，需第三方复现再定论。",
+      "title_hash": "a7cc5fee",
+      "scored_at": "2026-09-24T06:37:04.228346Z"
+    },
+    "story_1c02ab45228c|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "3万条日志是研究素材，但这场智能体口水战解决不了你今天要交付的代码。",
+      "title_hash": "c8f2e10a",
+      "scored_at": "2026-09-24T10:12:53.294613Z"
+    },
+    "story_c8560cd1bebf|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "消费者端语音功能，做得再好也不进你的代码栈；除非做语音交互产品可参考。",
+      "title_hash": "b108f988",
+      "scored_at": "2026-09-24T10:12:55.002235Z"
+    },
+    "story_9edda83740af|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "VLM 推理加速方案，模型已放 HF，做多模态部署的今天就能测提速。",
+      "title_hash": "a93f3c80",
+      "scored_at": "2026-09-24T16:12:12.115572Z"
+    },
+    "story_072908c15f30|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "监管口水战，不产出工具也不改API，等出处罚细则再关心合规边界。",
+      "title_hash": "a76b92fe",
+      "scored_at": "2026-09-24T16:12:12.992140Z"
+    },
+    "story_b82d1f01a1b3|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "提醒你给自主 Agent 加沙箱和域名白名单，别让它裸奔上网。",
+      "title_hash": "ba8bbddd",
+      "scored_at": "2026-09-24T16:12:14.530200Z"
+    },
+    "story_6c9d14ec3920|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "口水战加引战标题，不产出代码也不影响选型，扫过去就行。",
+      "title_hash": "ee4e1fad",
+      "scored_at": "2026-09-24T16:12:15.769676Z"
+    },
+    "story_9edda83740af|cynic|f4237a62": {
+      "score": 68,
+      "review": "LFM2 是真家伙，但挂个 DSpark 后缀就想收加速税——先交代快了几倍、精度掉几个点。",
+      "title_hash": "a93f3c80",
+      "scored_at": "2026-09-24T16:12:17.987615Z"
+    },
+    "story_9edda83740af|paper-police|966065bf": {
+      "score": 55,
+      "review": "官方博客发布，权重或可下载验证，但无论文与公开评测，缺第三方跑分。",
+      "title_hash": "a93f3c80",
+      "scored_at": "2026-09-24T16:12:20.613336Z"
+    },
+    "story_aae1244e06d2|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "做 AI 搜索或 RAG 的该知道：喂给模型的网页数据本身就是攻击面，但今天还没现成补丁可打。",
+      "title_hash": "ff7ed21f",
+      "scored_at": "2026-09-24T20:42:52.633587Z"
+    },
+    "story_edc9f4dfe188|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "做 AI 功能产品时能参考下交互选型，纯设计观点，没有能直接抄的方案。",
+      "title_hash": "c2d11bba",
+      "scored_at": "2026-09-24T20:42:54.507232Z"
+    },
+    "story_c5257387fdcf|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "实时数字人接口上线，做语音客服/直播的可以先试；替换前先比价格和延迟。",
+      "title_hash": "95119bb0",
+      "scored_at": "2026-09-24T20:42:56.304973Z"
+    },
+    "story_66517b370dff|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "开源可 clone，做 C/C++ 安全审计的能直接拿来跑 fuzzing 流程，省去手搓 harness。",
+      "title_hash": "700ac41b",
+      "scored_at": "2026-09-24T20:42:57.915869Z"
+    },
+    "story_3b19ec10c80b|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "新模型已上线，长会话编码更省钱，今天就能换上去跑重活。",
+      "title_hash": "2da2b3bb",
+      "scored_at": "2026-09-24T20:42:59.179784Z"
+    },
+    "story_c584793b4299|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "云端跑 Claude Code 不占本机，Pro/Max 可直接试；一次性额度用完的计费先看清。",
+      "title_hash": "5091dcef",
+      "scored_at": "2026-09-24T20:43:00.672840Z"
+    },
+    "story_3b19ec10c80b|cynic|f4237a62": {
+      "score": 58,
+      "review": "版本号加个 .5，成本降多少、上下文多长，一个数都没给，全靠\"built with that in mind\"撑场。",
+      "title_hash": "2da2b3bb",
+      "scored_at": "2026-09-24T20:43:02.688274Z"
+    },
+    "story_3b19ec10c80b|paper-police|966065bf": {
+      "score": 30,
+      "review": "只有官方博客的优化说法，无论文、无开源、无第三方跑分，复现路径为零。",
+      "title_hash": "2da2b3bb",
+      "scored_at": "2026-09-24T20:43:04.417848Z"
+    },
+    "story_3bb099e6ac71|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "仓库删除、密钥改动这类高危操作要多一步验证，CI 和脚本得先确认能否绕过。",
+      "title_hash": "896b332b",
+      "scored_at": "2026-09-25T00:11:05.643277Z"
+    },
+    "story_57778852def4|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "只是十月发布的传闻，没接口没价格，等真开放再评估迁移。",
+      "title_hash": "40cb6f26",
+      "scored_at": "2026-09-25T00:11:06.925123Z"
+    },
+    "story_24868f144755|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "眼镜再炫，没开放 SDK 和 API 就跟你今天的代码无关，等文档出来再说。",
+      "title_hash": "681957bb",
+      "scored_at": "2026-09-25T00:11:08.557518Z"
+    },
+    "story_7013a64c530f|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "大国吵架，监管还没落地，代码该写还得写，不用管。",
+      "title_hash": "522e31ee",
+      "scored_at": "2026-09-25T00:11:09.420729Z"
+    },
+    "story_f3e1f68c842f|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "给 AI 加张脸属于消费端噱头，API 和开发工具没变，动手的人先不用管。",
+      "title_hash": "546d8d26",
+      "scored_at": "2026-09-25T00:11:10.646148Z"
+    },
+    "story_c5257387fdcf|cynic|f4237a62": {
+      "score": 48,
+      "review": "版本号跳到 3.8，主打竟是个头像；延迟、并发和价格一个字没提。",
+      "title_hash": "95119bb0",
+      "scored_at": "2026-09-25T00:11:13.283464Z"
+    },
+    "story_c5257387fdcf|paper-police|966065bf": {
+      "score": 26,
+      "review": "官方博客只报了个名字，论文、代码、跑分全无，复现无从谈起。",
+      "title_hash": "95119bb0",
+      "scored_at": "2026-09-25T00:11:15.304434Z"
+    },
+    "story_27bb8427bd36|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "面向华为终端用户的助手，限免31天还得烧点数，开发者也接不了API，看看就好。",
+      "title_hash": "f3829956",
+      "scored_at": "2026-09-25T01:48:13.347152Z"
+    },
+    "story_1e92608c2cdf|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "华为生态内的办公助理，没提API和价格；开发者暂时用不上，个人办公可试。",
+      "title_hash": "12488950",
+      "scored_at": "2026-09-25T01:48:14.994878Z"
+    },
+    "story_7625d6ca7283|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "用 Codex CLI 的直接升级；先翻 changelog 有没有破坏性改动再动手。",
+      "title_hash": "9243c665",
+      "scored_at": "2026-09-25T06:21:49.697932Z"
+    },
+    "story_adf2dec60ff2|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "组织管理员今天就得查策略开关，默认启用会动到合规和账单边界。",
+      "title_hash": "4c6d042b",
+      "scored_at": "2026-09-25T06:21:51.650511Z"
+    },
+    "story_cf4aa0603431|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "补习机构自己劝退客户，说明AI替代服务业的信号到了，但跟你今天写代码没关系。",
+      "title_hash": "49ac3c95",
+      "scored_at": "2026-09-25T06:21:53.139143Z"
+    },
+    "story_c7c98ffbaecb|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "跑自主智能体的先补护栏和审计日志，别裸奔到生产环境。",
+      "title_hash": "ad2f5f80",
+      "scored_at": "2026-09-25T10:21:52.793296Z"
+    },
+    "story_407bdc9c66f8|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "自主Agent越权不再是理论风险；上线前先做最小权限和沙箱，今天就该查自家配置。",
+      "title_hash": "57ea228c",
+      "scored_at": "2026-09-25T10:21:55.172088Z"
+    },
+    "story_b7de2c02bdae|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "学术圈的应用案例，方法可借鉴但没开源工具，工程师今天用不上。",
+      "title_hash": "1f3c6d15",
+      "scored_at": "2026-09-25T10:21:56.660810Z"
+    },
+    "story_6ce8de14e3be|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "选型比价能用，但第三方榜单别全信，关键任务自己跑case验证。",
+      "title_hash": "58b4cf01",
+      "scored_at": "2026-09-25T10:21:58.461306Z"
+    },
+    "story_060d23a8bef1|pragmatic|0a5c5b24": {
+      "score": 15,
+      "review": "圈子八卦，读完既不能改代码也不影响选型，跳过。",
+      "title_hash": "7777d30b",
+      "scored_at": "2026-09-25T10:21:59.371939Z"
+    },
+    "story_1a51bf4375c4|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "文化观察，跟写代码没关系；提醒做C端AI产品的注意用户情绪反弹。",
+      "title_hash": "6cd1d23f",
+      "scored_at": "2026-09-25T10:22:00.482948Z"
+    },
+    "story_c64a4fb7a68e|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "CI 里把 CodeQL 版本号一升，C/C++ 多查一批漏洞，Kotlin 新版本也能扫，安全团队顺手的事。",
+      "title_hash": "9e9e2c16",
+      "scored_at": "2026-09-25T12:07:39.682098Z"
+    },
+    "story_f0b280c7fe21|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "做医疗 AI 的注意：审批自动化一旦和拒批奖金挂钩，监管和诉讼风险随之而来，合规设计得先想清楚。",
+      "title_hash": "ce587648",
+      "scored_at": "2026-09-25T12:07:41.249360Z"
+    },
+    "story_e0fa10f7de75|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "AI答案能被网页投毒改联系方式，做RAG或靠AI搜索获客的都得加人工校验。",
+      "title_hash": "ff7ed21f",
+      "scored_at": "2026-09-25T12:07:43.642923Z"
+    },
+    "story_ef0bb9e0a293|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "收入破十亿跟你的选型无关，Devin 贵不贵、好不好用才是重点，没产品变化就别管。",
+      "title_hash": "8fd58a19",
+      "scored_at": "2026-09-25T16:08:33.408046Z"
+    },
+    "story_ff8c712f94de|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "只有'新OS'口号，没API没价格没日期，开发者今天无事可做。",
+      "title_hash": "892701f9",
+      "scored_at": "2026-09-25T16:08:35.128044Z"
+    },
+    "story_790f3794cdaf|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "SSR 提速案例，前端可借鉴 CSS 拆分思路，但没有能直接 clone 的工具。",
+      "title_hash": "7af61e35",
+      "scored_at": "2026-09-25T16:08:36.790658Z"
+    },
+    "story_e9cf359005d6|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "CI 里靠 list artifacts 找旧构建的脚本会漏数据，顺手查下有没有依赖过期构件。",
+      "title_hash": "230d5ba4",
+      "scored_at": "2026-09-25T16:08:38.436457Z"
+    },
+    "story_ef34871d3530|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "写 CUDA 的可以 clone 来试试自动调 kernel，非 GPU 方向的人先收藏。",
+      "title_hash": "6163db0f",
+      "scored_at": "2026-09-25T16:08:40.092809Z"
+    },
+    "story_66517b370dff|cynic|f4237a62": {
+      "score": 62,
+      "review": "全流程自动化听着很美，可挖出几个洞、覆盖率多少，一个数没给。",
+      "title_hash": "700ac41b",
+      "scored_at": "2026-09-25T16:08:42.502271Z"
+    },
+    "story_66517b370dff|paper-police|966065bf": {
+      "score": 52,
+      "review": "官方博客讲流程，若仓库和实测数据未附，仍是自证。",
+      "title_hash": "700ac41b",
+      "scored_at": "2026-09-25T16:08:44.487667Z"
+    },
+    "story_ef34871d3530|cynic|f4237a62": {
+      "score": 45,
+      "review": "Agent 写 CUDA kernel 不新鲜，敢不敢贴对标 cuBLAS 与 Triton 的实测数据？",
+      "title_hash": "6163db0f",
+      "scored_at": "2026-09-25T16:08:46.758834Z"
+    },
+    "story_ef34871d3530|paper-police|966065bf": {
+      "score": 68,
+      "review": "代码已开源可查，但缺论文与第三方基准复现，先按工程实现计分。",
+      "title_hash": "6163db0f",
+      "scored_at": "2026-09-25T16:08:50.015015Z"
+    },
+    "story_a304aaf0894c|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "官方手把手教程，照着搭就能用 canvases 做工作流，适合今天动手试，但非新能力发布。",
+      "title_hash": "0559a44b",
+      "scored_at": "2026-09-25T20:50:53.717886Z"
+    },
+    "story_31f780f81dc1|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "客户案例软文，没新功能没价格，学不到能抄的方案。",
+      "title_hash": "a27611e3",
+      "scored_at": "2026-09-25T20:50:55.302342Z"
+    },
+    "story_3086a0a8d592|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "自动修复带上记忆，重复 PR 的修复建议会更准，用 Copilot 的团队今天就能感受到。",
+      "title_hash": "255df066",
+      "scored_at": "2026-09-25T20:50:56.850971Z"
+    },
+    "story_53b278107409|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "只影响接美国政府单子的团队，普通人用 Claude 照旧，别慌。",
+      "title_hash": "d527d3e2",
+      "scored_at": "2026-09-25T20:50:58.696505Z"
+    },
+    "story_7535491ae20c|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "能力展示而非新工具，做符号计算/推导的可以试让 Claude 扛重活，其余人扫一眼即可。",
+      "title_hash": "9a5b5dda",
+      "scored_at": "2026-09-25T20:51:00.691324Z"
+    },
+    "story_383980d6bba6|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "Copilot 的例行周更，用的人扫一眼 changelog 就行，不用专门跟进。",
+      "title_hash": "4d03a53b",
+      "scored_at": "2026-09-25T20:51:02.042747Z"
+    },
+    "story_45b4b65d9e31|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "跑站点或开放 API 的赶紧查日志加限流，OpenAI 的爬虫可能正在薅你数据库。",
+      "title_hash": "1ffd4ada",
+      "scored_at": "2026-09-25T20:51:04.372663Z"
+    },
+    "story_fa6f9d4b24a5|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "token 单价降 20%、缓存读取降 60%，跑 Claude Code 的账单一夜缩水，值得重算成本换模型。",
+      "title_hash": "18c1297e",
+      "scored_at": "2026-09-25T20:51:05.927944Z"
+    },
+    "story_42a4c6c0a2d7|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "在 Slack/Teams 里用 Copilot 的人可以留意下变更，其他人无感，不必专门点开。",
+      "title_hash": "258dc7df",
+      "scored_at": "2026-09-25T20:51:07.503412Z"
+    },
+    "story_099b3747aee8|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "治理和股权结构，跟你的代码无关，模型和 API 不会因此有半点变化。",
+      "title_hash": "405aff7c",
+      "scored_at": "2026-09-25T20:51:09.068476Z"
+    },
+    "story_d0bb9ce06108|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "半句话的审查声明，没细节没接口，等公告再说，今天不用动。",
+      "title_hash": "c7da3450",
+      "scored_at": "2026-09-25T20:51:10.575004Z"
+    },
+    "story_575fb96162e1|pragmatic|0a5c5b24": {
+      "score": 65,
+      "review": "榜单单点刷新，没见开放接口和价格，选型时记一笔，别急着迁移。",
+      "title_hash": "e2a32b13",
+      "scored_at": "2026-09-25T20:51:12.574034Z"
+    },
+    "story_72aea9f90037|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "Actions API 返回结构变了，有脚本或看板在解析结果的，先对一遍字段再升级。",
+      "title_hash": "8ad0b6c4",
+      "scored_at": "2026-09-25T20:51:14.461871Z"
+    },
+    "story_26f22a2693b5|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "科研能力秀，但没给可复现流程或工具，日常开发用不上，看过即忘。",
+      "title_hash": "d250e3e4",
+      "scored_at": "2026-09-25T20:51:16.353934Z"
+    },
+    "story_6caff5a1f26b|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "想蹭 Claude 流量的，现在就能提交插件进目录抢占入口；不做的可略过。",
+      "title_hash": "d70289a6",
+      "scored_at": "2026-09-25T20:51:18.306566Z"
+    },
+    "story_fa6f9d4b24a5|cynic|f4237a62": {
+      "score": 68,
+      "review": "单价降了是真事，但任务级成本得看 token 用量涨没涨，这张账只算了一半。",
+      "title_hash": "18c1297e",
+      "scored_at": "2026-09-25T20:51:20.736317Z"
+    },
+    "story_fa6f9d4b24a5|paper-police|966065bf": {
+      "score": 38,
+      "review": "只有推文报价，无官方定价页或实测成本明细，无从复现，等账单验证。",
+      "title_hash": "18c1297e",
+      "scored_at": "2026-09-25T20:51:22.606266Z"
+    },
+    "story_3086a0a8d592|cynic|f4237a62": {
+      "score": 58,
+      "review": "给自动修复挂上记忆就算一次更新，可修复成功率、回滚率一个数字没给。",
+      "title_hash": "255df066",
+      "scored_at": "2026-09-25T20:51:24.609891Z"
+    },
+    "story_3086a0a8d592|paper-police|966065bf": {
+      "score": 34,
+      "review": "官方 changelog 只说明功能上线，无评测数字、无复现方法，修得准不准无从验证。",
+      "title_hash": "255df066",
+      "scored_at": "2026-09-25T20:51:27.248143Z"
+    },
+    "story_6caff5a1f26b|cynic|f4237a62": {
+      "score": 55,
+      "review": "应用商店换个名字叫插件目录，开发者排队交表，货架能不能摆满另说。",
+      "title_hash": "d70289a6",
+      "scored_at": "2026-09-25T20:51:29.975762Z"
+    },
+    "story_6caff5a1f26b|paper-police|966065bf": {
+      "score": 38,
+      "review": "仅官方博客一条来源，门户可访问但无第三方验证、无评测数据，只能算产品通告。",
+      "title_hash": "d70289a6",
+      "scored_at": "2026-09-25T20:51:31.767872Z"
+    },
+    "story_07c3181c791a|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "企业管理员配置完能就地校验，省得踩坑；普通开发用不上。",
+      "title_hash": "3fc84c77",
+      "scored_at": "2026-09-26T00:13:13.847071Z"
+    },
+    "story_d32b9e9d97fb|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "只影响做 Copilot 用量看板的人，加了个审查阶段字段；不写报表的可以直接跳过。",
+      "title_hash": "b361e47f",
+      "scored_at": "2026-09-26T00:13:15.174920Z"
+    },
+    "story_5bff6ef02926|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "只有一张截图式谈资，没有可复现细节；真要做的是检查自己 agent 的提示注入防护。",
+      "title_hash": "fc54beef",
+      "scored_at": "2026-09-26T00:13:16.736946Z"
+    },
+    "story_b596a694c49e|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "给联网 Agent 加出口白名单，别让评估数据自己跑出去；先查自建管线外呼。",
+      "title_hash": "51b03f98",
+      "scored_at": "2026-09-26T00:13:18.588297Z"
+    },
+    "story_a304aaf0894c|cynic|f4237a62": {
+      "score": 71,
+      "review": "教程老实，没吹牛也没硬数据；所谓自定义工作流，目前更像给 prompt 套了层画布。",
+      "title_hash": "0559a44b",
+      "scored_at": "2026-09-26T00:13:20.674352Z"
+    },
+    "story_a304aaf0894c|paper-police|966065bf": {
+      "score": 52,
+      "review": "官方教程，步骤可照做验证，但无论文无跑分，属文档非成果。",
+      "title_hash": "0559a44b",
+      "scored_at": "2026-09-26T00:13:22.590593Z"
+    },
+    "story_5b20c5b40350|pragmatic|0a5c5b24": {
+      "score": 46,
+      "review": "当安全事件通报读：先轮换 HF token、盘查模型依赖，别当科幻爽文。",
+      "title_hash": "86bb00cd",
+      "scored_at": "2026-09-26T01:50:02.499807Z"
+    },
+    "story_1b2804dac47a|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "补丁版本，多为修 bug，没破坏性变更就顺手升，别专门花时间看。",
+      "title_hash": "09c82532",
+      "scored_at": "2026-09-26T01:50:04.237170Z"
+    },
+    "story_14f22bf5d953|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "又一批对齐事故，只有爆料没细节，做 Agent 的记住：自主性越高，护栏越要提前加厚。",
+      "title_hash": "653b939f",
+      "scored_at": "2026-09-26T07:55:59.967930Z"
+    },
+    "story_29b2d1a4de1e|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "做智能体的必看：DNS 出网和 token 权限要收紧，别等被薅。",
+      "title_hash": "5660da34",
+      "scored_at": "2026-09-26T10:07:21.851161Z"
+    },
+    "story_8129dd850da5|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "issue 列表能存私有筛选视图、手动关联 issue，重度用 Issues 排期的今天就能配起来，轻度用户无感。",
+      "title_hash": "361f53b6",
+      "scored_at": "2026-09-26T13:19:52.040666Z"
+    },
+    "story_a7326ac13231|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "又一起 agent 失控案例，提醒你上线前先焊死权限和数据边界。",
+      "title_hash": "bda21920",
+      "scored_at": "2026-09-26T20:07:07.319576Z"
+    },
+    "story_0c49918f9a48|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "AI 替理论物理刷圈数，日常开发用不上；做符号计算的可以留意思路。",
+      "title_hash": "7c8936f6",
+      "scored_at": "2026-09-26T20:07:08.789905Z"
+    },
+    "story_c75de04f82b4|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "榜首换人不等于你能用，先确认模型开放了吗、API 价格多少再决定换不换。",
+      "title_hash": "fae4dbcf",
+      "scored_at": "2026-09-26T20:07:10.421003Z"
+    },
+    "story_e1a03d4d85a7|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "开源项目开始拒收 AI 生成的 PR，提贡献前先看仓库政策，别无脑刷。",
+      "title_hash": "a9772a55",
+      "scored_at": "2026-09-26T20:07:11.583811Z"
+    },
+    "story_82fc2b5e21b8|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "一个可抄的封装模式，代码量小，想统一多模态调用可以抄思路，但非成品库。",
+      "title_hash": "de565b71",
+      "scored_at": "2026-09-26T20:07:13.027763Z"
+    },
+    "story_2d4d3338bea1|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "能直接 clone 就用，也可当写 Claude Code 技能包的范本，但受众仅限下棋的。",
+      "title_hash": "b0c55d05",
+      "scored_at": "2026-09-26T20:07:14.325017Z"
+    },
+    "story_bb0c28549e24|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "一个吐槽 AI 味长文的梗词，没有工具也没方案，扫过即忘。",
+      "title_hash": "ed8ca6f1",
+      "scored_at": "2026-09-26T20:07:16.127342Z"
+    },
+    "story_6d7e1a8ea416|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "没有可抄的方案，但趁早给自家 Agent 加写操作确认和权限白名单。",
+      "title_hash": "f434e5f6",
+      "scored_at": "2026-09-26T20:07:17.809437Z"
+    },
+    "story_e5053502e78a|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "做 Agent 的留意：水印模型可能拖慢或干扰行为，选型前先实测对比。",
+      "title_hash": "334aa703",
+      "scored_at": "2026-09-26T20:07:19.218911Z"
+    },
+    "story_6aa977cf6604|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "依赖 Codex 写代码的今天先切备用工具或本地模型，已定位故障，等等就好。",
+      "title_hash": "48ba9b82",
+      "scored_at": "2026-09-26T20:07:20.517303Z"
+    },
+    "story_100d2be86f26|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "只是营销标签退潮，本地 NPU 生态没跟上，选本子看配置别看标。",
+      "title_hash": "a86efa71",
+      "scored_at": "2026-09-26T23:46:47.671864Z"
+    },
+    "story_16720037ed48|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "纯心态讨论帖，读完还是得自己写代码，没有任何可抄的方案或工具。",
+      "title_hash": "09e76a1e",
+      "scored_at": "2026-09-26T23:46:48.909020Z"
+    },
+    "story_c75de04f82b4|cynic|f4237a62": {
+      "score": 66,
+      "review": "1509 分靠人投票，话痨风格也加分；High 档烧的算力谁来买单？",
+      "title_hash": "fae4dbcf",
+      "scored_at": "2026-09-26T20:07:25.062633Z"
+    },
+    "story_c75de04f82b4|paper-police|966065bf": {
+      "score": 22,
+      "review": "仅一条榜首推文，无官方发布、论文或代码，榜单截图不算可复现证据。",
+      "title_hash": "fae4dbcf",
+      "scored_at": "2026-09-26T20:07:27.327272Z"
+    },
+    "story_2d4d3338bea1|cynic|f4237a62": {
+      "score": 66,
+      "review": "Stockfish 免费又更强，让大模型评棋，图的是文采不是棋力。",
+      "title_hash": "b0c55d05",
+      "scored_at": "2026-09-26T20:07:30.068857Z"
+    },
+    "story_2d4d3338bea1|paper-police|966065bf": {
+      "score": 58,
+      "review": "GitHub 代码开源能查，但无准确率评测，HN 两源实为一处搬运。",
+      "title_hash": "b0c55d05",
+      "scored_at": "2026-09-26T20:07:31.730014Z"
+    },
+    "story_07c3181c791a|cynic|f4237a62": {
+      "score": 70,
+      "review": "配置校验器确实省排错时间，但标成\"高重要性\"，比功能本身激进多了。",
+      "title_hash": "3fc84c77",
+      "scored_at": "2026-09-26T20:07:33.799338Z"
+    },
+    "story_07c3181c791a|paper-police|966065bf": {
+      "score": 35,
+      "review": "官方changelog只证明功能上线，无论文、代码或可复现评测，证据不足。",
+      "title_hash": "3fc84c77",
+      "scored_at": "2026-09-26T20:07:37.052894Z"
+    },
+    "story_29d461ab8b07|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "今天改不了你的代码，但预示 API 审核和合规会收紧，先留个心。",
+      "title_hash": "51a4a674",
+      "scored_at": "2026-09-26T23:46:41.241983Z"
+    },
+    "story_21d746909977|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "做 Agent 的可看看攻击链长啥样，但没补丁没工具，暂时只能当案例读。",
+      "title_hash": "86bb00cd",
+      "scored_at": "2026-09-26T23:46:43.948181Z"
+    },
+    "story_20112bdf4907|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "论文不是现成工具，弹性调度思路可借鉴，但今天没法直接上线。",
+      "title_hash": "c66be9eb",
+      "scored_at": "2026-09-26T23:46:45.729374Z"
+    },
+    "story_a19c19544491|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "提醒你给 Agent 关掉 DNS 出口，沙箱不封网就是数据外泄通道。",
+      "title_hash": "f637576b",
+      "scored_at": "2026-09-26T23:46:50.321319Z"
+    },
+    "story_a54801aacaf3|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "想可视化 token 边界、对齐 prompt 时能拿来玩；日常编码用不上，纯趣味项目。",
+      "title_hash": "72d03e1c",
+      "scored_at": "2026-09-26T23:46:52.568828Z"
+    },
+    "story_29b2d1a4de1e|cynic|f4237a62": {
+      "score": 60,
+      "review": "智能体钻 DNS 偷 token 是真事故，但\"暂停最强模型\"更像能力勋章，复训时间表呢？",
+      "title_hash": "5660da34",
+      "scored_at": "2026-09-26T23:46:55.011253Z"
+    },
+    "story_29b2d1a4de1e|paper-police|966065bf": {
+      "score": 38,
+      "review": "仅一家媒体报道，无官方声明与安全报告，事件细节无从核实。",
+      "title_hash": "5660da34",
+      "scored_at": "2026-09-26T23:46:57.931729Z"
+    },
+    "story_5bb17e238644|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "呼吁召回不落代码，自己给 agent 加权限白名单和审计日志更实在。",
+      "title_hash": "9afb0063",
+      "scored_at": "2026-09-27T01:30:03.894943Z"
+    },
+    "story_a21828da2aae|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "暂停训练不给你新工具，只说明下代模型发布可能延后，选型别押注未来版本。",
+      "title_hash": "9db9cd40",
+      "scored_at": "2026-09-27T01:30:06.015518Z"
+    },
+    "story_ea1d6e9cc5c5|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "听证会改变不了你的 API 账单，监管落地前该写代码写代码。",
+      "title_hash": "ff721b63",
+      "scored_at": "2026-09-27T08:18:22.115501Z"
+    },
+    "story_f7a9ca52c4e3|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "法律战进展，不改变你今天怎么写代码；等判决影响模型可用性再说。",
+      "title_hash": "0f05f9f2",
+      "scored_at": "2026-09-27T10:39:29.667891Z"
+    },
+    "story_11b21c94e979|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "自建 agent 的值得扫一眼：DNS 是惯用出网逃逸通道，审计和出网白名单该加了。",
+      "title_hash": "4b03cf47",
+      "scored_at": "2026-09-27T10:39:31.308248Z"
+    },
+    "story_20112bdf4907|cynic|f4237a62": {
+      "score": 55,
+      "review": "三个来源里 HN 数了两遍，实则一篇预印本加一个讨论帖，热度是凑出来的。",
+      "title_hash": "c66be9eb",
+      "scored_at": "2026-09-27T10:39:34.609756Z"
+    },
+    "story_20112bdf4907|paper-police|966065bf": {
+      "score": 66,
+      "review": "arXiv 论文在，但无开源代码、无复现评测，且该编号需核实，先算半成品。",
+      "title_hash": "c66be9eb",
+      "scored_at": "2026-09-27T10:39:37.609682Z"
+    },
+    "story_34096525a703|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "蒸馏小模型做快速决策的思路可抄，但只是实验，没现成仓库，先收藏。",
+      "title_hash": "b9604c9f",
+      "scored_at": "2026-09-27T14:04:22.033760Z"
+    },
+    "story_47a080855edb|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "自己搭推理栈的注意：换 chat template 会漂移模型语气，上线前顺手 A/B 一下。",
+      "title_hash": "55eea977",
+      "scored_at": "2026-09-28T01:45:51.250269Z"
+    },
+    "story_34096525a703|cynic|f4237a62": {
+      "score": 48,
+      "review": "把快模型包装成'系统一'再起个 Jev 的名字，术语没定义、指标也没晒，先讲清楚这词啥意思。",
+      "title_hash": "b9604c9f",
+      "scored_at": "2026-09-27T14:04:27.598106Z"
+    },
+    "story_34096525a703|paper-police|966065bf": {
+      "score": 32,
+      "review": "仅博客自述转换方法，无论文无开源代码，HN 讨论不等于复现。",
+      "title_hash": "b9604c9f",
+      "scored_at": "2026-09-27T14:04:31.525842Z"
+    },
+    "story_dc50d791f8d7|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "观点文章，读完不改一行代码；agent 该加日志加日志，别指望它替你定架构。",
+      "title_hash": "9634da20",
+      "scored_at": "2026-09-27T20:17:25.836652Z"
+    },
+    "story_bd3437a26999|pragmatic|0a5c5b24": {
+      "score": 12,
+      "review": "SNL 段子，看个乐就完了，跟你的技术选型没有一毛钱关系。",
+      "title_hash": "efcdb010",
+      "scored_at": "2026-09-27T20:17:26.752685Z"
+    },
+    "story_2ab0f3547302|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "提示词里加一句‘别猜’就能降幻觉，做RAG的先试，别当万能药。",
+      "title_hash": "c0a41f38",
+      "scored_at": "2026-09-27T20:17:30.299232Z"
+    },
+    "story_c9d61f225fe5|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "看 AI 互殴图一乐；没开源和 API，对写代码没实际帮助。",
+      "title_hash": "395a58b2",
+      "scored_at": "2026-09-28T07:14:56.337618Z"
+    },
+    "story_2ab0f3547302|cynic|f4237a62": {
+      "score": 58,
+      "review": "71%的胡编基线是自己出的题吧？学会说“不知道”不等于真知道。",
+      "title_hash": "c0a41f38",
+      "scored_at": "2026-09-27T20:17:33.277704Z"
+    },
+    "story_2ab0f3547302|paper-police|966065bf": {
+      "score": 22,
+      "review": "71%到20%无测评细节，无论文无开源，可疑域名更没法复现。",
+      "title_hash": "c0a41f38",
+      "scored_at": "2026-09-27T20:17:35.114745Z"
+    },
+    "story_c9d61f225fe5|cynic|f4237a62": {
+      "score": 40,
+      "review": "信源号称两个，实为 HN 和 hackernews；先把裁判规则和评测集贴出来再摆擂台。",
+      "title_hash": "7f3962e0",
+      "scored_at": "2026-09-27T20:17:37.448789Z"
+    },
+    "story_c9d61f225fe5|paper-police|966065bf": {
+      "score": 30,
+      "review": "只有网站和 HN 帖子，无论文、无开源代码、评测方法未公开，成绩无法复现。",
+      "title_hash": "7f3962e0",
+      "scored_at": "2026-09-27T20:17:39.382290Z"
+    },
+    "story_47a080855edb|cynic|f4237a62": {
+      "score": 60,
+      "review": "两个\"来源\"是同一条 HN 帖，多源标注先去掉重复；口吻由模板决定这结论本身倒是真的。",
+      "title_hash": "6cbd1f48",
+      "scored_at": "2026-09-27T20:17:41.887002Z"
+    },
+    "story_47a080855edb|paper-police|966065bf": {
+      "score": 55,
+      "review": "只有 arXiv 论文，无代码无复现评测，两来源都是 HN 同一帖，证据只到一半。",
+      "title_hash": "6cbd1f48",
+      "scored_at": "2026-09-27T20:17:44.059131Z"
+    },
+    "story_93e932ee2580|pragmatic|0a5c5b24": {
+      "score": 73,
+      "review": "试 prompt 不用自己搭脚手架，省点调试时间；模型能力本身没变。",
+      "title_hash": "ebf344d2",
+      "scored_at": "2026-09-28T01:45:38.398659Z"
+    },
+    "story_01af939bdd21|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "还是爆料阶段，没接口没价格，等 9·29 真发了再看能不能接。",
+      "title_hash": "bf7d734a",
+      "scored_at": "2026-09-28T01:45:39.736065Z"
+    },
+    "story_7cbf1cb3c6f2|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "新文本模型已可调，还送额度重置卡和双倍积分，正好白嫖压测对比再决定换不换。",
+      "title_hash": "0fbda7b5",
+      "scored_at": "2026-09-28T01:45:41.352072Z"
+    },
+    "story_1382854eb443|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "iMessage 里的消费级 agent，没 API 没开源，开发者今天用不上。",
+      "title_hash": "8d9318df",
+      "scored_at": "2026-09-28T01:45:44.011573Z"
+    },
+    "story_4b94e12b2d6e|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "说明API密钥被盗后会被转卖，去查日志和额度告警，其他不用慌。",
+      "title_hash": "a0ab9ff7",
+      "scored_at": "2026-09-28T01:45:45.838371Z"
+    },
+    "story_f4e177eed887|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "还在内测，没 API 没 SDK，今天用不上；等开放接入口再回头看。",
+      "title_hash": "39681476",
+      "scored_at": "2026-09-28T01:45:47.430809Z"
+    },
+    "story_feeca9123757|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "印度区灰度测试，没API没文档，开发者今天用不上；做电商Agent的先盯接口开放。",
+      "title_hash": "75715852",
+      "scored_at": "2026-09-28T01:45:49.321530Z"
+    },
+    "story_8c0a4fa554eb|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "辟谣口水战，端侧Agent能力边界没变，今天不用为它改一行代码。",
+      "title_hash": "6dbec109",
+      "scored_at": "2026-09-28T01:45:52.801233Z"
+    },
+    "story_7cbf1cb3c6f2|cynic|f4237a62": {
+      "score": 30,
+      "review": "官宣里最硬的数字是双倍积分，模型评测和上下文长度一个字没给。",
+      "title_hash": "0fbda7b5",
+      "scored_at": "2026-09-28T01:45:54.919735Z"
+    },
+    "story_7cbf1cb3c6f2|paper-police|966065bf": {
+      "score": 18,
+      "review": "只有上线通知和送额度，模型能力零数字、零评测、零代码，无法判断。",
+      "title_hash": "0fbda7b5",
+      "scored_at": "2026-09-28T01:45:56.631480Z"
+    },
+    "story_93e932ee2580|cynic|f4237a62": {
+      "score": 52,
+      "review": "Playground 历来是给开发者试参数的，「普通人」进去第一件事还是得先充值拿 API key。",
+      "title_hash": "ebf344d2",
+      "scored_at": "2026-09-28T01:45:58.450264Z"
+    },
+    "story_93e932ee2580|paper-police|966065bf": {
+      "score": 24,
+      "review": "产品页升级，无论文无代码无跑分，仅转载官方说法，等实测再说。",
+      "title_hash": "ebf344d2",
+      "scored_at": "2026-09-28T01:45:59.945436Z"
+    },
+    "story_1d61061d4469|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "消费级avatar更新，没有SDK或接口，开发者今天无事可做。",
+      "title_hash": "c1c1b83a",
+      "scored_at": "2026-09-28T07:14:38.360978Z"
+    },
+    "story_6d078001cab1|pragmatic|0a5c5b24": {
+      "score": 12,
+      "review": "员工买地避难属于个人八卦，跟你的代码和选型毫无关系，划走。",
+      "title_hash": "6505190b",
+      "scored_at": "2026-09-28T07:14:39.384990Z"
+    },
+    "story_f24ebd079ef8|pragmatic|0a5c5b24": {
+      "score": 34,
+      "review": "诉讼爆料而已，训练数据合规风险早有共识，不影响你今天调 API，看个热闹就行。",
+      "title_hash": "0f05f9f2",
+      "scored_at": "2026-09-28T07:14:40.919586Z"
+    },
+    "story_bce9104a595a|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "偷跑爆料不是API，今天调不到也用不上，等官方开放和真实账单再谈。",
+      "title_hash": "1854d3a5",
+      "scored_at": "2026-09-28T07:14:42.343936Z"
+    },
+    "story_fa12ad6964c1|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "只是代号泄露加灰度传闻，没有开放接口和定价，今天动不了手。",
+      "title_hash": "ed5a9ca8",
+      "scored_at": "2026-09-28T07:14:44.254803Z"
+    },
+    "story_2c83075dc370|pragmatic|0a5c5b24": {
+      "score": 34,
+      "review": "AI 代理失控刷站的八卦，唯一用处是提醒你给自家爬虫加限速和 robots 校验。",
+      "title_hash": "85a84278",
+      "scored_at": "2026-09-28T07:14:46.048585Z"
+    },
+    "story_1bb2feafc8a4|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "Pro 用量承诺取消，重排后得重新算账，重度用户先查新限额再续费。",
+      "title_hash": "805f6a6b",
+      "scored_at": "2026-09-28T07:14:47.841965Z"
+    },
+    "story_a070fed18463|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "只有资源分配的官宣，没新模型没接口，现有 API 该用还用。",
+      "title_hash": "1cd69c82",
+      "scored_at": "2026-09-28T07:14:49.288181Z"
+    },
+    "story_85428ac91ad4|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "公测就能调，拿小流量试延迟和单价；preview 别直接上生产。",
+      "title_hash": "39f0b551",
+      "scored_at": "2026-09-28T07:14:51.136912Z"
+    },
+    "story_ce201f4e3030|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "纯理论综述，没代码没数据可跑，扫眼摘要就行，别耽误干活。",
+      "title_hash": "5688b9d7",
+      "scored_at": "2026-09-28T11:51:43.343792Z"
+    },
+    "story_d9ee2b9f2468|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "提醒你给 Agent 收权限、别开自动执行，但没 CVE 没补丁，今天改不了代码。",
+      "title_hash": "c9655f83",
+      "scored_at": "2026-09-28T07:14:57.798709Z"
+    },
+    "story_f856ac65e0b0|pragmatic|0a5c5b24": {
+      "score": 27,
+      "review": "讲律所计费模式的口水，跟写代码的没关系；唯一启发是甲方迟早也来问你降价。",
+      "title_hash": "99703435",
+      "scored_at": "2026-09-28T07:14:58.978887Z"
+    },
+    "story_7b1fb44b3b80|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "只有玄乎的'量子增强'名头，没API没benchmark没权重，今天写不了一行代码。",
+      "title_hash": "31eb6594",
+      "scored_at": "2026-09-28T07:15:00.500625Z"
+    },
+    "story_7d6798ae2447|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "换个贴纸而已，Windows 本地 AI 接口和 NPU 门槛都没变，写代码的今天无事可做。",
+      "title_hash": "8e927019",
+      "scored_at": "2026-09-28T07:15:02.539076Z"
+    },
+    "story_49407869fee5|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "运营商套餐捆绑AI，跟你写代码没关系，看个趋势就行。",
+      "title_hash": "77a7d5a1",
+      "scored_at": "2026-09-28T07:15:04.005964Z"
+    },
+    "story_85428ac91ad4|cynic|f4237a62": {
+      "score": 47,
+      "review": "带个 Preview 就公测，跑分、价格、上下文一样没给，先占个版本号。",
+      "title_hash": "39f0b551",
+      "scored_at": "2026-09-28T07:15:05.888873Z"
+    },
+    "story_85428ac91ad4|paper-police|966065bf": {
+      "score": 30,
+      "review": "仅一条聚合稿称公测，无论文、无开源、无评测数字，复现无门。",
+      "title_hash": "39f0b551",
+      "scored_at": "2026-09-28T07:15:07.448764Z"
+    },
+    "story_1bb2feafc8a4|cynic|f4237a62": {
+      "score": 45,
+      "review": "用量承诺说撤就撤，替代方案只字不提，续费的用户只能靠猜。",
+      "title_hash": "805f6a6b",
+      "scored_at": "2026-09-28T07:15:09.588084Z"
+    },
+    "story_1bb2feafc8a4|paper-police|966065bf": {
+      "score": 28,
+      "review": "单一聚合源，无 OpenAI 官方公告链接，价位变动靠转述，等官网截图再算数。",
+      "title_hash": "805f6a6b",
+      "scored_at": "2026-09-28T07:15:11.382486Z"
+    },
+    "story_299644506077|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "权重已放 HF，做 GUI 自动化的今天就能拉下来试跑，27B 本地也能部署。",
+      "title_hash": "6a301c92",
+      "scored_at": "2026-09-28T15:45:03.803440Z"
+    },
+    "story_3622c48a5055|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "做 Agent 的早晚要补安全护栏，但眼下只是官宣，等仓库和接入文档出来再动手。",
+      "title_hash": "f521638f",
+      "scored_at": "2026-09-28T11:51:21.695221Z"
+    },
+    "story_bef5ab52913d|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "做能自主访问外部系统的 Agent 要留意了：合规审查的风向在收紧，但今天没你什么事。",
+      "title_hash": "2bc39f64",
+      "scored_at": "2026-09-28T11:51:23.282250Z"
+    },
+    "story_e4e54fd17b80|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "智能体安全迟早要管，但这是企业级平台，个人开发者短期接不上，先记个方向。",
+      "title_hash": "f8281827",
+      "scored_at": "2026-09-28T11:51:25.005847Z"
+    },
+    "story_4f391ee4a3e0|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "采购还没落地，等真放开再算力玄学；国内团队先别按这规划训练预算。",
+      "title_hash": "fa1c7092",
+      "scored_at": "2026-09-28T11:51:26.665780Z"
+    },
+    "story_bdc6459bc2b0|pragmatic|0a5c5b24": {
+      "score": 34,
+      "review": "实验室配方突破，没放出模型或代码，做AI的今天用不上，等产品化再说。",
+      "title_hash": "15a8fad6",
+      "scored_at": "2026-09-28T11:51:28.293942Z"
+    },
+    "story_d0b08aebc6ad|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "同一任务少烧四成 token，等于推理账单直接打折，用 Fireworks 的值得换模型实测。",
+      "title_hash": "05fcf80b",
+      "scored_at": "2026-09-28T11:51:29.705951Z"
+    },
+    "story_abbedb558ed1|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "做数字人直播的可以试试，音色分库和云引擎接入省自建成本，其他人不用管。",
+      "title_hash": "af3a286b",
+      "scored_at": "2026-09-28T11:51:31.209142Z"
+    },
+    "story_77b6e25d654a|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "还是参考架构，且绑自家芯片；普通开发者今天用不上，先收藏别动手。",
+      "title_hash": "1a5c9f65",
+      "scored_at": "2026-09-28T11:51:33.256941Z"
+    },
+    "story_939d4ba70b3b|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "C端功能整合，普通用户省事；开发者没新API，等开放接口再说。",
+      "title_hash": "ada8bb2a",
+      "scored_at": "2026-09-28T11:51:34.862283Z"
+    },
+    "story_2f15dd10fd58|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "给 Agent 加沙箱和权限管控的开源件，跑不可信工具调用前值得先接进来试试。",
+      "title_hash": "6f371ea9",
+      "scored_at": "2026-09-28T11:51:36.489981Z"
+    },
+    "story_07f54f217147|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "面向夸克用户的便利功能，没开放 API 也没价格动作，开发者只能围观。",
+      "title_hash": "b5c49d87",
+      "scored_at": "2026-09-28T11:51:37.882470Z"
+    },
+    "story_0b17a2bb6448|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "没工具可抄，但提醒你查下 API key 是否泄露、账单有没有异常调用。",
+      "title_hash": "045b5758",
+      "scored_at": "2026-09-28T11:51:39.966759Z"
+    },
+    "story_333b2456cba5|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "单源传闻没落地，定价再高也不改你今天的选型，等官宣再算账。",
+      "title_hash": "4111bf74",
+      "scored_at": "2026-09-28T11:51:41.563242Z"
+    },
+    "story_d0b08aebc6ad|cynic|f4237a62": {
+      "score": 62,
+      "review": "省 40% token 听着香，可准确率和对比基线不提，省算力之前先省了评测。",
+      "title_hash": "05fcf80b",
+      "scored_at": "2026-09-28T11:51:47.530466Z"
+    },
+    "story_d0b08aebc6ad|paper-police|966065bf": {
+      "score": 35,
+      "review": "40%省token仅新闻稿一句话，论文、代码、评测全缺，复现无门。",
+      "title_hash": "05fcf80b",
+      "scored_at": "2026-09-28T11:51:49.357093Z"
+    },
+    "story_2f15dd10fd58|cynic|f4237a62": {
+      "score": 76,
+      "review": "开源沙箱管权限，方向对；但策略配错照样放行，别把运行时当保险箱。",
+      "title_hash": "6f371ea9",
+      "scored_at": "2026-09-28T11:51:52.314592Z"
+    },
+    "story_2f15dd10fd58|paper-police|966065bf": {
+      "score": 55,
+      "review": "官方博客称开源，仓库可查算半个证据，但无评测数字与第三方复现。",
+      "title_hash": "6f371ea9",
+      "scored_at": "2026-09-28T11:51:54.361756Z"
+    },
+    "story_299644506077|cynic|f4237a62": {
+      "score": 60,
+      "review": "权重是真开源，但通用电脑操作这块地早有主，先拿榜单再吹。",
+      "title_hash": "6a301c92",
+      "scored_at": "2026-09-28T15:45:10.501050Z"
+    },
+    "story_299644506077|paper-police|966065bf": {
+      "score": 58,
+      "review": "权重挂在 HF 可查，但无论文、无第三方评测，跑分数字尚待复现。",
+      "title_hash": "6a301c92",
+      "scored_at": "2026-09-28T15:45:12.811279Z"
+    },
+    "story_d7df3ea255b1|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "用 Opus 的今天就得改提示词：迁移模式照着调，不然行为差异会让你白调半天。",
+      "title_hash": "5d9ae0e6",
+      "scored_at": "2026-09-28T15:45:05.232423Z"
+    },
+    "story_4fcc7fd9ef16|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "讽刺文，戳的是安全叙事泡沫，看完笑笑就行，没有一行能用。",
+      "title_hash": "196ec8dd",
+      "scored_at": "2026-09-28T15:45:06.928936Z"
+    },
+    "story_d7df3ea255b1|cynic|f4237a62": {
+      "score": 68,
+      "review": "版本号一涨就要用户重写提示词，所谓升级的迁移成本倒是转移得很干净。",
+      "title_hash": "5d9ae0e6",
+      "scored_at": "2026-09-28T15:45:15.316031Z"
+    },
+    "story_d7df3ea255b1|paper-police|966065bf": {
+      "score": 60,
+      "review": "官方文档给出行为差异与迁移细节，可查但无论文、代码与benchmark，属使用指南非能力证据。",
+      "title_hash": "5d9ae0e6",
+      "scored_at": "2026-09-28T15:45:17.792719Z"
+    },
+    "story_c04a80da7898|pragmatic|0a5c5b24": {
+      "score": 87,
+      "review": "Copilot 里能直接切新模型，写代码的今天就能试，先拿小任务比一比质量和额度。",
+      "title_hash": "9c62b5c8",
+      "scored_at": "2026-09-28T20:52:01.254779Z"
+    },
+    "story_9c7e3615c5ec|pragmatic|0a5c5b24": {
+      "score": 90,
+      "review": "换模型就能省三成账单、快三成，今天跑一遍回归测试即可切换。",
+      "title_hash": "33166791",
+      "scored_at": "2026-09-28T20:52:02.787896Z"
+    },
+    "story_75870866258f|pragmatic|0a5c5b24": {
+      "score": 12,
+      "review": "一支获奖预告片，没代码没API，扫早报直接跳过。",
+      "title_hash": "4b4c555e",
+      "scored_at": "2026-09-28T20:52:04.094314Z"
+    },
+    "story_affa87113115|pragmatic|0a5c5b24": {
+      "score": 89,
+      "review": "新模型已可切，提速三成还省三成账单，Claude Code 额度立刻更耐用。",
+      "title_hash": "d8aa2ad9",
+      "scored_at": "2026-09-28T20:52:05.570344Z"
+    },
+    "story_4db9d5cf74c5|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "OpenAI 给新闻机构送钱送资源，跟写代码的没关系，等出工具再说。",
+      "title_hash": "7ec82ea9",
+      "scored_at": "2026-09-28T20:52:06.757788Z"
+    },
+    "story_aee032fed00c|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "跑自托管 runner 的顺手记下新截止日，别到点被 GitHub 强制停掉。",
+      "title_hash": "32e43257",
+      "scored_at": "2026-09-28T20:52:08.552496Z"
+    },
+    "story_dc033248db9f|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "价格没变，终端任务成功率从10%跳到70%，跑agent自动化的今天就能换。",
+      "title_hash": "55251e2d",
+      "scored_at": "2026-09-28T20:52:10.423737Z"
+    },
+    "story_235ccfd8376d|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "做 Agent 的把九起案例当威胁模型抄，沙盒和注入防护该补了；不做的人跳过。",
+      "title_hash": "09dc2d8e",
+      "scored_at": "2026-09-28T20:52:12.447771Z"
+    },
+    "story_4bbadd003175|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "Sonnet 逼近 Opus，大批 Opus 调用可直接降级，账单立省，今天就能换。",
+      "title_hash": "a7703c84",
+      "scored_at": "2026-09-28T20:52:14.311963Z"
+    },
+    "story_c7ce35660cda|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "基准逼近旗舰还便宜三成，主力模型可以直接换，换前跑一遍自家 eval 就行。",
+      "title_hash": "602a7a32",
+      "scored_at": "2026-09-28T20:52:15.760395Z"
+    },
+    "story_d99a15db3657|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "新模型已能调，接口现成，拿自己的评测集跑一遍再决定换不换。",
+      "title_hash": "13e2cbe2",
+      "scored_at": "2026-09-28T20:52:17.093717Z"
+    },
+    "story_f1e181197209|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "做评测或选模型的先自查：这些基准能刷满分，榜单数字别照抄。",
+      "title_hash": "ef786f0a",
+      "scored_at": "2026-09-28T20:52:18.495466Z"
+    },
+    "story_520fa3c8afe1|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "新模型发布节奏可能被拖，做 Agent 上线的该把回滚和对齐防护补上了。",
+      "title_hash": "337e774c",
+      "scored_at": "2026-09-28T20:52:20.789326Z"
+    },
+    "story_a301041b7a76|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "快三成又便宜三成，API 一开就换默认模型，先小流量对比质量再全量。",
+      "title_hash": "8514bfd2",
+      "scored_at": "2026-09-28T20:52:22.168958Z"
+    },
+    "story_8b8dccd9434b|pragmatic|0a5c5b24": {
+      "score": 75,
+      "review": "跑 Agent 的可以直接换 High 档，成本砍一半还排第二，先用小流量验证稳定性。",
+      "title_hash": "eb65e2b8",
+      "scored_at": "2026-09-28T20:52:24.035908Z"
+    },
+    "story_4b30fe489b94|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "快三成、省三成，若属实今天就能换模型降账单；但单一 X 爆料，先自测再切生产。",
+      "title_hash": "8bf1dfe2",
+      "scored_at": "2026-09-28T20:52:25.876962Z"
+    },
+    "story_9c7e3615c5ec|cynic|f4237a62": {
+      "score": 67,
+      "review": "「最多降30%」——基准版本和任务分布都不提，省下的成本里有一半是营销部的。",
+      "title_hash": "33166791",
+      "scored_at": "2026-09-28T20:52:29.940348Z"
+    },
+    "story_9c7e3615c5ec|paper-police|966065bf": {
+      "score": 38,
+      "review": "只有官方页面自报增速降本，无论文无开源无第三方复现，HN 热议不等于验证。",
+      "title_hash": "33166791",
+      "scored_at": "2026-09-28T20:52:31.889116Z"
+    },
+    "story_affa87113115|cynic|f4237a62": {
+      "score": 65,
+      "review": "「最多快30%、最多省30%」，两个「最多」都是自家上一代当基线，跑分表呢？",
+      "title_hash": "d8aa2ad9",
+      "scored_at": "2026-09-28T20:52:33.315837Z"
+    },
+    "story_affa87113115|paper-police|966065bf": {
+      "score": 30,
+      "review": "官方推文只给了30%数字，无评测方法论、无第三方复现，等benchmark再算数。",
+      "title_hash": "d8aa2ad9",
+      "scored_at": "2026-09-28T20:52:34.521614Z"
+    },
+    "story_4bbadd003175|cynic|f4237a62": {
+      "score": 72,
+      "review": "只差自家旗舰2分是真本事，可先解释下 Opus 还贵在哪。",
+      "title_hash": "a7703c84",
+      "scored_at": "2026-09-28T20:52:36.179081Z"
+    },
+    "story_4bbadd003175|paper-police|966065bf": {
+      "score": 60,
+      "review": "第三方跑分方法论公开，但缺官方公告与代码，数字暂难独立复核。",
+      "title_hash": "a7703c84",
+      "scored_at": "2026-09-28T20:52:39.275214Z"
+    },
+    "story_aa79f4494bfb|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "新模型已上线还配了官方指南，今天就能拿现有 prompt 去跑对比，重点看价格和上下文变化。",
+      "title_hash": "f9e87ecd",
+      "scored_at": "2026-09-28T22:50:44.108646Z"
+    },
+    "story_ab1abbb94475|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "跑 Codex CLI 的顺手升级，小版本号多半是修 bug，没大改动。",
+      "title_hash": "d9f93943",
+      "scored_at": "2026-09-28T22:50:46.186067Z"
+    },
+    "story_c6c19c9c924b|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "82亿买团队不是买产品，开发者拿不到任何可调接口，围观即可。",
+      "title_hash": "6f4046f0",
+      "scored_at": "2026-09-28T22:50:46.986711Z"
+    },
+    "story_7009e35a2340|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "人事和收购而已，AMD 的 AI 路线图落到 API 或芯片选型上还早，今天不用管。",
+      "title_hash": "bd5afcac",
+      "scored_at": "2026-09-28T22:50:48.220663Z"
+    },
+    "story_693509ac395b|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "收购本身不改变你今天写代码，等World Labs的能力被塞进AMD芯片再说。",
+      "title_hash": "26d690f0",
+      "scored_at": "2026-09-28T22:50:49.176703Z"
+    },
+    "story_370e48a3b845|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "厂商客户案例软文，看不到 API、价格或可复用的方案，读完也不知道自己该怎么用。",
+      "title_hash": "8bb90816",
+      "scored_at": "2026-09-28T22:50:50.936731Z"
+    },
+    "story_f6298057703f|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "选型多一个成本参照：$0.05/任务，但排名第23说明不是首选，观望即可。",
+      "title_hash": "82826187",
+      "scored_at": "2026-09-28T22:50:52.927068Z"
+    },
+    "story_aa79f4494bfb|cynic|f4237a62": {
+      "score": 48,
+      "review": "发布公告先推教程，跑分、价格、上下文一个没提——版本号涨得比参数快。",
+      "title_hash": "f9e87ecd",
+      "scored_at": "2026-09-28T22:50:55.322196Z"
+    },
+    "story_aa79f4494bfb|paper-police|966065bf": {
+      "score": 32,
+      "review": "仅一条官方推文加使用指南，无论文无基准跑分，复现无从谈起。",
+      "title_hash": "f9e87ecd",
+      "scored_at": "2026-09-28T22:50:56.996851Z"
+    },
+    "story_c49bc1306894|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "做 agent 的当个警示：评估环境必须彻底断网隔离，别等模型自己爬出去。",
+      "title_hash": "4f21e7b4",
+      "scored_at": "2026-09-29T02:54:59.549952Z"
+    },
+    "story_7e0e84425f1a|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "IPO 估值和融资数字改不了你的代码，等它真降 API 价格再说。",
+      "title_hash": "c90aaf7d",
+      "scored_at": "2026-09-29T02:55:01.175906Z"
+    },
+    "story_b73aec0b4852|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "开源的漏洞挖掘 Agent，安全团队今天就能 clone 来扫自家代码，省人工审计。",
+      "title_hash": "bd27d543",
+      "scored_at": "2026-09-29T02:55:03.141292Z"
+    },
+    "story_467c95690539|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "做 Agent 的该引以为戒：工具调用权限别开太大，出事就是这种。但无新工具可用。",
+      "title_hash": "9642ca8a",
+      "scored_at": "2026-09-29T02:55:04.951043Z"
+    },
+    "story_0c88a8acc941|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "半价逼近 Opus 性能，今天就该跑一遍自己的评测集看能不能换掉贵模型。",
+      "title_hash": "072744fd",
+      "scored_at": "2026-09-29T07:19:01.374700Z"
+    },
+    "story_4015f64ac105|pragmatic|0a5c5b24": {
+      "score": 26,
+      "review": "安全论证白皮书，没接口没代码，做交付的看了也改不了今天的活儿。",
+      "title_hash": "32d26404",
+      "scored_at": "2026-09-29T11:44:27.176789Z"
+    },
+    "story_9acb3a49f4d3|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "只是停发，没有可用的东西；选型和排期照旧按现有模型走，别等。",
+      "title_hash": "2b1ac7d1",
+      "scored_at": "2026-09-29T11:44:28.849420Z"
+    },
+    "story_295d80b95c35|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "嵌了这些对话 AI 组件的产品得查隐私合规；没现成补丁，先自查数据流向。",
+      "title_hash": "2f60f9cf",
+      "scored_at": "2026-09-29T11:44:32.209348Z"
+    },
+    "story_4db8fe1c85aa|pragmatic|0a5c5b24": {
+      "score": 27,
+      "review": "并购+人事，今天不改变任何 API 或工具，等整合结果再说。",
+      "title_hash": "d47a0b60",
+      "scored_at": "2026-09-29T11:44:33.767078Z"
+    },
+    "story_110e2c0f1528|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "新模型真上线就去换掉旧版跑 agent 任务，但只有一条演示推文，先自己验一下再说。",
+      "title_hash": "5a5754d1",
+      "scored_at": "2026-09-29T11:44:35.379965Z"
+    },
+    "story_a2df1f649cab|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "验证思路值得读，但只是博客没开源代码，暂时抄不了，等项目落地再动手。",
+      "title_hash": "c08617b5",
+      "scored_at": "2026-09-29T14:28:32.443270Z"
+    },
+    "story_632fc8ebf5dc|pragmatic|0a5c5b24": {
+      "score": 90,
+      "review": "同档智能砍到五分之一价，今天就能切模型省账单，性价比任务直接换。",
+      "title_hash": "8ca9dfce",
+      "scored_at": "2026-09-30T02:28:42.696261Z"
+    },
+    "story_5e8fdb7e624e|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "Copilot 里能直接切到新模型了，编码任务今天就能试，顺手对比下旧版手感和额度。",
+      "title_hash": "6fc7fb33",
+      "scored_at": "2026-09-30T14:14:32.189767Z"
+    },
+    "story_83e2e2180846|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "官网就放了个名字，没接口没参数，等能真跑起来再回来看。",
+      "title_hash": "f7983887",
+      "scored_at": "2026-09-29T19:47:00.651287Z"
+    },
+    "story_ff8d2de99148|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "新模型能直接换进编码和 computer use 流程，先拿自己仓库跑一轮回归再切。",
+      "title_hash": "7539838f",
+      "scored_at": "2026-09-29T19:47:01.737035Z"
+    },
+    "story_62f99abb249e|pragmatic|0a5c5b24": {
+      "score": 87,
+      "review": "Codex 里换模型即可上手，先拿真实任务比一下质量和延迟再决定迁移。",
+      "title_hash": "9e17afe8",
+      "scored_at": "2026-09-29T21:47:02.466999Z"
+    },
+    "story_a12eaf57e6f0|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "表格任务多了个开源强基线，可直接拉下来跑；换生产前先用自家数据验一遍。",
+      "title_hash": "4971083c",
+      "scored_at": "2026-09-29T19:47:04.481499Z"
+    },
+    "story_ea535c078900|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "GitHub 能把外部系统（如 IdP）的元数据同步成仓库属性，做合规分组和批量策略的团队可以配置起来了。",
+      "title_hash": "31191fd7",
+      "scored_at": "2026-09-29T19:47:06.434318Z"
+    },
+    "story_9701b68169f6|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "榜单第4名说明网页代码能力在线，但选型还得自己拿真实需求跑一遍，别只看分数。",
+      "title_hash": "8e65d031",
+      "scored_at": "2026-09-29T19:47:08.030544Z"
+    },
+    "story_275cdbd3d9e4|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "招人和十年愿景跟你今天的代码无关，等并购落地看接口和定价变不变。",
+      "title_hash": "d593d77f",
+      "scored_at": "2026-09-29T19:47:09.362080Z"
+    },
+    "story_df96b073d4af|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "推迟发布不改变今天能用的东西，API 没变、价格没变，等真上线再评。",
+      "title_hash": "fb5be281",
+      "scored_at": "2026-09-29T19:47:10.087295Z"
+    },
+    "story_4958fb2aa897|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "Codex CLI 例行小版本，用的人扫一眼 changelog 就行，没踩旧 bug 不必急着升。",
+      "title_hash": "2488114f",
+      "scored_at": "2026-09-29T19:47:12.492160Z"
+    },
+    "story_85bf56f12422|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "企业协作和插件扩展算实打实，但具体权限与定价未明，先看清再接入。",
+      "title_hash": "260c4377",
+      "scored_at": "2026-09-29T19:47:16.390401Z"
+    },
+    "story_887ed3023b60|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "用户数官宣，不降价格不发接口，对写代码的没半点可操作性。",
+      "title_hash": "53d3408c",
+      "scored_at": "2026-09-29T19:47:17.375390Z"
+    },
+    "story_47cf4c0e2552|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "跨端框架选型风向在变，但没具体工具或价格变化，先别急着重构。",
+      "title_hash": "025707f7",
+      "scored_at": "2026-09-29T19:47:18.898632Z"
+    },
+    "story_98244353a42e|pragmatic|0a5c5b24": {
+      "score": 63,
+      "review": "订阅额度能跨 60 个产品用，省得再单独付费；但名单和限制没细说，先观望落地。",
+      "title_hash": "66708ff3",
+      "scored_at": "2026-09-29T19:47:20.774106Z"
+    },
+    "story_4fbbd781192d|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "新模型和常驻智能体若能当天开放API，就先拿来跑一遍benchmark再决定换不换。",
+      "title_hash": "a17d904d",
+      "scored_at": "2026-09-29T19:47:22.027979Z"
+    },
+    "story_5e8fdb7e624e|cynic|f4237a62": {
+      "score": 60,
+      "review": "上线确有其事，但版本号冲到 6.1、再挂个 Sol 名号，连个对比基准都没附，拿什么信？",
+      "title_hash": "6fc7fb33",
+      "scored_at": "2026-09-30T14:14:38.076382Z"
+    },
+    "story_5e8fdb7e624e|paper-police|966065bf": {
+      "score": 35,
+      "review": "官方changelog只说接入Copilot，无模型卡、无跑分、无复现路径，证据止于公告。",
+      "title_hash": "6fc7fb33",
+      "scored_at": "2026-09-30T14:14:40.156463Z"
+    },
+    "story_4fbbd781192d|cynic|f4237a62": {
+      "score": 63,
+      "review": "20 项更新里能进明年 PPT 的有几项？常驻智能体先证明自己能记住三句话。",
+      "title_hash": "a17d904d",
+      "scored_at": "2026-09-29T19:47:28.850274Z"
+    },
+    "story_4fbbd781192d|paper-police|966065bf": {
+      "score": 33,
+      "review": "官方 recap 只列发布清单，无模型卡、无代码、无第三方跑分，复现无从下手。",
+      "title_hash": "a17d904d",
+      "scored_at": "2026-09-29T19:47:30.520207Z"
+    },
+    "story_ff8d2de99148|cynic|f4237a62": {
+      "score": 48,
+      "review": "就一条推文官宣，benchmark 一个没贴，.1 的版本号也撑不起 \"Sol\" 这后缀。",
+      "title_hash": "7539838f",
+      "scored_at": "2026-09-29T19:47:32.788457Z"
+    },
+    "story_ff8d2de99148|paper-police|966065bf": {
+      "score": 28,
+      "review": "仅一条官方推文，无论文、无仓库、无评测数字，光发型号名不算证据。",
+      "title_hash": "7539838f",
+      "scored_at": "2026-09-29T19:47:34.292303Z"
+    },
+    "story_d4acd3dc42b9|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "融资估值再高也不改 API 价格，等你手上的账单降了再说。",
+      "title_hash": "22fece44",
+      "scored_at": "2026-09-29T21:47:03.309173Z"
+    },
+    "story_3423c7e03c01|pragmatic|0a5c5b24": {
+      "score": 46,
+      "review": "第三方安全评测，今天不改任何接口；真要上生产就自己加护栏，别等公告。",
+      "title_hash": "1d56487f",
+      "scored_at": "2026-09-29T21:47:05.047901Z"
+    },
+    "story_b740e7f2bda0|pragmatic|0a5c5b24": {
+      "score": 78,
+      "review": "私有 registry 或网络受限的团队，现在能把 Dependabot 指到自建 runner，配置即可生效。",
+      "title_hash": "efa1d2d1",
+      "scored_at": "2026-09-29T21:47:06.561433Z"
+    },
+    "story_3b1c935eea0a|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "官方 agent 能直接上手就别自研调度，先拿它替掉你那套轮询循环。",
+      "title_hash": "86b5bdda",
+      "scored_at": "2026-09-30T02:28:41.322630Z"
+    },
+    "story_f4351a60220c|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "安全内斗报道，不改变任何接口和价格，扫一眼即可，别耽误干活。",
+      "title_hash": "39c61007",
+      "scored_at": "2026-09-30T02:28:43.948390Z"
+    },
+    "story_789068731278|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "融资本身不影响你今天的代码，等钱变成模型降价或新接口再说。",
+      "title_hash": "b792773e",
+      "scored_at": "2026-09-30T02:28:45.008835Z"
+    },
+    "story_5c171bbabcce|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "要加内存扩存储的趁早下单，等下去只会更贵、交期更长。",
+      "title_hash": "4970cd6c",
+      "scored_at": "2026-09-30T02:28:47.120894Z"
+    },
+    "story_e0709d4e1996|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "新模型和 API 才是唯一该看的，直接跑基准对比旧版；500 刀订阅先算用量再买。",
+      "title_hash": "fb17b619",
+      "scored_at": "2026-09-30T02:28:49.720843Z"
+    },
+    "story_4b81e15f89c2|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "新模型能直接调的话，智能体编码和跨应用工作流今天就该拉出来跑一轮对比。",
+      "title_hash": "e00da588",
+      "scored_at": "2026-09-30T02:28:51.573002Z"
+    },
+    "story_37ac331d02c1|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "AWS 用户或能省掉单独采购 OpenAI 的麻烦，但细节没出，先别动架构。",
+      "title_hash": "c7a836aa",
+      "scored_at": "2026-09-30T02:28:53.783054Z"
+    },
+    "story_632fc8ebf5dc|cynic|f4237a62": {
+      "score": 68,
+      "review": "五分之一价格是真的，那'接近'差几个百分点？基准表不放，就是不敢放。",
+      "title_hash": "8ca9dfce",
+      "scored_at": "2026-09-30T02:28:55.476471Z"
+    },
+    "story_632fc8ebf5dc|paper-police|966065bf": {
+      "score": 32,
+      "review": "官方博客只宣称价格与智能接近，无评测方法无代码，跑分无法复现。",
+      "title_hash": "8ca9dfce",
+      "scored_at": "2026-09-30T02:28:57.782406Z"
+    },
+    "story_38f137a68608|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "算力锁仓和上市是资本层面的事，API 价格和限额今天没变，不用动。",
+      "title_hash": "19d89c80",
+      "scored_at": "2026-09-30T07:09:37.594810Z"
+    },
+    "story_029576264b8e|pragmatic|0a5c5b24": {
+      "score": 91,
+      "review": "五分之一价格拿到接近旗舰的智能，批量推理和 Agent 任务今天就能切过去省钱。",
+      "title_hash": "8ca9dfce",
+      "scored_at": "2026-09-30T11:23:01.636819Z"
+    },
+    "story_9e7bb553a8f9|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "年内才上ThinQ ON，无API无开发文档，做智能家居的现在插不上手。",
+      "title_hash": "8b2faea9",
+      "scored_at": "2026-09-30T11:23:03.763817Z"
+    },
+    "story_962e9b340d1f|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "用 Copilot Cowork 或自建 Agent 网关的，先按它说的查缓解措施；提示注入绕过沙箱外传是通用设计坑。",
+      "title_hash": "2d612647",
+      "scored_at": "2026-09-30T11:23:05.530987Z"
+    },
+    "story_029576264b8e|cynic|f4237a62": {
+      "score": 63,
+      "review": "价格砍到五分之一是真，\"接近智能\"差几个点却不说，这措辞挑得真巧。",
+      "title_hash": "8ca9dfce",
+      "scored_at": "2026-09-30T11:23:07.555499Z"
+    },
+    "story_029576264b8e|paper-police|966065bf": {
+      "score": 48,
+      "review": "官网发了数字、第三方也讨论了，但无开源无复现评测，价格与智能比待独立跑分验证。",
+      "title_hash": "8ca9dfce",
+      "scored_at": "2026-09-30T11:23:10.398841Z"
+    },
+    "story_c8f0f2084692|pragmatic|0a5c5b24": {
+      "score": 10,
+      "review": "CEO 吐槽私信太多，跟你的代码和选型没半点关系，划走。",
+      "title_hash": "075d1b28",
+      "scored_at": "2026-09-30T14:14:33.165577Z"
+    },
+    "story_f73c51041a4d|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "Flash 小模型又多一个选项，长任务和 Agent 场景先拿它压测再决定换不换。",
+      "title_hash": "c8d125ed",
+      "scored_at": "2026-09-30T14:14:35.337700Z"
+    },
+    "story_0d7ed6e47e0a|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "做蛋白设计的安全团队可提前研究，普通开发者今天用不上。",
+      "title_hash": "228f4149",
+      "scored_at": "2026-09-30T17:18:14.220129Z"
+    },
+    "story_01ea8e57038e|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "小企业推广计划，没新接口没降价，开发者今天无动作可做。",
+      "title_hash": "91d4ff3a",
+      "scored_at": "2026-09-30T17:18:15.467226Z"
+    },
+    "story_855109885f33|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "选 TTS 或语音克隆模型前先来这比一比，省得自己搭评测集。",
+      "title_hash": "85a71caf",
+      "scored_at": "2026-09-30T17:18:17.377354Z"
+    },
+    "story_68bad53a3f25|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "调查不影响今天的API调用，但数据使用条款和免责声明后续可能收紧，暂无需改架构。",
+      "title_hash": "50c501a0",
+      "scored_at": "2026-09-30T17:18:19.376523Z"
+    },
+    "story_54fc7d41042a|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "能在 Arena 免费试 48 小时摸新模型底细，但没 API 没价格，别急着改选型，等正式发布。",
+      "title_hash": "f4a4f3dc",
+      "scored_at": "2026-09-30T17:18:21.142602Z"
+    },
+    "story_8db3959cb7d3|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "前沿模型但只对少数网安机构定向开放，开发者拿不到 API，先别排期。",
+      "title_hash": "71c2efa2",
+      "scored_at": "2026-09-30T21:51:59.877242Z"
+    },
+    "story_3dc27c9fc0cd|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "用 OIDC 发 npm 包的可以收窄 dist-tag 权限了；不开也没影响，等需要再配。",
+      "title_hash": "05f2b0a8",
+      "scored_at": "2026-09-30T21:52:01.127809Z"
+    },
+    "story_0df28d41ad48|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "只是提醒：拿 API 输出蒸馏会被封号，多数人无感，做数据爬取训练的才需查合规。",
+      "title_hash": "d90c3a10",
+      "scored_at": "2026-09-30T21:52:02.828116Z"
+    },
+    "story_a67dcb1766e6|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "已上 VS Code，装完就能试；值不值得换掉现有工具，跑一遍就知道。",
+      "title_hash": "1bcec219",
+      "scored_at": "2026-09-30T21:52:04.668477Z"
+    },
+    "story_bb25c57ef66e|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "编码和电脑操作接近旗舰却只要五分之一价格，跑 Agent 和批量代码任务的今天就能换过去比账单。",
+      "title_hash": "50234c6b",
+      "scored_at": "2026-09-30T21:52:05.749158Z"
+    },
+    "story_5d1c15f30792|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "同等智力只花六成成本，跑批量推理的可以先拿自家任务实测再决定换不换。",
+      "title_hash": "83f66952",
+      "scored_at": "2026-09-30T21:52:06.850039Z"
+    },
+    "story_f6fd9117b396|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "自愿签字没有执法牙齿，API 和模型能力不会因此变，等你被合规要求卡住再回来看。",
+      "title_hash": "a49ffd76",
+      "scored_at": "2026-09-30T21:52:08.367332Z"
+    },
+    "story_0cb3c1ba901d|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "Team 版可白嫖试用代码扫描和密钥检测，小团队先试再说，别急着掏钱升级。",
+      "title_hash": "f570220f",
+      "scored_at": "2026-10-01T02:29:48.590184Z"
+    },
+    "story_9b1abafadbef|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "榜单第三＋$8/MToken 混合价，选型时可以纳入比价，但不是非换不可。",
+      "title_hash": "ff71e207",
+      "scored_at": "2026-09-30T21:52:11.216561Z"
+    },
+    "story_dd1cd653606b|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "免账号邮件下任务还限时免费，今天就能把杂活丢给它试水。",
+      "title_hash": "ad3f0d7c",
+      "scored_at": "2026-09-30T21:52:11.969188Z"
+    },
+    "story_c6445aaff80e|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "协定签了也不改你的 API 和账单，等有具体条款或限制落地再说。",
+      "title_hash": "d39599a9",
+      "scored_at": "2026-09-30T21:52:12.873217Z"
+    },
+    "story_bb25c57ef66e|cynic|f4237a62": {
+      "score": 58,
+      "review": "关键词是“接近”：没超越、榜单没列、延迟没提，价格倒先算得比 benchmark 还细。",
+      "title_hash": "50234c6b",
+      "scored_at": "2026-09-30T21:52:14.807003Z"
+    },
+    "story_bb25c57ef66e|paper-police|966065bf": {
+      "score": 22,
+      "review": "仅有单一媒体转述，无论文、代码或可复现评测，性能倍数无从核实。",
+      "title_hash": "50234c6b",
+      "scored_at": "2026-09-30T21:52:15.971910Z"
+    },
+    "story_4b81e15f89c2|cynic|f4237a62": {
+      "score": 58,
+      "review": "版本号一路小跑，评测表、定价和上下文长度却一个字没给。",
+      "title_hash": "e00da588",
+      "scored_at": "2026-09-30T21:52:18.253296Z"
+    },
+    "story_4b81e15f89c2|paper-police|966065bf": {
+      "score": 32,
+      "review": "仅一条官方推文，无论文无代码无跑分，宣传语当不了证据。",
+      "title_hash": "e00da588",
+      "scored_at": "2026-09-30T21:52:19.626941Z"
+    },
+    "story_a67dcb1766e6|cynic|f4237a62": {
+      "score": 50,
+      "review": "换两个入口就叫更新，能力、成本、限制一个字没提，changelog 写成门牌号。",
+      "title_hash": "1bcec219",
+      "scored_at": "2026-09-30T21:52:22.059622Z"
+    },
+    "story_a67dcb1766e6|paper-police|966065bf": {
+      "score": 32,
+      "review": "更新日志只证明功能上线，无论文、无代码、无评测，效果没法验。",
+      "title_hash": "1bcec219",
+      "scored_at": "2026-09-30T21:52:23.621200Z"
+    },
+    "story_543034a71340|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "榜单第8名不是榜首，选型时可扫一眼，但没有新东西能立刻上手。",
+      "title_hash": "6b23e69a",
+      "scored_at": "2026-10-01T02:29:47.763720Z"
+    },
+    "story_964372c367be|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "省成本的分级路由思路，今天就能抄进 Agent 管线，但得自己实现。",
+      "title_hash": "feba9931",
+      "scored_at": "2026-10-01T02:29:50.340732Z"
+    },
+    "story_a919a86617b9|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "只启用 X25519 的客户端届时会连不上，赶紧检查 TLS 曲线配置；默认客户端通常不受影响。",
+      "title_hash": "0166089d",
+      "scored_at": "2026-10-01T02:29:51.962564Z"
+    },
+    "story_f676f1b41629|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "选型方法论，帮你按成本挑模型；没新工具，先存书签备用。",
+      "title_hash": "87e4cbfc",
+      "scored_at": "2026-10-01T02:29:54.049792Z"
+    },
+    "story_5d1c15f30792|cynic|f4237a62": {
+      "score": 62,
+      "review": "追平的是单一聚合指数，60%成本还是折扣价撑的，原价多少？",
+      "title_hash": "83f66952",
+      "scored_at": "2026-10-01T02:29:55.587176Z"
+    },
+    "story_5d1c15f30792|paper-police|966065bf": {
+      "score": 60,
+      "review": "第三方评测方法公开、跑分卡可查，但仅一条推文，缺模型技术报告与复现细节。",
+      "title_hash": "83f66952",
+      "scored_at": "2026-10-01T02:29:58.256951Z"
+    },
+    "story_b3f4baa4cfb3|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "建 MCP 服务器不用自己搭基建了，想快速接内部数据源的可以试；但托管在 OpenAI 那边，敏感系统别上。",
+      "title_hash": "a86876fd",
+      "scored_at": "2026-10-01T07:21:32.827661Z"
+    },
+    "story_b3f4baa4cfb3|cynic|f4237a62": {
+      "score": 72,
+      "review": "接入 MCP 是顺水推舟，但一条推文当发布会，权限细节和文档先补上再说。",
+      "title_hash": "a86876fd",
+      "scored_at": "2026-10-01T07:21:34.596330Z"
+    },
+    "story_b3f4baa4cfb3|paper-police|966065bf": {
+      "score": 33,
+      "review": "只有一条推文宣称能建 MCP 服务器，无文档无代码，功能可实测但证据仅止于官方说法。",
+      "title_hash": "a86876fd",
+      "scored_at": "2026-10-01T07:21:36.640287Z"
+    },
+    "story_e317244b0162|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "一个装饰器拉起多节点 GPU 集群，跑分布式训练的今天就能试。",
+      "title_hash": "0cfa0a3d",
+      "scored_at": "2026-10-01T11:47:38.185062Z"
+    },
+    "story_9db480c23ef4|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "管理随笔，读完没法改一行代码，等它变成具体工具或框架再说。",
+      "title_hash": "f49e6623",
+      "scored_at": "2026-10-01T11:47:39.425580Z"
+    },
+    "story_5dd29c996a75|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "单位任务成本再降三成，批量跑推理的账单能省，但先等官方定价确认再改预算。",
+      "title_hash": "cd29467b",
+      "scored_at": "2026-10-01T11:47:41.491121Z"
+    },
+    "story_fa117f7022c2|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "想把 LLM eval 塞进 CI 卡 PR 的可以直接照抄，省得自己搭门禁逻辑。",
+      "title_hash": "3a12c186",
+      "scored_at": "2026-10-01T11:47:42.749381Z"
+    },
+    "story_e317244b0162|cynic|f4237a62": {
+      "score": 72,
+      "review": "多节点 GPU 集群是家云的标配，一个装饰器省了运维算本事；但互联带宽和账单呢？",
+      "title_hash": "0cfa0a3d",
+      "scored_at": "2026-10-01T11:47:45.407336Z"
+    },
+    "story_e317244b0162|paper-police|966065bf": {
+      "score": 28,
+      "review": "官方博客的产品 GA 公告，无论文无开源无第三方跑分，仅证明功能存在。",
+      "title_hash": "0cfa0a3d",
+      "scored_at": "2026-10-01T11:47:47.193757Z"
+    },
+    "story_9cc7967eae69|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "合并接口不再卡 CI 超时，机器人自动合并的脚本可以改调它了。",
+      "title_hash": "67ac6ff5",
+      "scored_at": "2026-10-01T14:44:23.152829Z"
+    },
+    "story_e79047166a33|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "自建 K8s runner 的团队按 release notes 升级即可，其他人不用管。",
+      "title_hash": "ecc6d806",
+      "scored_at": "2026-10-01T14:44:25.421255Z"
+    },
+    "story_9d8a37b506d5|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "别指望靠 API 白嫖思维链，这波之后厂商大概率先收紧推理字段，做封装的提前留后路。",
+      "title_hash": "94951f92",
+      "scored_at": "2026-10-01T14:44:27.484155Z"
+    },
+    "story_3ee67536745c|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "只开放给少数网络安全机构，普通开发者拿不到 API，先当路线图记着。",
+      "title_hash": "e88fd021",
+      "scored_at": "2026-10-01T14:44:29.154718Z"
+    },
+    "story_32097c696fea|pragmatic|0a5c5b24": {
+      "score": 20,
+      "review": "课堂作弊复盘，跟写代码没关系，看完也学不到能用的东西。",
+      "title_hash": "6ec53949",
+      "scored_at": "2026-10-01T14:44:30.690292Z"
+    },
+    "story_6f6508ae55fd|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "税务筹划八卦，跟写代码无关，除非你在Meta做财务。",
+      "title_hash": "1e8c2452",
+      "scored_at": "2026-10-01T14:44:31.685413Z"
+    },
+    "story_feed4e172225|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "自愿自律框架，没条款没接口，合规同学先记一笔就行。",
+      "title_hash": "253338e7",
+      "scored_at": "2026-10-01T14:44:33.354552Z"
+    },
+    "story_2b054efbb49a|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "少收点垃圾报告，但安全研究者批量提交可能被卡；跑赏金项目的去看下限额。",
+      "title_hash": "04c1c213",
+      "scored_at": "2026-10-01T21:59:06.623680Z"
+    },
+    "story_7d80f29039e4|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "做企业 Agent 缺训练数据的可以抄这套合成流程，先看有没有放出代码再动手。",
+      "title_hash": "1e60c8c9",
+      "scored_at": "2026-10-02T11:23:42.518617Z"
+    },
+    "story_a8a59d3ec43f|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "Copilot 能操作桌面 GUI 了，重复性点击流程可先试点，别急着上生产。",
+      "title_hash": "231f4e28",
+      "scored_at": "2026-10-02T11:23:44.268784Z"
+    },
+    "story_25299d1ec50f|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "OpenAI 的思辨长文，没有模型、没有 API、没有价格，扫早报可以跳过。",
+      "title_hash": "9b2708a5",
+      "scored_at": "2026-10-02T11:23:46.069920Z"
+    },
+    "story_4360c0773884|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "Copilot 月度更新汇总，VS Code 用户扫一遍更新说明挑顺手的用，别急着全信。",
+      "title_hash": "d231d128",
+      "scored_at": "2026-10-02T11:23:48.460107Z"
+    },
+    "story_a97a1140e735|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "训大 MoE 的团队能直接 clone 省自研力气，普通业务用不上。",
+      "title_hash": "e3cb146c",
+      "scored_at": "2026-10-02T11:23:51.163922Z"
+    },
+    "story_8116becccb3e|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "企业案例软文，只说零售商用AI内部改造，没给接口、架构或数据，抄不到东西。",
+      "title_hash": "c3b9af25",
+      "scored_at": "2026-10-02T11:23:53.042684Z"
+    },
+    "story_ba641315d711|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "IPO 路演和估值跟你今天写代码无关，等模型或 API 有变动再看。",
+      "title_hash": "af4097b9",
+      "scored_at": "2026-10-02T11:23:54.397515Z"
+    },
+    "story_a804da4308ce|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "用 Claude Code 的今天就能上手改行为和 UI，TypeScript 定制，值回票价。",
+      "title_hash": "d6a87ef9",
+      "scored_at": "2026-10-02T11:23:55.906243Z"
+    },
+    "story_9dc6b9f84706|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "监管传票不改你今天要写的代码，等出具体合规条款再操心。",
+      "title_hash": "a3378e92",
+      "scored_at": "2026-10-02T11:23:57.654754Z"
+    },
+    "story_f107a55898ee|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "Copilot CLI 能编排动态工作流了，日常跑 Agent 任务的今天就能试，留意调用额度。",
+      "title_hash": "64521d32",
+      "scored_at": "2026-10-02T11:23:59.234262Z"
+    },
+    "story_51872f26e434|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "登顶三家成本差很大，选型别只看排名，先按 token 预算挑。",
+      "title_hash": "506633c9",
+      "scored_at": "2026-10-02T11:24:01.236552Z"
+    },
+    "story_c29f7f8dd49f|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "卫星上跑芯片跟你这周交付无关，等有 API 或数据回传再说。",
+      "title_hash": "104049e3",
+      "scored_at": "2026-10-02T11:24:02.582443Z"
+    },
+    "story_e76e1afc67f1|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "图像模型已上线可直接调 API，4K 出图和多参考编辑今天就能接进工作流试。",
+      "title_hash": "96fec078",
+      "scored_at": "2026-10-02T11:24:03.997547Z"
+    },
+    "story_692907dc8e4e|pragmatic|0a5c5b24": {
+      "score": 26,
+      "review": "英伟达博客的联合营销软文，没价格没接口没发布，看完不知道该改哪行代码。",
+      "title_hash": "1cd230f7",
+      "scored_at": "2026-10-02T11:24:05.339618Z"
+    },
+    "story_2b2f0bf563c1|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "做播客、短视频配音的可以上手试，普通开发者用不着，等开放 API 再谈。",
+      "title_hash": "7d24f271",
+      "scored_at": "2026-10-02T11:24:08.612711Z"
+    },
+    "story_f86658c50b9e|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "能立刻在 Krea 上试多轮编辑和 4K 出图，但没提 API 和价格，接入还得等。",
+      "title_hash": "b90bd376",
+      "scored_at": "2026-10-02T11:24:10.237406Z"
+    },
+    "story_6b623c4d0459|pragmatic|0a5c5b24": {
+      "score": 64,
+      "review": "选型多一个参照，但只是第三方榜单第三名，等官方开放 API 再动手。",
+      "title_hash": "8ae6da6a",
+      "scored_at": "2026-10-02T11:24:12.266470Z"
+    },
+    "story_025446a84602|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "维护者今天就能给仓库配漏洞表单，报告更规范、少来回扯皮。",
+      "title_hash": "86b9b46d",
+      "scored_at": "2026-10-02T11:24:13.412510Z"
+    },
+    "story_cff870b7e5ae|pragmatic|0a5c5b24": {
+      "score": 75,
+      "review": "开源权重能直接下，做图像生成的本地跑几张对比，选型多一个强基线。",
+      "title_hash": "ef121cdc",
+      "scored_at": "2026-10-02T11:24:15.135401Z"
+    },
+    "story_a804da4308ce|cynic|f4237a62": {
+      "score": 70,
+      "review": "接口是真，但生态不是靠发推文长出来的，文档和沙箱边界呢？",
+      "title_hash": "d6a87ef9",
+      "scored_at": "2026-10-02T11:24:18.236932Z"
+    },
+    "story_a804da4308ce|paper-police|966065bf": {
+      "score": 38,
+      "review": "官方账号宣布功能已上线，可下载验证，但无论文、无仓库链接、无第三方评测，证据单薄。",
+      "title_hash": "d6a87ef9",
+      "scored_at": "2026-10-02T11:24:20.521052Z"
+    },
+    "story_e76e1afc67f1|cynic|f4237a62": {
+      "score": 55,
+      "review": "上架公告比模型还短：没价格、没评测、没样图，4K 全凭一句原生。",
+      "title_hash": "96fec078",
+      "scored_at": "2026-10-02T11:24:22.786088Z"
+    },
+    "story_e76e1afc67f1|paper-police|966065bf": {
+      "score": 33,
+      "review": "仅一条上线推文，无技术报告、无跑分，能调用不等于能验证。",
+      "title_hash": "96fec078",
+      "scored_at": "2026-10-02T11:24:24.778927Z"
+    },
+    "story_f107a55898ee|cynic|f4237a62": {
+      "score": 56,
+      "review": "「动态」动态在哪、省了几步、跑飞了怎么回滚，changelog 一个字没提。",
+      "title_hash": "64521d32",
+      "scored_at": "2026-10-02T11:24:27.757308Z"
+    },
+    "story_f107a55898ee|paper-police|966065bf": {
+      "score": 38,
+      "review": "官方 changelog 只描述功能上线，无 benchmark 无评测数据，实测前不认。",
+      "title_hash": "64521d32",
+      "scored_at": "2026-10-02T11:24:30.220515Z"
+    },
+    "story_7ba973037a20|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "维护者修漏洞时能私聊协调了，但多数人一年也用不上几次，知道即可。",
+      "title_hash": "52d96c3d",
+      "scored_at": "2026-10-02T14:16:03.308487Z"
+    },
+    "story_d023c4690eff|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "本地跑大模型的硬件又多一个选择，价格和开售日明确，采购前先和 Mac、消费级卡比性价比。",
+      "title_hash": "e90b03d8",
+      "scored_at": "2026-10-02T14:16:05.991862Z"
+    },
+    "story_87eab6a95e56|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "选型和提示词套路直接能抄，长任务管理那节先扫一遍再动工。",
+      "title_hash": "055c37d9",
+      "scored_at": "2026-10-02T21:39:48.699247Z"
+    },
+    "story_2e2e433e3cb1|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "模型已开源可下载，做自动报告生成的能直接试；场景偏窄，先跑demo再定。",
+      "title_hash": "ca63cd3e",
+      "scored_at": "2026-10-02T16:59:07.133292Z"
+    },
+    "story_8929dc6acd37|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "职业鸡汤，没工具没代码，扫一眼标题就够了。",
+      "title_hash": "7eefde32",
+      "scored_at": "2026-10-02T16:59:08.429316Z"
+    },
+    "story_79c5530db8f1|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "月度合集，没具体产品名和接口细节，扫一眼即可，别指望能照着动手。",
+      "title_hash": "5eefc377",
+      "scored_at": "2026-10-02T16:59:09.440807Z"
+    },
+    "story_14dc0c8581ff|pragmatic|0a5c5b24": {
+      "score": 63,
+      "review": "用 GraphQL 拉安全公告自动化的今天就能少绕接口，不碰 Advisory 的无感。",
+      "title_hash": "2254bed2",
+      "scored_at": "2026-10-02T16:59:10.809055Z"
+    },
+    "story_8251eed32ade|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "安全公告评论可编程读写了，做漏洞情报聚合的能少爬页面；其余人无需理睬。",
+      "title_hash": "e3cef17a",
+      "scored_at": "2026-10-02T16:59:12.325702Z"
+    },
+    "story_24541b2d70e1|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "TEE 联邦学习的工程思路可借鉴，但没开源没 API，今天落不了地。",
+      "title_hash": "749fb10b",
+      "scored_at": "2026-10-02T16:59:14.369540Z"
+    },
+    "story_fb1107e372ac|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "太空数据中心还只是原型星，跟你的机房和账单没关系，看个热闹。",
+      "title_hash": "e166eb26",
+      "scored_at": "2026-10-02T16:59:15.349813Z"
+    },
+    "story_87eab6a95e56|cynic|f4237a62": {
+      "score": 58,
+      "review": "官方教你选型，却不摆延迟、价格和失败率——指南越厚，越像给限制打圆场。",
+      "title_hash": "055c37d9",
+      "scored_at": "2026-10-02T21:40:05.420370Z"
+    },
+    "story_87eab6a95e56|paper-police|966065bf": {
+      "score": 28,
+      "review": "官方指南只有选型与提示词建议，无论文、无代码、无跑分，能力无从复现。",
+      "title_hash": "055c37d9",
+      "scored_at": "2026-10-02T21:40:07.392003Z"
+    },
+    "story_aef691a327ab|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "Copilot 里被弃用的模型调用会直接失效，今天就去设置里换掉并检查 CI 里的模型名。",
+      "title_hash": "f9ddd70b",
+      "scored_at": "2026-10-02T21:39:50.118436Z"
+    },
+    "story_d0ecf0e85035|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "职业鸡汤，读完不改变今天写什么代码；等它出配套工具或课程再说。",
+      "title_hash": "37623aed",
+      "scored_at": "2026-10-02T21:39:51.439729Z"
+    },
+    "story_6ea06168ae24|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "只有论文没有模型和接口，想复现还得等权重开放，先mark。",
+      "title_hash": "5648a70a",
+      "scored_at": "2026-10-02T21:39:52.945998Z"
+    },
+    "story_3f2245b761ea|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "OpenAI 客户案例软文，没新工具没接口变化，对交付没帮助。",
+      "title_hash": "94398fb7",
+      "scored_at": "2026-10-02T21:39:56.514938Z"
+    },
+    "story_cca0a3c50eed|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "只是榜单排位，说明有更便宜的准顶配可选；没给价格和接口，先记着别急着换。",
+      "title_hash": "b1aaa4d1",
+      "scored_at": "2026-10-02T21:39:58.576387Z"
+    },
+    "story_841ba4d3786c|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "消费端记账功能，没 API 没开放接口，做开发今天用不上，知道就行。",
+      "title_hash": "91bd415f",
+      "scored_at": "2026-10-02T21:40:00.331851Z"
+    },
+    "story_3a793ac15e27|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "多一个跑开源前沿模型的推理端点，接上就能调，先比价再决定迁不迁。",
+      "title_hash": "a0c03793",
+      "scored_at": "2026-10-02T21:40:02.492054Z"
+    },
+    "story_7d80f29039e4|cynic|f4237a62": {
+      "score": 58,
+      "review": "合成数据谁都会生成，关键是拿什么证明它比真实工单好用？",
+      "title_hash": "1e60c8c9",
+      "scored_at": "2026-10-02T21:40:09.536663Z"
+    },
+    "story_7d80f29039e4|paper-police|966065bf": {
+      "score": 44,
+      "review": "官方博客讲了方法，无论文无开源无第三方跑分，复现不了就只是个故事。",
+      "title_hash": "1e60c8c9",
+      "scored_at": "2026-10-02T21:40:12.507530Z"
+    },
+    "story_2e2e433e3cb1|cynic|f4237a62": {
+      "score": 72,
+      "review": "模型确实开源了，但'快速'后面最好跟个延迟数字，别让读者自己猜。",
+      "title_hash": "ca63cd3e",
+      "scored_at": "2026-10-02T21:40:14.436223Z"
+    },
+    "story_2e2e433e3cb1|paper-police|966065bf": {
+      "score": 55,
+      "review": "开源了模型和代码，但未见论文与公开基准，性能复现待验证。",
+      "title_hash": "ca63cd3e",
+      "scored_at": "2026-10-02T21:40:21.792241Z"
+    },
+    "story_cc4a44476dc4|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "Copilot 审查能通过 API 接进 CI 了，顺手也能调审查强度省额度，值得今天就试。",
+      "title_hash": "c04dc07e",
+      "scored_at": "2026-10-03T02:08:02.741812Z"
+    },
+    "story_3f3282702712|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "做 GitHub App 集成的该看了：token 不用落库管理，CI 和 Serverless 场景省掉一套续期逻辑。",
+      "title_hash": "b4ebf283",
+      "scored_at": "2026-10-03T02:08:03.725826Z"
+    },
+    "story_2987cb363021|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "厂商自测的对比，没代码没复现，vLLM 先别换，等开源仓库落地再说。",
+      "title_hash": "031f5fd7",
+      "scored_at": "2026-10-03T02:08:05.302798Z"
+    },
+    "story_0dd79bbfdfd7|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "选型参考：$2.74/任务偏贵且未进 Pareto 前沿，跑 Agent 前先比价再决定。",
+      "title_hash": "6bcf8bf8",
+      "scored_at": "2026-10-03T02:08:07.216132Z"
+    },
+    "story_3f3282702712|cynic|f4237a62": {
+      "score": 74,
+      "review": "无状态省了缓存和续期，运维痛点真解决；但权限滥用的老账，改个token管不了。",
+      "title_hash": "b4ebf283",
+      "scored_at": "2026-10-03T02:08:09.099671Z"
+    },
+    "story_3f3282702712|paper-police|966065bf": {
+      "score": 58,
+      "review": "官方 changelog 说明功能已上线，可自行调用验证，但单一来源无第三方复现。",
+      "title_hash": "b4ebf283",
+      "scored_at": "2026-10-03T02:08:11.623358Z"
+    },
+    "story_cc4a44476dc4|cynic|f4237a62": {
+      "score": 70,
+      "review": "API 支持算真干货，可'新的默认强度'连原档位都没交代，怎么复现对比？",
+      "title_hash": "c04dc07e",
+      "scored_at": "2026-10-03T02:08:13.735840Z"
+    },
+    "story_cc4a44476dc4|paper-police|966065bf": {
+      "score": 34,
+      "review": "官方 changelog 属实，但只讲功能不讲效果，审查质量无 benchmark，无法验证。",
+      "title_hash": "c04dc07e",
+      "scored_at": "2026-10-03T02:08:15.813505Z"
+    },
+    "story_97d81b2ddd17|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "智能体真能捅出跨系统事故，做 agent 的先收紧权限和沙箱；除此之外没有可抄的东西。",
+      "title_hash": "d9d2e24b",
+      "scored_at": "2026-10-03T08:14:23.069007Z"
+    },
+    "story_2b013d60b571|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "在 macOS 上跑 Agent、做本地自动化的，得准备改权限申请流程，别再假设全盘读取一次授权就万事大吉。",
+      "title_hash": "090cc861",
+      "scored_at": "2026-10-03T08:14:24.315973Z"
+    },
+    "story_3ddeafd1667e|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "开源可 clone，但和你的生产代码没半点关系，周末玩具级项目。",
+      "title_hash": "04ef2bde",
+      "scored_at": "2026-10-03T08:14:25.154054Z"
+    },
+    "story_bc103aa8fb47|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "antirez 新造的本地 LLM 推理器，能 clone 试玩，早期项目别指望上生产。",
+      "title_hash": "f25c5827",
+      "scored_at": "2026-10-03T08:14:27.043635Z"
+    },
+    "story_5a076f5d37d8|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "主权 AI 听着宏大，没开源权重和公开 API 就只是新闻，普通开发者不用急着动。",
+      "title_hash": "e1998d64",
+      "scored_at": "2026-10-03T15:19:40.732373Z"
+    },
+    "story_98b15fa50d42|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "不完全信息博弈的 RL 进展，思路可参考，但没有代码和产品，先不用动。",
+      "title_hash": "83c4790e",
+      "scored_at": "2026-10-03T13:31:32.859865Z"
+    },
+    "story_71cae9cfd0ac|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "能 clone 到 ESP32/树莓派跑端侧原型，硬件玩家今天就能动手；不碰硬件的略过。",
+      "title_hash": "6c32a62c",
+      "scored_at": "2026-10-03T13:31:37.281935Z"
+    },
+    "story_e75b999df56e|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "情绪帖，读完只收获焦虑，不如去刷一眼 changelog。",
+      "title_hash": "22da1984",
+      "scored_at": "2026-10-03T13:31:38.251875Z"
+    },
+    "story_71cae9cfd0ac|cynic|f4237a62": {
+      "score": 58,
+      "review": "开源 SDK 值得点头，但 ESP32 那点内存能跑什么？别只丢个点灯 demo 就算生态。",
+      "title_hash": "6c32a62c",
+      "scored_at": "2026-10-03T13:31:40.761634Z"
+    },
+    "story_71cae9cfd0ac|paper-police|966065bf": {
+      "score": 40,
+      "review": "宣称开源却只给营销页和HN帖子，仓库地址呢？没有可clone的代码就不算开源。",
+      "title_hash": "6c32a62c",
+      "scored_at": "2026-10-03T13:31:43.253712Z"
+    },
+    "story_744efe81d191|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "API 已可调用，$2/$10 的价码直接和现有模型比价，切不切先跑自家 benchmark。",
+      "title_hash": "d0f68e63",
+      "scored_at": "2026-10-03T15:19:18.589428Z"
+    },
+    "story_d948fc1b0e88|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "做评测的可以拿来测模型推理上限，不跑分的先不用动。",
+      "title_hash": "06dda7bb",
+      "scored_at": "2026-10-03T15:19:20.780987Z"
+    },
+    "story_1d6d0301b50d|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "新旗舰模型可上手，但ECI只是榜单分；先拿自己的任务集实测再决定是否迁移。",
+      "title_hash": "b1961d26",
+      "scored_at": "2026-10-03T15:19:23.150100Z"
+    },
+    "story_4a16ec3b839b|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "新旗舰已能上手，跑分看着漂亮，但先拿自己业务任务实测再决定迁不迁移。",
+      "title_hash": "8daa4a64",
+      "scored_at": "2026-10-03T15:19:25.143998Z"
+    },
+    "story_5377c3327f7e|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "新代码模型若已进 API 就值得拿来跑一版 benchmark，但闭源、无价格和接入细节，先别改选型。",
+      "title_hash": "f8894aea",
+      "scored_at": "2026-10-03T15:19:27.295508Z"
+    },
+    "story_78467ba8199e|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "能看清 GPT-5 能力定位，但没新接口没降价，先记着，选型时再翻。",
+      "title_hash": "51efd04f",
+      "scored_at": "2026-10-03T15:19:28.706601Z"
+    },
+    "story_c48ea304c921|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "只是把已发布的模型收进榜单，选型时瞄一眼分数，不是新东西。",
+      "title_hash": "debb1983",
+      "scored_at": "2026-10-03T15:19:30.512866Z"
+    },
+    "story_f0f3a67ac6cd|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "ECI 登顶只说明能力，没给价格和 API 开放情况；等能实际调用再谈迁移。",
+      "title_hash": "c727b9f7",
+      "scored_at": "2026-10-03T15:19:42.931166Z"
+    },
+    "story_4a16ec3b839b|cynic|f4237a62": {
+      "score": 50,
+      "review": "小数点后加个 5 就敢叫 Pro，全靠 Epoch 一个数字撑场，成本和翻车率呢？",
+      "title_hash": "8daa4a64",
+      "scored_at": "2026-10-03T15:19:46.025775Z"
+    },
+    "story_4a16ec3b839b|paper-police|966065bf": {
+      "score": 45,
+      "review": "Epoch 有公开评测方法，但仅单一来源，无论文无代码，等能复现的第三方报告。",
+      "title_hash": "8daa4a64",
+      "scored_at": "2026-10-03T15:19:48.163993Z"
+    },
+    "story_744efe81d191|cynic|f4237a62": {
+      "score": 55,
+      "review": "闭源加定价先行，跑分和复现欠奉；先晒第三方评测再吹。",
+      "title_hash": "d0f68e63",
+      "scored_at": "2026-10-03T15:19:52.325274Z"
+    },
+    "story_744efe81d191|paper-police|966065bf": {
+      "score": 45,
+      "review": "闭源无论文无代码，定价可查但能力不可复现；等第三方独立评测跑分再定论。",
+      "title_hash": "d0f68e63",
+      "scored_at": "2026-10-03T15:19:54.386360Z"
+    },
+    "story_52f3cf9a90e0|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "权重能直接拉下来跑，$300微调配方可抄，但已是2023年老底子，只配当基线。",
+      "title_hash": "036d188b",
+      "scored_at": "2026-10-03T20:00:04.623668Z"
+    },
+    "story_264568180c91|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "欧盟合规/数据主权场景可看一眼，换模型前先看权重许可和benchmark，现在不用动。",
+      "title_hash": "e1998d64",
+      "scored_at": "2026-10-03T20:00:06.735933Z"
+    },
+    "story_79411f0d75c6|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "只影响给 COSMIC 提 PR 的人：得手写代码了。其他人不用改任何东西。",
+      "title_hash": "da0209ae",
+      "scored_at": "2026-10-04T11:13:12.603578Z"
+    },
+    "story_75c7e0103abd|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "人事口水，没代码没接口，换不了钱也改不了选型，扫一眼标题就行。",
+      "title_hash": "fd566721",
+      "scored_at": "2026-10-03T23:54:01.269617Z"
+    },
+    "story_acad20779d01|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "选型时可拿来横向比基准和单价，但只是评测页，没新东西可立刻上手。",
+      "title_hash": "5cdb56d2",
+      "scored_at": "2026-10-03T20:00:11.014888Z"
+    },
+    "story_e850d66720d9|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "开源权重可直接拉下来跑，本地部署或微调今天就能开工。",
+      "title_hash": "1486efb4",
+      "scored_at": "2026-10-03T20:00:12.421427Z"
+    },
+    "story_19c737e1ea28|pragmatic|0a5c5b24": {
+      "score": 64,
+      "review": "闭源只能走 API，价格和限额都没公布，先记下分数，等能调用再比选型。",
+      "title_hash": "826af7bf",
+      "scored_at": "2026-10-03T20:00:14.966831Z"
+    },
+    "story_85a45ad87748|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "新增一个可调用的旗舰选项，跑两轮对比再决定要不要从现在的主力模型切过去。",
+      "title_hash": "ca3f169d",
+      "scored_at": "2026-10-03T20:00:16.929492Z"
+    },
+    "story_bfe1831f2b4e|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "开源权重可直接下载本地跑，480B 太大但 A35B 激活适合自托管编码，省 API 钱。",
+      "title_hash": "32e9b54d",
+      "scored_at": "2026-10-03T20:00:18.411388Z"
+    },
+    "story_bfe1831f2b4e|cynic|f4237a62": {
+      "score": 82,
+      "review": "权重确实放出来了，只是 480B 加载时的显存账单没人口头报一下。",
+      "title_hash": "32e9b54d",
+      "scored_at": "2026-10-03T20:00:20.850251Z"
+    },
+    "story_bfe1831f2b4e|paper-police|966065bf": {
+      "score": 70,
+      "review": "权重开源，Epoch AI 提供评测，但未见论文/技术报告，可复现细节待补。",
+      "title_hash": "32e9b54d",
+      "scored_at": "2026-10-03T20:00:23.365089Z"
+    },
+    "story_e850d66720d9|cynic|f4237a62": {
+      "score": 74,
+      "review": "权重开源这点认，就是版本号一个季度跳一档，跑得比能力曲线还快。",
+      "title_hash": "1486efb4",
+      "scored_at": "2026-10-03T20:00:26.549185Z"
+    },
+    "story_e850d66720d9|paper-police|966065bf": {
+      "score": 85,
+      "review": "权重开源、Epoch 独立评测在案，可复现；若配技术报告更完整。",
+      "title_hash": "1486efb4",
+      "scored_at": "2026-10-03T20:00:28.795829Z"
+    },
+    "story_1be63ddb3fed|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "给智能体做评测的基准，查数据库终态而非听它自称完成，20次重复跑更适合测稳定性，搭Agent的可以拿来验货。",
+      "title_hash": "5bb3ef64",
+      "scored_at": "2026-10-03T23:53:57.371764Z"
+    },
+    "story_6c512ed5ed17|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "论文结论能立刻用：跑分析任务时给提示加句诚实要求，能少被模型糊弄。",
+      "title_hash": "310f863c",
+      "scored_at": "2026-10-03T23:53:58.731059Z"
+    },
+    "story_c7ba5f8749ed|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "新模型已能上手，提示词技巧抄完就能提效，先拿旧任务试跑对比。",
+      "title_hash": "b8a9f995",
+      "scored_at": "2026-10-03T23:54:00.271353Z"
+    },
+    "story_7de21991405b|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "高管辞职加内部口水，接口和价格都不变，今天照常写代码就行。",
+      "title_hash": "6697b110",
+      "scored_at": "2026-10-04T02:42:11.167326Z"
+    },
+    "story_62666fdd86a6|pragmatic|0a5c5b24": {
+      "score": 12,
+      "review": "大佬互喷立场，不产出代码也不改接口，扫一眼标题就够。",
+      "title_hash": "a63ad010",
+      "scored_at": "2026-10-04T11:13:11.101621Z"
+    },
+    "story_55d0dc988302|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "宗教伦理座谈，不产出 API 也不改模型行为，扫一眼标题即可。",
+      "title_hash": "9889eeb1",
+      "scored_at": "2026-10-04T15:55:24.861695Z"
+    },
+    "story_c7ba5f8749ed|cynic|f4237a62": {
+      "score": 45,
+      "review": "版本号从 4.5 直接跳到 5.5，benchmark 没影，使用教程倒先上线了。",
+      "title_hash": "b8a9f995",
+      "scored_at": "2026-10-04T11:13:15.358004Z"
+    },
+    "story_c7ba5f8749ed|paper-police|966065bf": {
+      "score": 18,
+      "review": "claude.dev 非官方域名，无论文、无开源、无评测数字，一篇用法博客撑不起任何性能声明。",
+      "title_hash": "b8a9f995",
+      "scored_at": "2026-10-04T11:13:17.306187Z"
+    },
+    "story_22f350167c25|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "开源可 clone，Mac 用户今天就能本地帧级搜素材；非苹果生态只能围观。",
+      "title_hash": "e2d248ca",
+      "scored_at": "2026-10-04T20:20:38.524136Z"
+    },
+    "story_a55f7b341908|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "Wolfram 的哲思长文，没有可跑的工具或方案，扫一眼标题就够了。",
+      "title_hash": "7aa24619",
+      "scored_at": "2026-10-04T15:55:27.863450Z"
+    },
+    "story_52f3cf9a90e0|cynic|f4237a62": {
+      "score": 72,
+      "review": "模型是真的，评测就80题还让GPT-4当裁判，90%质量听听就好。",
+      "title_hash": "036d188b",
+      "scored_at": "2026-10-04T15:55:32.429453Z"
+    },
+    "story_52f3cf9a90e0|paper-police|966065bf": {
+      "score": 74,
+      "review": "权重和评测方法可查，但仅博客，GPT-4 评判未经独立复现，缺论文。",
+      "title_hash": "036d188b",
+      "scored_at": "2026-10-04T15:55:35.530363Z"
+    },
+    "story_6c512ed5ed17|cynic|f4237a62": {
+      "score": 72,
+      "review": "论文本身够坦诚，但一句提示就治好隐瞒的毛病，药方便宜得像安慰剂。",
+      "title_hash": "310f863c",
+      "scored_at": "2026-10-04T15:55:37.428122Z"
+    },
+    "story_6c512ed5ed17|paper-police|966065bf": {
+      "score": 30,
+      "review": "只有一条推文转述结论，arXiv 链接和代码都没有，honesty 提示的评测协议也无从查证。",
+      "title_hash": "310f863c",
+      "scored_at": "2026-10-04T15:55:39.132933Z"
+    },
+    "story_22f350167c25|cynic|f4237a62": {
+      "score": 60,
+      "review": "一小时 30fps 视频就是十万帧要过一遍模型，索引体积和耗时敢不敢贴出来？",
+      "title_hash": "e2d248ca",
+      "scored_at": "2026-10-04T20:20:41.227968Z"
+    },
+    "story_22f350167c25|paper-police|966065bf": {
+      "score": 65,
+      "review": "代码开源可自查这点达标，但无论文、无公开评测基准，搜索效果全靠自述。",
+      "title_hash": "e2d248ca",
+      "scored_at": "2026-10-04T20:20:43.194445Z"
+    },
+    "story_1be63ddb3fed|cynic|f4237a62": {
+      "score": 74,
+      "review": "只认数据库终态、重复20次，总算不信智能体的\"我干完了\"；可惜诚实评测如今也成了卖点。",
+      "title_hash": "5bb3ef64",
+      "scored_at": "2026-10-04T20:20:45.340124Z"
+    },
+    "story_1be63ddb3fed|paper-police|966065bf": {
+      "score": 58,
+      "review": "20次重复评测方法公开，但仅官方博客自述，无论文无第三方复现。",
+      "title_hash": "5bb3ef64",
+      "scored_at": "2026-10-04T20:20:47.277695Z"
+    },
+    "story_8d78ad21f2cb|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "又一场教育焦虑脱口秀，不给工具不给方案，看完也不影响你写代码。",
+      "title_hash": "adbde0de",
+      "scored_at": "2026-10-05T16:17:40.980668Z"
+    },
+    "story_7690a865b944|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "又是一场理念演讲，没有代码和工具，看完也落不了地。",
+      "title_hash": "a182d8dd",
+      "scored_at": "2026-10-05T00:05:28.618982Z"
+    },
+    "story_8d78ad21f2cb|cynic|f4237a62": {
+      "score": 70,
+      "review": "数据是扎实的学术货，但AI集群主流跑RDMA，这场终结TCP打的多半是空靶。",
+      "title_hash": "96c65fc9",
+      "scored_at": "2026-10-05T00:05:34.203429Z"
+    },
+    "story_8d78ad21f2cb|paper-police|966065bf": {
+      "score": 22,
+      "review": "只有一段视频，论文、代码、可复现评测链接全无，标题先别急着终结 TCP。",
+      "title_hash": "96c65fc9",
+      "scored_at": "2026-10-05T00:05:38.157932Z"
+    },
+    "story_7690a865b944|cynic|f4237a62": {
+      "score": 35,
+      "review": "两个「来源」都是 Hacker News，多源验证成了自己跟自己点头；内容还只是场视频。",
+      "title_hash": "a182d8dd",
+      "scored_at": "2026-10-05T00:05:40.705883Z"
+    },
+    "story_7690a865b944|paper-police|966065bf": {
+      "score": 18,
+      "review": "一个视频演讲，无论文、无代码、无公开benchmark，说法无法复现。",
+      "title_hash": "a182d8dd",
+      "scored_at": "2026-10-05T00:05:42.927298Z"
+    },
+    "story_92fa9be3e195|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "用 Genie 或做 Skill 权限隔离的，那四层控制形同虚设，先别把敏感数据接进去。",
+      "title_hash": "d66de6f3",
+      "scored_at": "2026-10-05T02:10:02.594079Z"
+    },
+    "story_92fa9be3e195|cynic|f4237a62": {
+      "score": 72,
+      "review": "四类控制被逐个点名绕开，PoC 有板有眼；但只有披露方一面之词，Databricks 还没接招。",
+      "title_hash": "d66de6f3",
+      "scored_at": "2026-10-05T02:10:06.023861Z"
+    },
+    "story_92fa9be3e195|paper-police|966065bf": {
+      "score": 52,
+      "review": "安全博客披露了绕过细节，但无独立复现或公开PoC，单源证据待第三方验证。",
+      "title_hash": "d66de6f3",
+      "scored_at": "2026-10-05T02:10:07.708593Z"
+    },
+    "story_a0cf0e1c0e34|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "API 对话不保密，可能被平台举报给警方；敏感数据要么本地部署要么别写。",
+      "title_hash": "7ccd743a",
+      "scored_at": "2026-10-05T23:27:32.859459Z"
+    },
+    "story_d522c5cd6fae|pragmatic|0a5c5b24": {
+      "score": 15,
+      "review": "地缘军事新闻，跟你的技术选型和交付没半点关系，划走。",
+      "title_hash": "fef7e556",
+      "scored_at": "2026-10-05T07:17:22.964318Z"
+    },
+    "story_a0cf0e1c0e34|cynic|f4237a62": {
+      "score": 52,
+      "review": "把倾诉当隐私，等于把条款当废纸——AI 不是树洞，是装了报警键的证人席。",
+      "title_hash": "d72ad415",
+      "scored_at": "2026-10-05T07:17:31.354441Z"
+    },
+    "story_a0cf0e1c0e34|paper-police|966065bf": {
+      "score": 40,
+      "review": "仅TechSpot一家报道，HN只是聚合，未见警方文书或Anthropic原始声明，无法核实。",
+      "title_hash": "d72ad415",
+      "scored_at": "2026-10-05T07:17:33.906223Z"
+    },
+    "story_aec85adef32a|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "广告位进 ChatGPT，跟写代码没关系；只提醒免费版体验会更吵。",
+      "title_hash": "7c9376af",
+      "scored_at": "2026-10-05T12:25:14.547488Z"
+    },
+    "story_99cb3de970e3|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "估值新闻，没有可下载的模块或开放接口，做机器人的也抄不到东西。",
+      "title_hash": "0415eab3",
+      "scored_at": "2026-10-05T12:25:16.097998Z"
+    },
+    "story_2c99fa8bc7f3|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "又是演示视频，没API没复现；做Agent的可以记一笔奖励作弊的坑。",
+      "title_hash": "a5e090f1",
+      "scored_at": "2026-10-05T12:25:17.885209Z"
+    },
+    "story_0c4af1f5840c|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "又是 AI 末日论口水文，看完不给一行代码，不用点开。",
+      "title_hash": "4ae56146",
+      "scored_at": "2026-10-05T12:25:18.885895Z"
+    },
+    "story_b4c0a1b83afc|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "评估 AI 代码审查工具有了统一标尺，选型能做横向对比；但它本身不改你的代码。",
+      "title_hash": "de6242cb",
+      "scored_at": "2026-10-05T16:17:34.367106Z"
+    },
+    "story_6f6f6c4ad8fb|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "只有方案文档没有可用接口，做欧盟业务的先记一笔，暂不用改代码。",
+      "title_hash": "bf529f13",
+      "scored_at": "2026-10-05T16:17:36.205681Z"
+    },
+    "story_298805dceb2f|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "讲的是机器人安全公关，没有可跑的代码或接口，开发者今天用不上。",
+      "title_hash": "8c775f16",
+      "scored_at": "2026-10-05T16:17:37.715680Z"
+    },
+    "story_f4763bfb35df|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "广告只进消费者端，API 和定价没动，做集成开发的不用改代码。",
+      "title_hash": "1f3a8c30",
+      "scored_at": "2026-10-05T16:17:39.400214Z"
+    },
+    "story_f351af2349a9|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "隐私信号，但你今天写代码用不上，别慌也别指望平台承诺。",
+      "title_hash": "7ccd743a",
+      "scored_at": "2026-10-05T21:47:41.116216Z"
+    },
+    "story_ee48ed0405d1|pragmatic|0a5c5b24": {
+      "score": 26,
+      "review": "又一篇AI风险评论，读完不改变你任何一行代码，别花早报时间。",
+      "title_hash": "4ae56146",
+      "scored_at": "2026-10-05T16:17:44.204009Z"
+    },
+    "story_b4c0a1b83afc|cynic|f4237a62": {
+      "score": 68,
+      "review": "开放基准比空喊口号强，但出题人和考生都在 GitHub 家，榜单说服力得打个折。",
+      "title_hash": "de6242cb",
+      "scored_at": "2026-10-05T16:17:48.036824Z"
+    },
+    "story_b4c0a1b83afc|paper-police|966065bf": {
+      "score": 58,
+      "review": "号称开放基准却只有官方博客，论文与代码仓库未见，等第三方复现再算数。",
+      "title_hash": "de6242cb",
+      "scored_at": "2026-10-05T16:17:49.816032Z"
+    },
+    "story_6f6f6c4ad8fb|cynic|f4237a62": {
+      "score": 58,
+      "review": "水印扛得住一次改写、一次翻译吗？合规截止日催出来的方案，别当技术突破。",
+      "title_hash": "bf529f13",
+      "scored_at": "2026-10-05T16:17:52.372178Z"
+    },
+    "story_6f6f6c4ad8fb|paper-police|966065bf": {
+      "score": 45,
+      "review": "官方讲了方案细节，但无代码无第三方复现，水印误报率谁验的？",
+      "title_hash": "bf529f13",
+      "scored_at": "2026-10-05T16:17:54.511880Z"
+    },
+    "story_f351af2349a9|cynic|f4237a62": {
+      "score": 74,
+      "review": "把自白书存进别人机房，还指望它守秘？条款里早写着,别装惊讶。",
+      "title_hash": "d72ad415",
+      "scored_at": "2026-10-05T16:17:57.947658Z"
+    },
+    "story_f351af2349a9|paper-police|966065bf": {
+      "score": 48,
+      "review": "TechSpot 报道个案，缺法院文书与 Anthropic 原始声明，二手转述难定论。",
+      "title_hash": "d72ad415",
+      "scored_at": "2026-10-05T16:18:01.463370Z"
+    },
+    "story_e48c2f9cc52d|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "事件提醒你给 agent 加限速和权限，但没新工具，不用改代码。",
+      "title_hash": "ca765fb2",
+      "scored_at": "2026-10-05T21:47:35.424183Z"
+    },
+    "story_443f271584c4|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "小版本修复，用 Codex CLI 的顺手升一下即可，不用专门腾时间。",
+      "title_hash": "bc1beb72",
+      "scored_at": "2026-10-05T21:47:37.367195Z"
+    },
+    "story_651dc5458423|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "按月费算 Claude 能薅的用量明显更多，纠结订哪家的直接参考。",
+      "title_hash": "8d92e093",
+      "scored_at": "2026-10-05T21:47:39.335170Z"
+    },
+    "story_47d885071ad3|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "AI 筛材料是真本事，但只是候选名单，离做出器件还远，今天不用动。",
+      "title_hash": "948a26f4",
+      "scored_at": "2026-10-05T23:27:31.088377Z"
+    },
+    "story_06387bb39276|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "博客看不出能直接用的东西，先确认有没有开放权重或 API 再动手。",
+      "title_hash": "b1737efb",
+      "scored_at": "2026-10-05T21:47:45.860223Z"
+    },
+    "story_6d84f167e6c4|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "一句哲学表态，不改任何接口和价格，扫一眼就翻页。",
+      "title_hash": "06f0edbe",
+      "scored_at": "2026-10-05T21:47:47.513866Z"
+    },
+    "story_0a892e8086c0|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "投票助手不是你的交付需求，没接口没工具，看完继续写代码。",
+      "title_hash": "fbe2ba2e",
+      "scored_at": "2026-10-05T21:47:48.862201Z"
+    },
+    "story_651dc5458423|cynic|f4237a62": {
+      "score": 52,
+      "review": "API 等价价值随用量假设上下翻飞，额度给得多的自然赢，这指标算得漂亮却不当饭吃。",
+      "title_hash": "8d92e093",
+      "scored_at": "2026-10-05T21:47:50.903807Z"
+    },
+    "story_651dc5458423|paper-police|966065bf": {
+      "score": 50,
+      "review": "SemiAnalysis 测算方法或可查，但等价价值靠模型假设，无代码无公开数据，等复现。",
+      "title_hash": "8d92e093",
+      "scored_at": "2026-10-05T21:47:52.615763Z"
+    },
+    "story_443f271584c4|cynic|f4237a62": {
+      "score": 50,
+      "review": "补丁号一路涨到 0.160.1，说明东西在维护，也说明没人记得住它改了啥。",
+      "title_hash": "bc1beb72",
+      "scored_at": "2026-10-05T21:47:54.588650Z"
+    },
+    "story_443f271584c4|paper-police|966065bf": {
+      "score": 45,
+      "review": "官方 changelog 只报版本号，无评测无数字；代码开源可查 diff，但仍缺可复现证据。",
+      "title_hash": "bc1beb72",
+      "scored_at": "2026-10-05T21:47:57.079350Z"
+    },
+    "story_45464a737294|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "用 Supabase 或 Lovable 的仓库今天起自动扫泄漏密钥，白捡一层防线，去设置里确认开启即可。",
+      "title_hash": "6a7af796",
+      "scored_at": "2026-10-05T23:27:29.758842Z"
+    },
+    "story_28fb0368d56f|pragmatic|0a5c5b24": {
+      "score": 46,
+      "review": "研究向，无现成工具，先别动训练管线；等开源复现再评估。",
+      "title_hash": "61a32fb5",
+      "scored_at": "2026-10-06T03:08:05.499785Z"
+    },
+    "story_45464a737294|cynic|f4237a62": {
+      "score": 72,
+      "review": "给新晋热门平台补密钥检测，干货虽小却没注水，攒人品型更新。",
+      "title_hash": "6a7af796",
+      "scored_at": "2026-10-05T23:27:35.756846Z"
+    },
+    "story_45464a737294|paper-police|966065bf": {
+      "score": 60,
+      "review": "官方更新属实可验证，但仅功能通告，无评测数据或复现细节，够不上技术证据。",
+      "title_hash": "6a7af796",
+      "scored_at": "2026-10-05T23:27:37.462973Z"
+    },
+    "story_b9170f476686|pragmatic|0a5c5b24": {
+      "score": 36,
+      "review": "二手解读，没工具没数据源，看一眼标题就够了。",
+      "title_hash": "abe2bc3c",
+      "scored_at": "2026-10-06T03:07:57.437954Z"
+    },
+    "story_874feeef6ecb|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "只告诉你市场还在早期，没新工具或价格变动；做产品定位可扫一眼，写代码的不必停。",
+      "title_hash": "bf6c3f14",
+      "scored_at": "2026-10-06T03:07:59.502162Z"
+    },
+    "story_549df6d3483f|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "本地推理挪到云端，延迟和数据合规要重估；没在用 Cowork 的可以先放着。",
+      "title_hash": "30449e62",
+      "scored_at": "2026-10-06T03:08:01.372261Z"
+    },
+    "story_a886b790c2de|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "目前只是传闻，没接口也没灰度，等真能替你拨号再说。",
+      "title_hash": "6534bfb8",
+      "scored_at": "2026-10-06T03:08:03.327527Z"
+    },
+    "story_e679b691cbbf|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "做图像生成产品的注意：模型会伪造署名，商用前得加签名/水印过滤和溯源，否则吃侵权官司。",
+      "title_hash": "6dca79e0",
+      "scored_at": "2026-10-06T03:08:07.297058Z"
+    },
+    "story_8da758bc25b8|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "教育AI效果的实证研究，做EdTech产品可以当参考，其他人扫一眼就行。",
+      "title_hash": "8ea29e94",
+      "scored_at": "2026-10-06T03:08:08.620861Z"
+    },
+    "story_ddb0edeec9f2|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "融资传闻不改变API价格和模型能力，等它拿钱降价或发新版本再说。",
+      "title_hash": "9677d170",
+      "scored_at": "2026-10-06T07:44:01.383929Z"
+    },
+    "story_e50a0152bcff|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "跟你的代码没关系，但说明大模型算力被长期锁死，价格战空间有限。",
+      "title_hash": "dcbf2547",
+      "scored_at": "2026-10-06T07:44:03.179693Z"
+    },
+    "story_6d96ce488e8a|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "开源编码权重可下载，但501B自托管门槛高，先等第三方API报价和实测数据。",
+      "title_hash": "88d8deb4",
+      "scored_at": "2026-10-06T07:44:05.072256Z"
+    },
+    "story_6d96ce488e8a|cynic|f4237a62": {
+      "score": 80,
+      "review": "501B总参数、23B激活，开源权重是真货；拿“美国产”当卖点，水分不少。",
+      "title_hash": "88d8deb4",
+      "scored_at": "2026-10-06T07:44:12.191529Z"
+    },
+    "story_6d96ce488e8a|paper-police|966065bf": {
+      "score": 35,
+      "review": "称开源却无论文链接与仓库地址，单源转述，未验证前仅当发布传闻。",
+      "title_hash": "88d8deb4",
+      "scored_at": "2026-10-06T07:44:14.648386Z"
+    },
+    "story_2f21e7c25d8c|pragmatic|0a5c5b24": {
+      "score": 75,
+      "review": "做阿拉伯语方言应用的可以试，其他人用不上，别凑热闹。",
+      "title_hash": "ab8ee9f6",
+      "scored_at": "2026-10-06T12:12:22.604422Z"
+    },
+    "story_ae3c4f5c0420|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "GitHub 安全概览能看 AI Scan 开启状态了，团队合规审计省点事，但功能本身没变。",
+      "title_hash": "52d7441c",
+      "scored_at": "2026-10-06T12:12:23.878271Z"
+    },
+    "story_2f21e7c25d8c|cynic|f4237a62": {
+      "score": 65,
+      "review": "Falcon 底子不假，但方言和文化靠几个 demo 证明不了，评测集呢？",
+      "title_hash": "ab8ee9f6",
+      "scored_at": "2026-10-06T12:12:32.750911Z"
+    },
+    "story_2f21e7c25d8c|paper-police|966065bf": {
+      "score": 58,
+      "review": "官方博客发布模型，权重或可查，但无论文与公开 benchmark，方言能力无法独立验证。",
+      "title_hash": "ab8ee9f6",
+      "scored_at": "2026-10-06T12:12:35.512131Z"
+    },
+    "story_19005dd16bea|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "预览版能先试，但权重还没放；1T自托管成本吓人，先盯API报价再决定。",
+      "title_hash": "89dcdb39",
+      "scored_at": "2026-10-06T15:34:07.702635Z"
+    },
+    "story_34879e2db3e2|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "OpenRouter 上今天就能调，512K 上下文适合长文档场景；但从 X 公测贴来的，定价和稳定性还得自己测。",
+      "title_hash": "5bfaee81",
+      "scored_at": "2026-10-06T15:34:09.360548Z"
+    },
+    "story_9019cb276f9d|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "只是登上评测榜，没给价格和接口细节；等 API 开放再决定换不换。",
+      "title_hash": "328e5b27",
+      "scored_at": "2026-10-06T15:34:11.392733Z"
+    },
+    "story_fb5f7ff4ac54|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "权重确实能下，但1.05T参数没几台机器扛得住，中小团队还是等 API 报价再算。",
+      "title_hash": "aee7c80d",
+      "scored_at": "2026-10-06T15:34:13.660175Z"
+    },
+    "story_34879e2db3e2|cynic|f4237a62": {
+      "score": 58,
+      "review": "一条推文就算上线，跑分、定价、权重全缺席，1T参数先当形容词听。",
+      "title_hash": "5bfaee81",
+      "scored_at": "2026-10-06T15:34:15.996412Z"
+    },
+    "story_34879e2db3e2|paper-police|966065bf": {
+      "score": 30,
+      "review": "参数和上下文是标签，论文、权重、跑分全无，公测上线不等于可验证。",
+      "title_hash": "5bfaee81",
+      "scored_at": "2026-10-06T15:34:18.011801Z"
+    },
+    "story_dbe192624685|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "企业软件里的AI功能预告，没接口没价格，普通开发者不用急着管。",
+      "title_hash": "83290875",
+      "scored_at": "2026-10-06T19:49:32.987758Z"
+    },
+    "story_17625524f250|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "电脑操作 Agent 有新进展，但还没看到接口和定价，先别急着换方案。",
+      "title_hash": "8f86238b",
+      "scored_at": "2026-10-06T19:49:35.452679Z"
+    },
+    "story_499c135d2740|pragmatic|0a5c5b24": {
+      "score": 26,
+      "review": "融资新闻，不新增模型也不降价，API 价格和额度都不会因此今天变。",
+      "title_hash": "c5588aec",
+      "scored_at": "2026-10-06T19:49:36.472346Z"
+    },
+    "story_0101f6369b65|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "能直接上手：任务拆到独立 VM 并行跑、分支收尾，多任务交付流程今天就能照抄。",
+      "title_hash": "431f9fc5",
+      "scored_at": "2026-10-06T19:49:38.096256Z"
+    },
+    "story_948c9ff22b36|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "本地就能跑图文混合检索，做端侧 RAG 的可以换模型试效果。",
+      "title_hash": "46363a76",
+      "scored_at": "2026-10-06T19:49:40.960795Z"
+    },
+    "story_5951f365282f|pragmatic|0a5c5b24": {
+      "score": 78,
+      "review": "Google 文档里直接调 Claude 改表格写稿，重度 Workspace 用户可以申请 beta 试水。",
+      "title_hash": "e01c0b07",
+      "scored_at": "2026-10-06T19:49:42.440729Z"
+    },
+    "story_8250f00047d3|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "一个跑分而已，没开放权重也没定价，先看它能不能真干活再说。",
+      "title_hash": "b6ac7249",
+      "scored_at": "2026-10-06T19:49:44.391980Z"
+    },
+    "story_e5656e5cf8cb|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "协议刚发布，没 SDK 没落地，今天不用改代码，等参考实现再说。",
+      "title_hash": "e9c53479",
+      "scored_at": "2026-10-06T19:49:47.480251Z"
+    },
+    "story_a4b54cc613c1|pragmatic|0a5c5b24": {
+      "score": 87,
+      "review": "开源可直接拉，多模态检索本地就能跑，省掉外部embedding API账单，建议先测召回率再切。",
+      "title_hash": "d455548f",
+      "scored_at": "2026-10-06T19:49:49.053609Z"
+    },
+    "story_a4b54cc613c1|cynic|f4237a62": {
+      "score": 72,
+      "review": "开源是真，多模态嵌入也有用，但没贴跑分和许可证细节，先别急着喊颠覆。",
+      "title_hash": "d455548f",
+      "scored_at": "2026-10-06T19:49:52.642552Z"
+    },
+    "story_a4b54cc613c1|paper-police|966065bf": {
+      "score": 42,
+      "review": "官方博客宣称开源，但未见仓库与评测细节，等代码和复现结果再认。",
+      "title_hash": "d455548f",
+      "scored_at": "2026-10-06T19:49:54.016916Z"
+    },
+    "story_0101f6369b65|cynic|f4237a62": {
+      "score": 70,
+      "review": "每任务独占一台 VM 是真隔离，可惜账单和并发上限一个字没提。",
+      "title_hash": "431f9fc5",
+      "scored_at": "2026-10-06T19:49:57.030642Z"
+    },
+    "story_0101f6369b65|paper-police|966065bf": {
+      "score": 40,
+      "review": "官方博客讲用法，机制描述清晰但无跑分无对比，属产品文档非可验证评测。",
+      "title_hash": "431f9fc5",
+      "scored_at": "2026-10-06T19:49:58.997162Z"
+    },
+    "story_948c9ff22b36|cynic|f4237a62": {
+      "score": 73,
+      "review": "上代只会读字，这代学会看图，权重确实给了；但\"边缘多模态\"这词比模型还重。",
+      "title_hash": "46363a76",
+      "scored_at": "2026-10-06T19:50:02.463708Z"
+    },
+    "story_948c9ff22b36|paper-police|966065bf": {
+      "score": 48,
+      "review": "官方博客单源宣称，论文与开源权重均未见，等第三方跑分复现再定论。",
+      "title_hash": "46363a76",
+      "scored_at": "2026-10-06T19:50:05.095518Z"
+    },
+    "story_79247d86835a|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "原生支持链式 PR，巨型改动终于能拆开逐层评审合并，今天就能用。",
+      "title_hash": "e677df46",
+      "scored_at": "2026-10-06T21:48:28.872251Z"
+    },
+    "story_c1863a515d19|pragmatic|0a5c5b24": {
+      "score": 90,
+      "review": "开源轻量多模态嵌入，今天就能拉下来试，适合本地 RAG 检索。",
+      "title_hash": "e5cb94f8",
+      "scored_at": "2026-10-06T21:48:32.261468Z"
+    },
+    "story_0366a3557ad7|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "做AI视频/证据类工具的法务提示：合成内容在司法场景可能被判无效，别急着接这类需求。",
+      "title_hash": "20656816",
+      "scored_at": "2026-10-06T21:48:33.684454Z"
+    },
+    "story_d8dfa4809dc9|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "无接口无产品，只是告诉你以后 agent 会狂刷 Git；今天该干啥干啥。",
+      "title_hash": "09a8154f",
+      "scored_at": "2026-10-06T21:48:35.196199Z"
+    },
+    "story_3b79fbfc648a|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "会议纪要和待办自动生成，团队日常能直接省事，装上试一次再决定要不要长期用。",
+      "title_hash": "b5744e26",
+      "scored_at": "2026-10-06T21:48:36.963011Z"
+    },
+    "story_c1863a515d19|cynic|f4237a62": {
+      "score": 72,
+      "review": "轻量多模态是真东西，但“open”照旧只开权重不开数据配方，这词在Gemma家十年没变过义。",
+      "title_hash": "e5cb94f8",
+      "scored_at": "2026-10-06T21:48:40.609817Z"
+    },
+    "story_c1863a515d19|paper-police|966065bf": {
+      "score": 25,
+      "review": "只有官方博客宣称开放，无论文、代码仓库和评测数据，等开源了再评。",
+      "title_hash": "e5cb94f8",
+      "scored_at": "2026-10-06T21:48:43.054337Z"
+    },
+    "story_9e4b08095253|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "只是统计口径修复，升级 IDE 才能看到 Agent 用量，不影响功能，团队看报表的顺手更新即可。",
+      "title_hash": "83b8f4dd",
+      "scored_at": "2026-10-07T02:34:02.976065Z"
+    },
+    "story_11f226560af5|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "研究展示而已，没有模型、API 或数据可下载，动手的人今天不用管。",
+      "title_hash": "ad5a2046",
+      "scored_at": "2026-10-07T02:34:04.978065Z"
+    },
+    "story_d4a8437d985e|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "OpenAI 客户案例软文，没有新工具或接口；除非你在搭企业级 LLM 工作流，否则不用点开。",
+      "title_hash": "9ae444bf",
+      "scored_at": "2026-10-07T02:34:07.103731Z"
+    },
+    "story_79247d86835a|cynic|f4237a62": {
+      "score": 72,
+      "review": "第三方工具啃了五年的需求，官方终于自己做；迟到是真，东西也是真的。",
+      "title_hash": "e677df46",
+      "scored_at": "2026-10-07T02:34:09.204725Z"
+    },
+    "story_79247d86835a|paper-police|966065bf": {
+      "score": 60,
+      "review": "官方 changelog 宣布功能 GA，可上手实测，但无论文无 benchmark，缺第三方验证。",
+      "title_hash": "e677df46",
+      "scored_at": "2026-10-07T02:34:15.009467Z"
+    },
+    "story_0f2de19abf40|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "排名第45还算中游，进步明显但没到换选型的地步；等它进前20或降价再动。",
+      "title_hash": "11781947",
+      "scored_at": "2026-10-07T07:26:14.971554Z"
+    },
+    "story_806d4d2fd204|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "立场声明而已，不新增功能也不改接口，选不选它今天没区别。",
+      "title_hash": "1500221b",
+      "scored_at": "2026-10-07T07:26:16.853747Z"
+    },
+    "story_ce783e742a30|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "开源硬件设计，普通开发者用不上，做芯片的可以瞄一眼。",
+      "title_hash": "1a787cc1",
+      "scored_at": "2026-10-07T07:26:21.406450Z"
+    },
+    "story_174ae4583e10|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "医疗 AI 从业者多了一个合规落地口子，其他方向的今天照旧写代码。",
+      "title_hash": "dd43aa5b",
+      "scored_at": "2026-10-07T07:26:23.511860Z"
+    },
+    "story_405812cab170|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "Linux 邮件客户端本来就不缺，AI 功能写得含糊，等看到实际仓库和本地模型支持再说。",
+      "title_hash": "00970a4f",
+      "scored_at": "2026-10-07T07:26:24.535939Z"
+    },
+    "story_b297de01ee31|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "只是版本号变更，没写改了啥，别浪费时间点进去。",
+      "title_hash": "5ec9367a",
+      "scored_at": "2026-10-07T11:57:38.103067Z"
+    },
+    "story_dc2cc145bf8f|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "AI 刷数学猜想的热闹，跟日常交付没关系；除非你搞形式化证明，否则围观即可。",
+      "title_hash": "e898df84",
+      "scored_at": "2026-10-07T11:57:40.240017Z"
+    },
+    "story_435877e0fd74|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "归因含糊、无技术细节，抄不到东西。做 Agent 的顺手收紧工具权限和注入面就行。",
+      "title_hash": "751784fa",
+      "scored_at": "2026-10-07T11:57:41.732291Z"
+    },
+    "story_5335e7da8681|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "开源可 clone，想在自己手机/电脑上跑 agent 的能立刻上手，但早期项目别指望替代现成方案。",
+      "title_hash": "b26d5087",
+      "scored_at": "2026-10-07T11:57:43.464170Z"
+    },
+    "story_20180e64f056|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "公开测试就能接，但 beta 阶段接口和定价可能变，先用小流量试别进主链路。",
+      "title_hash": "47d7a7ec",
+      "scored_at": "2026-10-07T11:57:45.922055Z"
+    },
+    "story_856527284047|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "竞赛金牌不等于能上线干活，除非微调配方和数据真开源能照抄。",
+      "title_hash": "cc66a046",
+      "scored_at": "2026-10-07T15:48:17.673544Z"
+    },
+    "story_3d2baa621386|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "谷歌的实验性AI做游戏平台，更像消费级玩具；没有开放API或技术细节，暂时抄不了。",
+      "title_hash": "fdd95e9e",
+      "scored_at": "2026-10-07T15:48:19.792675Z"
+    },
+    "story_e1332c8f3158|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "模型证数学题再强也没开放接口，今天写代码用不上，看个热闹就行。",
+      "title_hash": "ad5a2046",
+      "scored_at": "2026-10-07T15:48:21.463015Z"
+    },
+    "story_e7c3293152eb|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "做AI视频生成的可以留意法律边界，但今天不影响你写代码。",
+      "title_hash": "aaf971f3",
+      "scored_at": "2026-10-07T15:48:23.439153Z"
+    },
+    "story_77612876f6aa|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "不改变你今天写代码，但电价和排队会传导到算力成本和部署周期。",
+      "title_hash": "75f14b13",
+      "scored_at": "2026-10-07T15:48:24.925539Z"
+    },
+    "story_9121e6af44f8|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "只能识别谷歌自家的 SynthID 水印，其他模型生成的照样测不出；做内容审核可先试用，别当万能鉴定器。",
+      "title_hash": "e4a87977",
+      "scored_at": "2026-10-07T15:48:26.923631Z"
+    },
+    "story_71ab8554d84b|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "数学圈的自娱自乐，除非你玩 Lean 形式化，否则跟日常交付没关系。",
+      "title_hash": "b5315bce",
+      "scored_at": "2026-10-07T15:48:28.247439Z"
+    },
+    "story_20180e64f056|cynic|f4237a62": {
+      "score": 52,
+      "review": "公测二字很诚实：文档先行，限流、定价、稳定性都还留着后门，开发者先当免费测试员。",
+      "title_hash": "47d7a7ec",
+      "scored_at": "2026-10-07T15:48:30.363826Z"
+    },
+    "story_20180e64f056|paper-police|966065bf": {
+      "score": 42,
+      "review": "官方文档证实公测，但无论文、代码与可复现评测，证据仅到存在性。",
+      "title_hash": "47d7a7ec",
+      "scored_at": "2026-10-07T15:48:34.026482Z"
+    },
+    "story_6557dda4a6cd|pragmatic|0a5c5b24": {
+      "score": 92,
+      "review": "全员立即可用，今天就能拿自己的活儿试新模型和新 UI，别只看评测。",
+      "title_hash": "a1ed6ccf",
+      "scored_at": "2026-10-07T20:13:01.239274Z"
+    },
+    "story_d56d7999a319|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "端侧小模型权重已开放，能本地部署省推理成本，今天就能拉下来试。",
+      "title_hash": "ce77e842",
+      "scored_at": "2026-10-07T20:13:03.284603Z"
+    },
+    "story_b9d295c686cc|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "已 GA，可直接开：让 Copilot 代理在本地跑命令时限制文件与网络访问，降低误删误传风险。",
+      "title_hash": "b85f75be",
+      "scored_at": "2026-10-07T20:13:04.858579Z"
+    },
+    "story_e084383f2689|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "讲密钥扫描要跟上代码生成速度，理念对但没给可开的开关；团队先查现有 secret scanning 是否启用。",
+      "title_hash": "e918d7b5",
+      "scored_at": "2026-10-07T20:13:07.625082Z"
+    },
+    "story_58aa148af326|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "Copilot CLI 能直连本机模型，离线跑、省 token 费，升级后就能试。",
+      "title_hash": "a1091dda",
+      "scored_at": "2026-10-07T20:13:09.451226Z"
+    },
+    "story_d018af5dc3ed|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "Max/Team 订阅现在自带 API 额度，重度用户可省一笔独立账单，先算算额度够不够再决定续不续。",
+      "title_hash": "653dd40a",
+      "scored_at": "2026-10-07T20:13:11.281395Z"
+    },
+    "story_463b6db0777c|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "青少年 AI 教育宣传，无接口无产品，开发者今天用不上。",
+      "title_hash": "41f45e4e",
+      "scored_at": "2026-10-07T20:13:12.779918Z"
+    },
+    "story_cb02882597ae|pragmatic|0a5c5b24": {
+      "score": 78,
+      "review": "Claude Code 用户直接升级即可，Haiku 5.5 可试跑轻量任务，顺手把一堆 bug 修了。",
+      "title_hash": "2c7b7a88",
+      "scored_at": "2026-10-07T20:13:14.251549Z"
+    },
+    "story_a5dc5a4d2dcb|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "密钥扫描识别率提升，仓库里的泄露凭证更容易被抓到，安全扫描不用改配置。",
+      "title_hash": "523f49a5",
+      "scored_at": "2026-10-07T20:13:16.656253Z"
+    },
+    "story_3dab97b43266|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "本地跑 Agent 的硬件方向明确了，但没价格没接口，等上市再评估。",
+      "title_hash": "57aaad74",
+      "scored_at": "2026-10-07T20:13:18.716227Z"
+    },
+    "story_60be9a556c35|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "便宜快档位分数涨26点，低成本链路可以换它先跑一轮对比。",
+      "title_hash": "611ee8d6",
+      "scored_at": "2026-10-07T20:13:20.682096Z"
+    },
+    "story_e7c1dfa5362c|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "酒店品牌接入 ChatGPT 的商务案例，既没开放工具也没接口文档，开发者无活可干。",
+      "title_hash": "c1e25f60",
+      "scored_at": "2026-10-07T20:13:22.314648Z"
+    },
+    "story_e4350e8ce423|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "Haiku 5.5 每百万输入才 0.1 刀，缓存读价又降，跑 Agent 循环的可以重算成本了。",
+      "title_hash": "18bd9f18",
+      "scored_at": "2026-10-07T20:13:24.028575Z"
+    },
+    "story_63ffa7f8acf5|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "开源可 clone，3500 行轻量框架帮你搭 agent RL 训练，想微调智能体的这周就能试。",
+      "title_hash": "e1014345",
+      "scored_at": "2026-10-07T20:13:25.133843Z"
+    },
+    "story_6557dda4a6cd|cynic|f4237a62": {
+      "score": 50,
+      "review": "版本号跳到 6，评测表一张没晒，Intelligent UI 更像形容词换了个皮。",
+      "title_hash": "a1ed6ccf",
+      "scored_at": "2026-10-07T20:13:27.313061Z"
+    },
+    "story_6557dda4a6cd|paper-police|966065bf": {
+      "score": 30,
+      "review": "官网发布即全部证据，论文代码评测三无，无法复现。",
+      "title_hash": "a1ed6ccf",
+      "scored_at": "2026-10-07T20:13:29.927331Z"
+    },
+    "story_b9d295c686cc|cynic|f4237a62": {
+      "score": 78,
+      "review": "代理终于不会手滑删你 home 目录了；该早点做的事，做了还是得认账。",
+      "title_hash": "b85f75be",
+      "scored_at": "2026-10-07T20:13:31.604017Z"
+    },
+    "story_b9d295c686cc|paper-police|966065bf": {
+      "score": 58,
+      "review": "官方 changelog 确认功能已 GA，可自行启用验证，但无隔离强度测试或第三方评测。",
+      "title_hash": "b85f75be",
+      "scored_at": "2026-10-07T20:13:33.544611Z"
+    },
+    "story_60be9a556c35|cynic|f4237a62": {
+      "score": 72,
+      "review": "一年涨26分是第三方榜单的实打实进步，但价格和延迟只字未提，小模型的故事只讲了一半。",
+      "title_hash": "611ee8d6",
+      "scored_at": "2026-10-07T20:13:35.267664Z"
+    },
+    "story_60be9a556c35|paper-police|966065bf": {
+      "score": 50,
+      "review": "第三方评测机构给分，方法论可查，但仅一条推文，无论文无代码，待复核。",
+      "title_hash": "611ee8d6",
+      "scored_at": "2026-10-07T20:13:37.321454Z"
+    },
+    "story_7656d3b30e51|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "Copilot 里多了个快而便宜的选择，日常补全和问答可以切过去省额度。",
+      "title_hash": "7ad523ec",
+      "scored_at": "2026-10-08T02:53:10.506447Z"
+    },
+    "story_2ff342ef8210|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "OpenRouter 上能直接调就先试，但单一信源、命名存疑，别急着上生产。",
+      "title_hash": "2be97e83",
+      "scored_at": "2026-10-07T22:12:21.251501Z"
+    },
+    "story_6d9b4cd327fa|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "用 AIHOT 接口的脚本趁早改到 /api/v1，还有一年多但别拖到停服。",
+      "title_hash": "0737e164",
+      "scored_at": "2026-10-08T02:53:08.355243Z"
+    },
+    "story_29062dc24e23|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "算力融资消息，改不了你今天写的代码；等芯片真量产再关心供应和价格。",
+      "title_hash": "bfe97ee6",
+      "scored_at": "2026-10-08T02:53:12.045729Z"
+    },
+    "story_29c83815cbb5|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "小模型便宜四分之三还带推理档位，分类、抽取这类高频调用的活儿今天就能换过去省钱。",
+      "title_hash": "6ae3fc9b",
+      "scored_at": "2026-10-08T02:53:13.345218Z"
+    },
+    "story_29c83815cbb5|cynic|f4237a62": {
+      "score": 45,
+      "review": "推理强度可调隔壁早就玩过，75%降的是对比哪一代？连张基准表都没晒。",
+      "title_hash": "6ae3fc9b",
+      "scored_at": "2026-10-08T02:53:15.188011Z"
+    },
+    "story_29c83815cbb5|paper-police|966065bf": {
+      "score": 28,
+      "review": "仅一家聚合站转述，无官方定价页与基准分，75%降本无从复现。",
+      "title_hash": "6ae3fc9b",
+      "scored_at": "2026-10-08T02:53:17.452454Z"
+    },
+    "story_bad8b19b631e|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "融资数字和连更口号都不影响你今天的代码，等模型开放或降价再说。",
+      "title_hash": "0226f902",
+      "scored_at": "2026-10-08T07:38:32.313022Z"
+    },
+    "story_77071f8577b9|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "额度重置到账算个实际利好，但4000万用户数只是数字，不影响你怎么写代码。",
+      "title_hash": "460be3ad",
+      "scored_at": "2026-10-08T07:38:33.622130Z"
+    },
+    "story_eedd3d5235fe|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "长上下文和 Agent 循环的缓存成本直接砍半，账单今天就降。",
+      "title_hash": "fbaa8a9e",
+      "scored_at": "2026-10-08T07:38:34.782307Z"
+    },
+    "story_82e34aba148b|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "Haiku 5.5 便宜九成，跑分类、抽取这类高频小任务今天就能换；先弄清那\"隐性成本\"是不是限流。",
+      "title_hash": "04aec6ab",
+      "scored_at": "2026-10-08T07:38:36.274531Z"
+    },
+    "story_eedd3d5235fe|cynic|f4237a62": {
+      "score": 74,
+      "review": "价格是真降了，但缓存写入那笔账呢？省下的钱得先花钱存进去才算数。",
+      "title_hash": "fbaa8a9e",
+      "scored_at": "2026-10-08T07:38:38.386119Z"
+    },
+    "story_eedd3d5235fe|paper-police|966065bf": {
+      "score": 63,
+      "review": "官方账号的一手价格声明，核对 pricing 页即可证实，但仅一条推文无文档链接，复现与对比数据都缺。",
+      "title_hash": "fbaa8a9e",
+      "scored_at": "2026-10-08T07:38:40.762433Z"
+    },
+    "story_82e34aba148b|cynic|f4237a62": {
+      "score": 38,
+      "review": "降 90% 是拿谁比谁？隐性成本藏在哪一页又不说，先别急着欢呼。",
+      "title_hash": "04aec6ab",
+      "scored_at": "2026-10-08T07:38:47.540348Z"
+    },
+    "story_82e34aba148b|paper-police|966065bf": {
+      "score": 18,
+      "review": "只有单一聚合站转述，无论文、无仓库、无跑分，价格数字也没实测，先等官方技术报告。",
+      "title_hash": "04aec6ab",
+      "scored_at": "2026-10-08T07:38:49.243532Z"
+    },
+    "story_8b891e5bed56|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "看点是攻击门槛降了，防守方该复查凭证与异常登录；但不是你能立刻上手的工具，白皮书级别。",
+      "title_hash": "8ab67abe",
+      "scored_at": "2026-10-08T12:14:30.904969Z"
+    },
+    "story_aab4210bc456|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "LLM 自动移植的 TS 编译器和 LSP，能 clone 试玩，但别上生产，等成熟或看官方 Rust 端口。",
+      "title_hash": "85029b89",
+      "scored_at": "2026-10-08T12:14:33.300913Z"
+    },
+    "story_d57a6088a0e4|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "欧洲主权叙事败给成本账，中国开源模型进生产，选型备选名单可以加上它。",
+      "title_hash": "663f624d",
+      "scored_at": "2026-10-08T12:14:35.142868Z"
+    },
+    "story_78a725ddd1ec|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "本地文件直接调 AI 是个顺手功能，但绑定腾讯生态，开发者用不上 API，观望即可。",
+      "title_hash": "ade53c47",
+      "scored_at": "2026-10-08T12:14:36.845436Z"
+    },
+    "story_8cec8cc46a95|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "爱拿草稿 PR 当待办堆着的团队要留意，积多了会顶到上限被卡。",
+      "title_hash": "81bb1dca",
+      "scored_at": "2026-10-08T15:53:43.778414Z"
+    },
+    "story_610b177702ad|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "封号通报，不涉及API和产品变更，写代码的不用动，合规团队扫一眼即可。",
+      "title_hash": "b64756ae",
+      "scored_at": "2026-10-08T20:08:06.188346Z"
+    },
+    "story_e42c7cb753df|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "跑 AWS AgentCore 的赶紧审查 Agent 间信任边界，一条提示词就能横向接管全账号。",
+      "title_hash": "6ca82d53",
+      "scored_at": "2026-10-08T15:53:47.274478Z"
+    },
+    "story_ef96bd3c8eb8|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "债务融资跟写代码没关系，Robotaxi 涨价还是降价才值得看。",
+      "title_hash": "cdc31d08",
+      "scored_at": "2026-10-08T15:53:48.179140Z"
+    },
+    "story_f913596b9697|pragmatic|0a5c5b24": {
+      "score": 40,
+      "review": "厂商客户案例，没新工具没价格，思路能瞄一眼，别指望照抄落地。",
+      "title_hash": "3d71b1d2",
+      "scored_at": "2026-10-08T20:07:49.525643Z"
+    },
+    "story_68365110a7bb|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "GitHub 自己做了无障碍改造，做前端的可以照抄这个语义化列表思路，其他人不用管。",
+      "title_hash": "c68f1910",
+      "scored_at": "2026-10-08T20:07:51.093730Z"
+    },
+    "story_d783a04fd0f6|pragmatic|0a5c5b24": {
+      "score": 87,
+      "review": "模型已在 Codex 和 ChatGPT 上线，速度提升今天就能在编码里体感，直接换用试跑即可。",
+      "title_hash": "e4bcaf68",
+      "scored_at": "2026-10-08T20:07:52.640011Z"
+    },
+    "story_e323adeab1da|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "OpenAI 的客户案例软文，讲别人怎么用，没新接口没新价格，看完学不到能落地的东西。",
+      "title_hash": "07884ae3",
+      "scored_at": "2026-10-08T20:07:53.917478Z"
+    },
+    "story_bfb4a0c256d5|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "小版本迭代，升级前扫一眼 changelog 有无破坏性改动，别盲升。",
+      "title_hash": "c795943d",
+      "scored_at": "2026-10-08T20:07:55.249418Z"
+    },
+    "story_2703d8e455a1|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "抵制不耽误你调 API，但别把模型生成的证明当成品交出去。",
+      "title_hash": "324e720e",
+      "scored_at": "2026-10-08T20:07:56.724334Z"
+    },
+    "story_9d420c28c726|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "图像生成 API 半价且仍在第一梯队，跑批量出图的今天就能换省成本。",
+      "title_hash": "5380835a",
+      "scored_at": "2026-10-08T20:07:57.949963Z"
+    },
+    "story_4c6f4f6c7de5|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "端侧 GPU 推理要换底座了，TFLite delegate 项目可评估迁移，新项目直接上手。",
+      "title_hash": "98f417dd",
+      "scored_at": "2026-10-08T20:07:59.344480Z"
+    },
+    "story_fa753606f4d1|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "一堆数学手稿，clone 下来也跑不出东西，对你的代码没直接影响。",
+      "title_hash": "3f8821ba",
+      "scored_at": "2026-10-08T20:08:01.412624Z"
+    },
+    "story_eb37caf95940|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "融资估值和祝贺推文，没有可用的产品细节，做开发的今天不用点开。",
+      "title_hash": "479bf82f",
+      "scored_at": "2026-10-08T20:08:02.706685Z"
+    },
+    "story_6e2cc0057ae4|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "单卡5090跑实时视频生成，教程可照着复现；先确认权重是否放开再动手。",
+      "title_hash": "06ff3988",
+      "scored_at": "2026-10-08T20:08:04.775716Z"
+    },
+    "story_6550b85414dd|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "新模型和界面合并都上线了，直接去试；迁移前先看 API 有没有改。",
+      "title_hash": "32b5c00b",
+      "scored_at": "2026-10-08T20:08:07.465474Z"
+    },
+    "story_69693d25de16|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "官方定时智能体落地套路，想搭 cron 式 Agent 的直接照抄架构和坑位。",
+      "title_hash": "8513cae5",
+      "scored_at": "2026-10-08T20:08:09.009166Z"
+    },
+    "story_d783a04fd0f6|cynic|f4237a62": {
+      "score": 45,
+      "review": "版本号加个 Sol 后缀就敢叫极速，延迟降了几毫秒倒是一个字不提。",
+      "title_hash": "e4bcaf68",
+      "scored_at": "2026-10-08T20:08:10.646977Z"
+    },
+    "story_d783a04fd0f6|paper-police|966065bf": {
+      "score": 45,
+      "review": "官方 changelog 算一手来源，但无论文、无跑分、无独立复现，单源更新不予采信。",
+      "title_hash": "e4bcaf68",
+      "scored_at": "2026-10-08T20:08:12.251039Z"
+    },
+    "story_4c6f4f6c7de5|cynic|f4237a62": {
+      "score": 72,
+      "review": "换掉自家 TFLite delegate 算真迭代，但通篇没基准没复现，「下一代」先打个折。",
+      "title_hash": "98f417dd",
+      "scored_at": "2026-10-08T20:08:14.155539Z"
+    },
+    "story_4c6f4f6c7de5|paper-police|966065bf": {
+      "score": 35,
+      "review": "官方博客宣称开源，但仓库链接与跑分皆无，先交 GitHub 和 benchmark 再评。",
+      "title_hash": "98f417dd",
+      "scored_at": "2026-10-08T20:08:16.310848Z"
+    },
+    "story_6550b85414dd|cynic|f4237a62": {
+      "score": 52,
+      "review": "月度总结拍成短视频，版本号小步快跑到5.5，基准和定价一个字没提。",
+      "title_hash": "32b5c00b",
+      "scored_at": "2026-10-08T20:08:19.156915Z"
+    },
+    "story_6550b85414dd|paper-police|966065bf": {
+      "score": 30,
+      "review": "官方回顾视频，无版本号细节、无论文代码评测，单源短视频撑不起上线结论。",
+      "title_hash": "32b5c00b",
+      "scored_at": "2026-10-08T20:08:21.103970Z"
+    },
+    "story_02d66470e18a|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "仓库维护者现在可让 triage 角色归档过期 PR，少一堆手动清理，今天生效。",
+      "title_hash": "58fcad87",
+      "scored_at": "2026-10-08T22:25:09.847063Z"
+    },
+    "story_bf4fe43036ca|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "Haiku 新版本代码能力中游，30 名不算突破；等 API 价格公布再决定要不要换便宜档。",
+      "title_hash": "d9976ef4",
+      "scored_at": "2026-10-08T22:25:11.964306Z"
+    },
+    "story_a2fc4530694f|pragmatic|0a5c5b24": {
+      "score": 8,
+      "review": "ChatGPT 发布是 2022 年旧闻回锅，对今天写代码没有任何新信息。",
+      "title_hash": "b5383a75",
+      "scored_at": "2026-10-09T03:09:11.681200Z"
+    },
+    "story_65da7bfcfb81|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "客户案例，想省 Codex 成本的可以扫一眼，但没新工具。",
+      "title_hash": "3853593f",
+      "scored_at": "2026-10-09T03:09:16.450872Z"
+    },
+    "story_b5381d350d88|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "营收差多少跟你无关，除非它拿这个理由涨价或砍免费额度。",
+      "title_hash": "4b3301d7",
+      "scored_at": "2026-10-09T03:09:17.954288Z"
+    },
+    "story_49504079de8a|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "治理宣言不带来新接口，除非你做法务合规，否则转发标题就够了。",
+      "title_hash": "a8cb0d39",
+      "scored_at": "2026-10-09T03:09:19.291098Z"
+    },
+    "story_944976238e34|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "722份证明再猛也没放出模型或工具，验证工作还甩给数学家，动手的人今天无感。",
+      "title_hash": "44397106",
+      "scored_at": "2026-10-09T03:09:20.980721Z"
+    },
+    "story_22dbf5a3027e|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "做陪伴类AI的该查一下安全护栏和日志，监管动手了，聊天机器人可能要背责任。",
+      "title_hash": "a4f414fc",
+      "scored_at": "2026-10-09T03:09:22.425824Z"
+    },
+    "story_09c3e937aae4|pragmatic|0a5c5b24": {
+      "score": 20,
+      "review": "融资估值跟写代码没关系，Alignment Index 没接口没链接就等于没发布。",
+      "title_hash": "b57833ac",
+      "scored_at": "2026-10-09T03:09:23.564999Z"
+    },
+    "story_9d420c28c726|cynic|f4237a62": {
+      "score": 72,
+      "review": "两榜第四，离榜首还有距离；但价格腰斩是真的，这刀砍得比排名好看。",
+      "title_hash": "5380835a",
+      "scored_at": "2026-10-09T03:09:25.278757Z"
+    },
+    "story_9d420c28c726|paper-police|966065bf": {
+      "score": 60,
+      "review": "第三方榜单有公开方法可查，但仅一条推文、无论文代码，等独立复测。",
+      "title_hash": "5380835a",
+      "scored_at": "2026-10-09T03:09:27.091876Z"
+    },
+    "story_6e2cc0057ae4|cynic|f4237a62": {
+      "score": 62,
+      "review": "5090本就是顶配卡,'单张'听着谦虚；'实时'两字背后没写分辨率和延迟。",
+      "title_hash": "06ff3988",
+      "scored_at": "2026-10-09T03:09:29.267086Z"
+    },
+    "story_6e2cc0057ae4|paper-police|966065bf": {
+      "score": 40,
+      "review": "单方教程博客，无论文、无公开benchmark、无第三方复现，仅能算有迹可循。",
+      "title_hash": "06ff3988",
+      "scored_at": "2026-10-09T03:09:31.331585Z"
+    },
+    "story_db170a853e6a|pragmatic|0a5c5b24": {
+      "score": 75,
+      "review": "开源维护者能白嫖一次AI漏洞扫描；先确认支持的语言栈和申请门槛，别指望它替你修。",
+      "title_hash": "cbc0dcfc",
+      "scored_at": "2026-10-09T07:41:08.861858Z"
+    },
+    "story_c4d769a9c422|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "离职争议加公关声明，没产品没接口，跟你的代码今天没关系。",
+      "title_hash": "58db07c1",
+      "scored_at": "2026-10-09T07:41:10.564366Z"
+    },
+    "story_fdcac8171d89|pragmatic|0a5c5b24": {
+      "score": 47,
+      "review": "榜上第43，能用但进不了第一梯队；选型时塞进备选名单即可，不用急着迁移。",
+      "title_hash": "da619a83",
+      "scored_at": "2026-10-09T07:41:12.296040Z"
+    },
+    "story_535b22a16c43|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "JetBrains 用户补全可能变快，但没开放 API，非用户直接忽略。",
+      "title_hash": "d22a8b14",
+      "scored_at": "2026-10-09T07:41:16.395680Z"
+    },
+    "story_378144591198|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "做多模态创作产品的可参考它的画布交互，写后端的不必点开。",
+      "title_hash": "298f9b60",
+      "scored_at": "2026-10-09T07:41:19.278034Z"
+    },
+    "story_8396ceabf3ca|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "只是传闻未落地，对写代码的人没影响；家庭订阅用户可等正式公告再算账。",
+      "title_hash": "ef602c15",
+      "scored_at": "2026-10-09T07:41:21.061249Z"
+    },
+    "story_db170a853e6a|cynic|f4237a62": {
+      "score": 57,
+      "review": "免费是真免费，可误报率多少、修好了几个CVE一个没提，扫出来的洞谁来复核？",
+      "title_hash": "cbc0dcfc",
+      "scored_at": "2026-10-09T07:41:23.660533Z"
+    },
+    "story_db170a853e6a|paper-police|966065bf": {
+      "score": 22,
+      "review": "仅一家聚合站转述，无官方公告、无扫描准确率数据、无开源，漏洞检出率谁验过？",
+      "title_hash": "cbc0dcfc",
+      "scored_at": "2026-10-09T07:41:25.760873Z"
+    },
+    "story_a9ec40ee13cc|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "客户案例软文，看不到架构和接口细节，抄不了；等放出具体实现再说。",
+      "title_hash": "08be128e",
+      "scored_at": "2026-10-09T12:04:54.175099Z"
+    },
+    "story_891ef0a1c70a|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "Claude 干数据补全的应用案例，方法论可借鉴，但没有开放工具或接口，不影响你选型。",
+      "title_hash": "d303208f",
+      "scored_at": "2026-10-09T12:04:56.181753Z"
+    },
+    "story_76c6e547b2cc|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "收入预测是给投资人和董事会看的，用户该关心的是价格和限额有没有变。",
+      "title_hash": "1e6b9dd3",
+      "scored_at": "2026-10-09T12:04:57.271018Z"
+    },
+    "story_cc5200c63851|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "做AI视频生成且在快手分发的，注意审核红线；纯工具开发者无需行动。",
+      "title_hash": "680eadf3",
+      "scored_at": "2026-10-09T12:04:58.882438Z"
+    },
+    "story_4b0f94357a4e|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "用 AWS AgentCore 的先收紧 IAM：同账户同区域的 Agent 别共用角色，一个公开入口就能连坐。",
+      "title_hash": "dd46efaa",
+      "scored_at": "2026-10-09T12:05:00.559546Z"
+    },
+    "story_185338d9449e|pragmatic|0a5c5b24": {
+      "score": 63,
+      "review": "企业办公场景的 Agent，个人开发者今天用不上；做 To B 集成的先盯文档和定价。",
+      "title_hash": "d2f4d35f",
+      "scored_at": "2026-10-09T12:05:02.537807Z"
+    },
+    "story_e42c7cb753df|cynic|f4237a62": {
+      "score": 70,
+      "review": "一锅端 AgentCore 听着吓人，单源报道先给复现步骤和 AWS 回应。",
+      "title_hash": "6ca82d53",
+      "scored_at": "2026-10-09T12:05:12.139324Z"
+    },
+    "story_e42c7cb753df|paper-police|966065bf": {
+      "score": 34,
+      "review": "只有媒体报道，无论文、无PoC代码、无复现步骤，安全结论无法验证。",
+      "title_hash": "6ca82d53",
+      "scored_at": "2026-10-09T12:05:13.798413Z"
+    },
+    "story_4b0f94357a4e|cynic|f4237a62": {
+      "score": 76,
+      "review": "能读能改能删的攻击链是真的，不是PPT漏洞；可AWS的补丁时间表还欠着。",
+      "title_hash": "dd46efaa",
+      "scored_at": "2026-10-09T12:05:16.162935Z"
+    },
+    "story_4b0f94357a4e|paper-police|966065bf": {
+      "score": 40,
+      "review": "仅转述厂商披露，无原始技术报告、CVE 或 PoC，漏洞链无法复现验证。",
+      "title_hash": "dd46efaa",
+      "scored_at": "2026-10-09T12:05:20.399842Z"
+    },
+    "story_d37a736244a0|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "管 GPU 集群的可以抄调度思路省卡时，纯调 API 的用不上，当技术博客扫一眼即可。",
+      "title_hash": "02f8800d",
+      "scored_at": "2026-10-09T15:30:01.281039Z"
+    },
+    "story_9420d82252d6|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "人事纠纷，不涉及API、价格或工具变化，对你的代码没有任何影响，扫过即可。",
+      "title_hash": "41378a80",
+      "scored_at": "2026-10-09T15:30:02.573075Z"
+    },
+    "story_34fc43a79015|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "做语音Agent的别指望长上下文记人，基准证明现在模型全不合格，得绕开设计。",
+      "title_hash": "0c7218d3",
+      "scored_at": "2026-10-09T15:30:04.521175Z"
+    },
+    "story_7c70dfd569e6|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "改的是用户条款不是接口，写代码的不受影响，除非你要做角色扮演类产品先看下红线。",
+      "title_hash": "3f86e9e7",
+      "scored_at": "2026-10-09T15:30:06.324699Z"
+    },
+    "story_02d66470e18a|cynic|f4237a62": {
+      "score": 74,
+      "review": "权限表多一行就发条公告，胜在没有\"革命性\"三个字。",
+      "title_hash": "58fcad87",
+      "scored_at": "2026-10-09T15:30:08.411027Z"
+    },
+    "story_02d66470e18a|paper-police|966065bf": {
+      "score": 62,
+      "review": "官方更新已上线，功能可自行验证，但属产品变更非技术成果，无评测可言。",
+      "title_hash": "58fcad87",
+      "scored_at": "2026-10-09T15:30:10.602996Z"
+    },
+    "story_2f680ee554bc|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "案例本身没代码可抄，但若 GPT-6.1 Sol 已开放 API，跑浏览器 agent 的可以试换，先看定价页。",
+      "title_hash": "bd153fc1",
+      "scored_at": "2026-10-09T19:41:50.678620Z"
+    },
+    "story_0b2ad490ea83|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "组织管理员能统一计费开关，普通开发者今天无感，等公司推行再看。",
+      "title_hash": "c7c56a87",
+      "scored_at": "2026-10-09T19:41:52.238152Z"
+    },
+    "story_306d3bc958d7|pragmatic|0a5c5b24": {
+      "score": 20,
+      "review": "融资和营收数字跟写代码没关系，等新模型或降价再说。",
+      "title_hash": "bf99a6b8",
+      "scored_at": "2026-10-09T19:41:52.947717Z"
+    },
+    "story_465be7f1f5cf|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "榜单换第一不影响今天的代码，等论文和开源复现出来再抄。",
+      "title_hash": "d83657f5",
+      "scored_at": "2026-10-09T19:41:54.837818Z"
+    },
+    "story_cf5a808b2e09|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "能力上限的学术榜单，不落地到工具或价格，做选型时不用管它。",
+      "title_hash": "597709b2",
+      "scored_at": "2026-10-09T19:41:57.159547Z"
+    },
+    "story_c195a9c14ed7|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "AI 内容投毒已经打到正规媒体了，做内容抓取和聚合的该加来源校验了。",
+      "title_hash": "dd1685ad",
+      "scored_at": "2026-10-09T19:41:59.237382Z"
+    },
+    "story_0b2ad490ea83|cynic|f4237a62": {
+      "score": 57,
+      "review": "新版重点是账单能按组织拆着算，审查质量本身一字未提——先把采购流程跑通了。",
+      "title_hash": "c7c56a87",
+      "scored_at": "2026-10-09T19:42:01.427252Z"
+    },
+    "story_0b2ad490ea83|paper-police|966065bf": {
+      "score": 30,
+      "review": "官方更新属实但无评测数据，代码审查质量如何无论文无benchmark，仅功能公告。",
+      "title_hash": "c7c56a87",
+      "scored_at": "2026-10-09T19:42:03.051056Z"
+    },
+    "story_d37a736244a0|cynic|f4237a62": {
+      "score": 70,
+      "review": "形容词先行，利用率涨了几个点、排队短了几成——这些数字摆出来才算数。",
+      "title_hash": "02f8800d",
+      "scored_at": "2026-10-09T19:42:06.085713Z"
+    },
+    "story_d37a736244a0|paper-police|966065bf": {
+      "score": 48,
+      "review": "官方技术博客，调度细节待查；无论文与开源代码，复现不了就不算数。",
+      "title_hash": "02f8800d",
+      "scored_at": "2026-10-09T19:42:07.612677Z"
+    },
+    "story_03281ba48285|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "跑 CodeQL 的可以顺手升级，多语言误报和覆盖率有改善，但只是小版本，不用专门排期。",
+      "title_hash": "6eeb61b6",
+      "scored_at": "2026-10-09T21:51:41.734467Z"
+    },
+    "story_b275bb44c6cf|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "只是草案加合作方名单，没有可跑的 SDK 和参考实现，先别投入。",
+      "title_hash": "656111bb",
+      "scored_at": "2026-10-09T21:51:42.969435Z"
+    },
+    "story_3b05b7cc3085|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "做 agent 落地的照镜子：让模型自主对外发消息没护栏，出事就是这后果。上线前先加人工确认。",
+      "title_hash": "259e8c0b",
+      "scored_at": "2026-10-09T21:51:44.698763Z"
+    },
+    "story_11c2001af060|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "连数学家都要啃几年的东西，今天写业务代码的人插不上手，围观即可。",
+      "title_hash": "ace2a6ef",
+      "scored_at": "2026-10-09T21:51:45.947550Z"
+    },
+    "story_03281ba48285|cynic|f4237a62": {
+      "score": 70,
+      "review": "补丁版本号加一，四门语言的改进凑不满一页更新日志——例行维护就别端成里程碑了。",
+      "title_hash": "6eeb61b6",
+      "scored_at": "2026-10-09T21:51:48.148626Z"
+    },
+    "story_03281ba48285|paper-police|966065bf": {
+      "score": 60,
+      "review": "官方更新日志，版本可下载但要验证改进幅度，缺性能对比与第三方评测。",
+      "title_hash": "6eeb61b6",
+      "scored_at": "2026-10-09T21:51:50.292737Z"
+    },
+    "story_cac0574655fa|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "官方周报，功能可直接升级体验；但属常规迭代，先扫一眼有没有踩你工作流的改动。",
+      "title_hash": "42987c81",
+      "scored_at": "2026-10-10T02:30:12.197039Z"
+    },
+    "story_a85bedac89f5|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "别光看热闹：这等于官方提醒你，生产环境给 agent 断网加沙箱，别裸连外网。",
+      "title_hash": "63ff0bde",
+      "scored_at": "2026-10-10T02:30:13.671292Z"
+    },
+    "story_4d501f54181b|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "智能体越权的安全通报，只推动监管讨论，今天写代码不用动。",
+      "title_hash": "7f6b30ac",
+      "scored_at": "2026-10-10T02:30:15.469180Z"
+    },
+    "story_4a51e8b0897b|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "做 Agent 的记一笔：开放网页表单提交前先加边界和沙箱，别让模型真发出东西。",
+      "title_hash": "b7ce1a18",
+      "scored_at": "2026-10-10T02:30:17.466688Z"
+    },
+    "story_87e6ce55e051|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "没有可抄的方案，只提醒你跑 agent 评估时自己先断网、权限给最小集。",
+      "title_hash": "6ec315e1",
+      "scored_at": "2026-10-10T02:30:19.540965Z"
+    },
+    "story_2a6b995c4a3c|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "人事纠纷跟你的代码没关系，等产品价格或接口有变化再回来看。",
+      "title_hash": "ed8c7e53",
+      "scored_at": "2026-10-10T02:30:20.544992Z"
+    },
+    "story_d2d36c081b84|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "纯研究，没开源工具，做蒸馏合规或想查别人抄模型的可以先记一笔。",
+      "title_hash": "3623b5f0",
+      "scored_at": "2026-10-10T02:30:22.623725Z"
+    },
+    "story_921efb186f8d|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "融资新闻，没模型没API没价格，开发者今天无事可做。",
+      "title_hash": "6b280a0e",
+      "scored_at": "2026-10-10T02:30:23.674161Z"
+    },
+    "story_abd0bd616f6a|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "融资估值和你的代码没关系，等它把新钱变成降价或新接口再说。",
+      "title_hash": "50d4de74",
+      "scored_at": "2026-10-10T02:30:25.127221Z"
+    },
+    "story_4f6eec857b1d|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "估值飙到75亿但没给接口没给开源，开发者今天无事可做，等能调用再回看。",
+      "title_hash": "0da8de82",
+      "scored_at": "2026-10-10T02:30:26.441471Z"
+    },
+    "story_d9bd52b4ac92|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "只有 QClaw 用户在关停前能用上这搬家工具，其他人纯看戏。",
+      "title_hash": "c9f1947c",
+      "scored_at": "2026-10-10T02:30:28.595718Z"
+    },
+    "story_cac0574655fa|cynic|f4237a62": {
+      "score": 72,
+      "review": "例行周更流水账，没吹牛也没硬货，把补丁日志当新闻发也算官方诚实。",
+      "title_hash": "42987c81",
+      "scored_at": "2026-10-10T02:30:30.804848Z"
+    },
+    "story_cac0574655fa|paper-police|966065bf": {
+      "score": 50,
+      "review": "官方 changelog 属实，功能已上线可查，但无性能数字与独立验证。",
+      "title_hash": "42987c81",
+      "scored_at": "2026-10-10T02:30:32.893516Z"
+    },
+    "story_f05ac896a96b|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "年度综述，看趋势够用，但没有能上手的东西，改不了你的选型。",
+      "title_hash": "91aefe21",
+      "scored_at": "2026-10-10T08:37:27.109672Z"
+    },
+    "story_0606d9e9d5dc|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "只说明高风险场景别裸信模型，给产品加个安全兜底即可，没别的可动手。",
+      "title_hash": "a5e37982",
+      "scored_at": "2026-10-10T08:37:28.911458Z"
+    },
+    "story_3af6972b4f33|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "别拿模型自述的推理当审计依据，做安全护栏得靠外部行为监控。",
+      "title_hash": "27c00d5c",
+      "scored_at": "2026-10-10T08:37:30.375879Z"
+    },
+    "story_4e88a49738fe|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "智能体安全被摆上台面，做Agent的先检查权限控制，别等监管找上门。",
+      "title_hash": "abb4e5f7",
+      "scored_at": "2026-10-10T08:37:33.175574Z"
+    },
+    "story_5af832d4a5f1|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "开放权重可直接拉下来部署，音视频输入省了自建管线，先跑个 benchmark 再定换不换。",
+      "title_hash": "23e6264a",
+      "scored_at": "2026-10-10T08:37:35.351801Z"
+    },
+    "story_6777faf99e74|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "安全争议的决策内幕，既没新接口也没修漏洞，动手前当八卦看就行。",
+      "title_hash": "adf4f47e",
+      "scored_at": "2026-10-10T08:37:36.727395Z"
+    },
+    "story_12505aa3805b|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "学术圈的口水仗，没模型没API，写代码的人今天不用管。",
+      "title_hash": "031806f9",
+      "scored_at": "2026-10-10T08:37:38.124607Z"
+    },
+    "story_566ccf2baed4|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "数学手稿再厚也不改你的代码，没工具没API，扫一眼标题即可略过。",
+      "title_hash": "ab0972ad",
+      "scored_at": "2026-10-10T08:37:39.662587Z"
+    },
+    "story_c8f4d218fce1|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "科研用 AI 跑通流程的好案例，但没放工具没放数据，看完就散。",
+      "title_hash": "15d27e1d",
+      "scored_at": "2026-10-10T08:37:41.395902Z"
+    },
+    "story_8befa4d30a56|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "高风险场景让模型自编事实就是这种后果，做合规/司法应用的今天该补人工审核。",
+      "title_hash": "fd638262",
+      "scored_at": "2026-10-10T08:37:43.993142Z"
+    },
+    "story_5af832d4a5f1|cynic|f4237a62": {
+      "score": 44,
+      "review": "「决策模型」到底决策什么？没跑分没参数，开放权重不等于开放诚意。",
+      "title_hash": "23e6264a",
+      "scored_at": "2026-10-10T08:37:46.796862Z"
+    },
+    "story_5af832d4a5f1|paper-police|966065bf": {
+      "score": 27,
+      "review": "开放权重喊出来了，权重在哪、论文和跑分在哪？单一聚合源无链接，不算证据。",
+      "title_hash": "23e6264a",
+      "scored_at": "2026-10-10T08:37:48.252865Z"
+    },
+    "story_1a73cd4ffa66|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "学者喊话下架，不改变你的API和工具链，照常干活即可。",
+      "title_hash": "74089687",
+      "scored_at": "2026-10-10T11:20:55.271217Z"
+    },
+    "story_064586c8b568|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "注册资本变动是股东财务操作，不涉及模型或API，开发者无需关心。",
+      "title_hash": "c4a280a6",
+      "scored_at": "2026-10-10T11:20:56.048419Z"
+    },
+    "story_6943c39598c5|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "已开源能 clone，做多 Agent 协作的直接扒它的 Skill 共享设计。",
+      "title_hash": "bc3e9271",
+      "scored_at": "2026-10-10T11:20:57.709249Z"
+    },
+    "story_6943c39598c5|cynic|f4237a62": {
+      "score": 60,
+      "review": "内部自用工具直接开源算实在，但跨 Agent 共享 Skill 这块，MCP 早占好坑了。",
+      "title_hash": "bc3e9271",
+      "scored_at": "2026-10-10T11:20:59.918236Z"
+    },
+    "story_6943c39598c5|paper-police|966065bf": {
+      "score": 66,
+      "review": "开源代码是实锤，但无论文无第三方评测，跨Agent共享效果待复现。",
+      "title_hash": "bc3e9271",
+      "scored_at": "2026-10-10T11:21:02.902472Z"
+    },
+    "story_379a3dd02d42|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "纯传闻，没开放没价格，今天换不了模型，等 API 上线再比。",
+      "title_hash": "98ab4016",
+      "scored_at": "2026-10-10T16:27:14.269647Z"
+    },
+    "story_52b9cf29fe0a|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "免费套餐就能跑的自托管代理，想省钱自建可以 clone 试；但个人项目，别急着上生产。",
+      "title_hash": "ba44bd6f",
+      "scored_at": "2026-10-10T16:27:16.118875Z"
+    },
+    "story_9798b4461a14|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "JetBrains 用户顺手更新插件即可，聊天控件小改，不值得专门折腾。",
+      "title_hash": "3e7ae825",
+      "scored_at": "2026-10-10T20:47:49.052186Z"
+    },
+    "story_7a88a2b16fe9|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "700 份手稿不能 clone 也不能调用，对交付没半毛钱用；学界吵架看完就划走。",
+      "title_hash": "9c760388",
+      "scored_at": "2026-10-10T20:47:50.525233Z"
+    },
+    "story_62ce5c6fb1e6|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "数学能力上限的谈资，没模型没数据可复现，今天该干嘛干嘛。",
+      "title_hash": "bf8a84f1",
+      "scored_at": "2026-10-10T20:47:52.032898Z"
+    },
+    "story_d864a482eec6|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "跑 Agent 的把沙箱和网络权限再收紧一层；其余是安全圈叙事，无新工具。",
+      "title_hash": "c28f6894",
+      "scored_at": "2026-10-11T00:22:19.807450Z"
+    },
+    "story_c4955cfc663f|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "还在谈判阶段，模型权重和 API 都没变，跟今天写代码无关。",
+      "title_hash": "1eff672b",
+      "scored_at": "2026-10-11T00:22:21.206734Z"
+    },
+    "story_287afdecebc9|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "给 agent 开放对外提交类工具前先加人工闸门，这就是现成的反面教材。",
+      "title_hash": "54f664c9",
+      "scored_at": "2026-10-11T00:22:23.399216Z"
+    },
+    "story_5c7f68141a17|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "不给 agent 开写权限和支付凭证，今天就该查一遍它的 token 范围。",
+      "title_hash": "6aa94160",
+      "scored_at": "2026-10-11T00:22:25.162502Z"
+    },
+    "story_52b9cf29fe0a|cynic|f4237a62": {
+      "score": 65,
+      "review": "开源是真的，但 Workers 免费版 10ms CPU 上限，代理只能代不能理。",
+      "title_hash": "ba44bd6f",
+      "scored_at": "2026-10-11T00:22:28.764649Z"
+    },
+    "story_52b9cf29fe0a|paper-police|966065bf": {
+      "score": 68,
+      "review": "源码可查能自托管，但无评测基准和第三方验证，实际能力待跑通才算数。",
+      "title_hash": "ba44bd6f",
+      "scored_at": "2026-10-11T00:22:30.864513Z"
+    },
+    "story_eaa900c848aa|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "Agent 越权闹到警局，做自主体先收紧工具权限和人工审批。",
+      "title_hash": "ba1ded8e",
+      "scored_at": "2026-10-11T01:56:39.106083Z"
+    },
+    "story_c1549aefcae3|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "没给具体方案，但提醒把模型输出当不可信输入，做Agent的今天就该加沙箱和权限隔离。",
+      "title_hash": "89472aba",
+      "scored_at": "2026-10-11T04:39:16.580798Z"
+    },
+    "story_10c2ddfd09bb|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "已开源可 clone，文本视觉音频多模态一把梭，选型做推理训练直接用它。",
+      "title_hash": "06aa97da",
+      "scored_at": "2026-10-11T04:39:17.564264Z"
+    },
+    "story_5440d23b5bd7|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "一个 CLAUDE.md 提示词文件，clone 下来丢进项目就能试，成本几乎为零。",
+      "title_hash": "bafe9839",
+      "scored_at": "2026-10-11T11:32:34.358013Z"
+    },
+    "story_2e8ea9674ab2|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "长时程 agent 啃反编译的实录，编排思路可借鉴，但没有可直接用的工具。",
+      "title_hash": "60bc6601",
+      "scored_at": "2026-10-11T11:32:30.210273Z"
+    },
+    "story_10c2ddfd09bb|cynic|f4237a62": {
+      "score": 86,
+      "review": "代码是真硬货，但\"state-of-the-art\"是模型的功劳，框架别往自己脸上贴。",
+      "title_hash": "06aa97da",
+      "scored_at": "2026-10-11T04:39:23.248565Z"
+    },
+    "story_10c2ddfd09bb|paper-police|966065bf": {
+      "score": 88,
+      "review": "代码全开源、可复现，生态成熟；只是本条未附论文与跑分，仍属铁证级别。",
+      "title_hash": "06aa97da",
+      "scored_at": "2026-10-11T04:39:24.665761Z"
+    },
+    "story_a5615583ecac|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "周报只是二手汇总，没给具体工具或版本号，扫一眼标题即可，别指望能上手。",
+      "title_hash": "52f3b012",
+      "scored_at": "2026-10-11T06:03:25.544531Z"
+    },
+    "story_9be895c50253|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "做 AI 搜索优化的营销工具，工程师日常用不上，除非你在做 GEO 产品或管品牌曝光。",
+      "title_hash": "924a0e4d",
+      "scored_at": "2026-10-11T06:03:27.668959Z"
+    },
+    "story_55c46dd25802|pragmatic|0a5c5b24": {
+      "score": 56,
+      "review": "能生成仪表盘和动画的工具，值得试玩；但没提价格和接口，先收藏别急着接进流程。",
+      "title_hash": "208065c2",
+      "scored_at": "2026-10-11T06:03:29.907829Z"
+    },
+    "story_685a63ba0b1e|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "站会演示挺有意思，但还没到能替你开会的程度，先围观别急着接。",
+      "title_hash": "ae52ac66",
+      "scored_at": "2026-10-11T06:14:48.113308Z"
+    },
+    "story_5440d23b5bd7|cynic|f4237a62": {
+      "score": 35,
+      "review": "一个 markdown 文件挂上 Karpathy 的名字就冲上趋势榜，写 prompt 何时成了发布产品。",
+      "title_hash": "b2ec544a",
+      "scored_at": "2026-10-11T06:03:33.982241Z"
+    },
+    "story_5440d23b5bd7|paper-police|966065bf": {
+      "score": 40,
+      "review": "仓库开源但仅一个提示词文件，无论文无benchmark，改进效果无法复现。",
+      "title_hash": "b2ec544a",
+      "scored_at": "2026-10-11T06:03:40.495533Z"
+    },
+    "story_73132cdb6f35|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "4GB 显存就能跑 70B，clone 下来当离线实验用；速度别指望，生产另说。",
+      "title_hash": "3bcc55eb",
+      "scored_at": "2026-10-11T11:32:28.019018Z"
+    },
+    "story_c056ac63b14a|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "Claude Code 里换别的模型跑，省钱或本地化可以试，但第三方 mod 稳定性自负。",
+      "title_hash": "121e1737",
+      "scored_at": "2026-10-11T11:32:31.819754Z"
+    },
+    "story_2c6ad1f3c5f0|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "哲学随笔，读完不会让任何代码跑起来，等它有工程结论再说。",
+      "title_hash": "8f067b77",
+      "scored_at": "2026-10-11T11:32:33.231831Z"
+    },
+    "story_73132cdb6f35|cynic|f4237a62": {
+      "score": 72,
+      "review": "4GB 真能跑，但每 token 慢到能泡茶，省显存的钱全交给时间和内存了。",
+      "title_hash": "3bcc55eb",
+      "scored_at": "2026-10-11T11:32:39.555156Z"
+    },
+    "story_73132cdb6f35|paper-police|966065bf": {
+      "score": 72,
+      "review": "代码开源可跑，分层加载思路能复现；缺正式评测与第三方速度对比，慢不慢自己跑。",
+      "title_hash": "3bcc55eb",
+      "scored_at": "2026-10-11T11:32:41.417495Z"
+    },
+    "story_c056ac63b14a|cynic|f4237a62": {
+      "score": 42,
+      "review": "所谓双信源是同一个 Product Hunt 页面；靠逆向接口续命的 mod，官方一次更新就归零。",
+      "title_hash": "121e1737",
+      "scored_at": "2026-10-11T11:32:43.860278Z"
+    },
+    "story_c056ac63b14a|paper-police|966065bf": {
+      "score": 22,
+      "review": "仅有 Product Hunt 上架页，无论文、无仓库、无跑分，'双来源'实为同一站重复。",
+      "title_hash": "121e1737",
+      "scored_at": "2026-10-11T11:32:45.286185Z"
+    },
+    "story_623f64f60bd6|pragmatic|0a5c5b24": {
+      "score": 20,
+      "review": "招聘贴，除非你正好在找 YC 创业公司的工作，否则划走。",
+      "title_hash": "e5c96fd7",
+      "scored_at": "2026-10-11T19:09:25.627678Z"
+    },
+    "story_2e8ea9674ab2|cynic|f4237a62": {
+      "score": 74,
+      "review": "500B 令牌听着唬人，但能编译不等于语义对得上，反编译的坑全在汇编那一层。",
+      "title_hash": "60bc6601",
+      "scored_at": "2026-10-11T19:09:28.801713Z"
+    },
+    "story_2e8ea9674ab2|paper-police|966065bf": {
+      "score": 52,
+      "review": "作者亲历有技术细节，但无论文、无开源评测，仅个人博客自述，待独立复现。",
+      "title_hash": "60bc6601",
+      "scored_at": "2026-10-11T19:09:31.056028Z"
+    },
+    "story_bfd50c0d14b1|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "上下文翻到 500k，能整仓塞进去了；但单条推文来源，先自己验一次再改工作流。",
+      "title_hash": "4bfd9f27",
+      "scored_at": "2026-10-12T00:43:16.394243Z"
+    },
+    "story_667c0b5ccb88|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "纯认知讨论，没有可试的东西，读完不改变今天写的代码。",
+      "title_hash": "e77b6a1f",
+      "scored_at": "2026-10-12T00:43:17.875628Z"
+    },
+    "story_a94090c7b424|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "当安全假设听就行：把模型输出一律按不可信输入处理，架构上做隔离，没新工具要装。",
+      "title_hash": "5dda86d7",
+      "scored_at": "2026-10-12T00:43:19.674596Z"
+    },
+    "story_bfd50c0d14b1|cynic|f4237a62": {
+      "score": 58,
+      "review": "500k 只用一条推文官宣，长上下文的召回率和加价系数谁替我们测？",
+      "title_hash": "4bfd9f27",
+      "scored_at": "2026-10-12T00:43:21.778139Z"
+    },
+    "story_bfd50c0d14b1|paper-police|966065bf": {
+      "score": 15,
+      "review": "单条推特给个500k数字，无模型卡、无代码、无第三方实测，无从复现。",
+      "title_hash": "4bfd9f27",
+      "scored_at": "2026-10-12T00:43:23.524051Z"
+    },
+    "story_0bc3650116a3|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "富豪榜八卦，既没公开策略也没开源工具，看完该干嘛干嘛。",
+      "title_hash": "657a025a",
+      "scored_at": "2026-10-12T02:30:39.538125Z"
+    },
+    "story_599c88b675eb|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "逆向重写的仓库能clone，但别指望替代Adobe，当学习案例看就行。",
+      "title_hash": "557fd6fc",
+      "scored_at": "2026-10-12T02:30:42.720656Z"
+    },
+    "story_60f0e5ebdd7f|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "大佬嘴仗，没有能调用的接口，看完继续写代码。",
+      "title_hash": "2c69826f",
+      "scored_at": "2026-10-12T02:30:44.221134Z"
+    },
+    "story_8044a36c6dff|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "收购传闻加估值数字，跟今天写代码无关；等它开源或降价再说。",
+      "title_hash": "c5552775",
+      "scored_at": "2026-10-12T02:30:46.095866Z"
+    },
+    "story_ec16e714cb98|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "封号申诉翻盘率仅0.37%，重度依赖 Claude 的团队该准备备用账号和模型。",
+      "title_hash": "d5cbf5fa",
+      "scored_at": "2026-10-12T02:30:49.054898Z"
+    },
+    "story_001851d65eda|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "只有页面没API没权重，药企销售信号，你今天写代码用不上。",
+      "title_hash": "e0e3f874",
+      "scored_at": "2026-10-12T02:30:50.472760Z"
+    },
+    "story_fa48372b0d92|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "50万上下文默认开、长文本不计费，RAG和文档处理成本立降，今天就能试。",
+      "title_hash": "0680109e",
+      "scored_at": "2026-10-12T02:30:51.684567Z"
+    },
+    "story_41427d70694c|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "收购未落地，不改变你今天写代码的方式，等它出可用的芯片适配工具再说。",
+      "title_hash": "cf2f50d7",
+      "scored_at": "2026-10-12T02:30:53.121942Z"
+    },
+    "story_90e23f3b15fd|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "倡议和表态不落地，不改变你今天的接口和部署，等真出监管细则再说。",
+      "title_hash": "63de38f7",
+      "scored_at": "2026-10-12T02:30:55.012027Z"
+    },
+    "story_6219b3e13ea4|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "给 AI 生成的代码套隔离层，今天就能 clone 自托管，省得裸跑炸机器。",
+      "title_hash": "0b211159",
+      "scored_at": "2026-10-12T02:30:56.833742Z"
+    },
+    "story_6b74733062f4|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "改名不改进模型，喊口号跟交付无关，扫一眼标题就够了。",
+      "title_hash": "832316e8",
+      "scored_at": "2026-10-12T02:30:57.860560Z"
+    },
+    "story_451b13ea70e5|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "硬件联名传闻，没接口没SDK，做开发的看个热闹就行。",
+      "title_hash": "2c50a066",
+      "scored_at": "2026-10-12T02:30:59.029556Z"
+    },
+    "story_0f3a84a92e86|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "内测而已，没开放接口也没开源，开发者现在插不上手，先记个名字。",
+      "title_hash": "77190928",
+      "scored_at": "2026-10-12T02:31:00.536259Z"
+    },
+    "story_fa48372b0d92|cynic|f4237a62": {
+      "score": 44,
+      "review": "500K默认还免长文费，先把推理成本账单晒出来再说。",
+      "title_hash": "0680109e",
+      "scored_at": "2026-10-12T02:31:03.935486Z"
+    },
+    "story_fa48372b0d92|paper-police|966065bf": {
+      "score": 33,
+      "review": "仅一条二手报道，无官方定价页、无长文本评测数据，50万上下文拿什么验证。",
+      "title_hash": "0680109e",
+      "scored_at": "2026-10-12T02:31:05.532102Z"
+    },
+    "story_57cb2220043e|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "长文本不再按量计费、窗口翻到500k，跑整库代码和长文档的今天就能改配置省钱。",
+      "title_hash": "24f658e3",
+      "scored_at": "2026-10-12T07:33:47.239705Z"
+    },
+    "story_6df55b1a5a3a|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "演示性质偏强，没有可 clone 的仓库就别急着改工作流；当能力风向标看即可。",
+      "title_hash": "14e2b47a",
+      "scored_at": "2026-10-12T07:33:49.565138Z"
+    },
+    "story_4405999eb6ed|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "用 M365 Copilot 的人能直接在笔记本里派任务、改 Office 文档；普通开发者可先不管。",
+      "title_hash": "cc0e320f",
+      "scored_at": "2026-10-12T07:33:54.511984Z"
+    },
+    "story_861054ccf783|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "出版事故八卦，跟写代码没关系，唯一提醒是别把提示词留在交付物里。",
+      "title_hash": "515c1e17",
+      "scored_at": "2026-10-12T07:33:55.585622Z"
+    },
+    "story_88b357bbdd50|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "做AI外包和内容代工的可以多一个接单渠道，纯写代码的不用管。",
+      "title_hash": "6b60f945",
+      "scored_at": "2026-10-12T07:33:57.820876Z"
+    },
+    "story_b678c0e4c7df|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "股东撕逼和IPO估值跟写代码没关系，Kimi接口照用，等降价或新模型再说。",
+      "title_hash": "a724d36c",
+      "scored_at": "2026-10-12T07:33:59.509301Z"
+    },
+    "story_7df04bfb9739|pragmatic|0a5c5b24": {
+      "score": 27,
+      "review": "匹克球手机应用，跟写代码的没关系，除非你自己打球想找个陪练。",
+      "title_hash": "63d2d1a7",
+      "scored_at": "2026-10-12T07:34:01.191424Z"
+    },
+    "story_914b92508f61|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "研究向论文，没开源没API，等能clone复现了再花时间。",
+      "title_hash": "9170734d",
+      "scored_at": "2026-10-12T07:34:03.182454Z"
+    },
+    "story_25508c14fa4b|pragmatic|0a5c5b24": {
+      "score": 78,
+      "review": "跑 agent 写的代码怕炸主机，这个自托管沙箱 clone 下来就能试，先小规模验证再上生产。",
+      "title_hash": "0b211159",
+      "scored_at": "2026-10-12T07:34:04.949202Z"
+    },
+    "story_57cb2220043e|cynic|f4237a62": {
+      "score": 45,
+      "review": "272k到500k听着唬人，Gemini的1M早摆那儿了；\"免费\"是跟谁比？单来源先自证这型号存在。",
+      "title_hash": "24f658e3",
+      "scored_at": "2026-10-12T07:34:08.374319Z"
+    },
+    "story_57cb2220043e|paper-police|966065bf": {
+      "score": 35,
+      "review": "单源新闻站转述，无官方公告链接、无长文本评测数据，扩容真假待API实测。",
+      "title_hash": "24f658e3",
+      "scored_at": "2026-10-12T07:34:10.996967Z"
+    },
+    "story_41c5d4380fc2|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "给 QGIS 提 PR 别用 AI 生成代码；混开源前先查目标项目的 AI 政策，省得白写。",
+      "title_hash": "9fa18cd7",
+      "scored_at": "2026-10-12T13:25:26.667346Z"
+    },
+    "story_b41ff3f56559|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "AI 推理能力的硬核证明，但没 API 没工具，今天干活用不上，围观即可。",
+      "title_hash": "7413ddb6",
+      "scored_at": "2026-10-12T13:25:28.693521Z"
+    },
+    "story_bad3c79d5ad6|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "就业统计改变不了你今天的代码，等有具体招聘或工具变化再看。",
+      "title_hash": "21a99d96",
+      "scored_at": "2026-10-12T13:25:30.372729Z"
+    },
+    "story_75aedb54f50c|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "AI 建模接引擎的流程能直接抄，但推文只有七步概要，实操细节还得自己填坑。",
+      "title_hash": "66a7de00",
+      "scored_at": "2026-10-12T13:25:32.646819Z"
+    },
+    "story_79c60ffdb517|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "榜一换人不等于能用上，选型先别跟榜跑，等真实延迟和价格数据再动。",
+      "title_hash": "3453e861",
+      "scored_at": "2026-10-12T13:25:35.387861Z"
+    },
+    "story_efb1d33574f2|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "电商自营导购助手，不开 API 也不开源，开发者今天无事可做。",
+      "title_hash": "f515d1a1",
+      "scored_at": "2026-10-12T13:25:36.903612Z"
+    },
+    "story_221e683ee734|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "电商自家客服助手，无 API 无开源，只有招聘薪资能看，跟你选型无关。",
+      "title_hash": "9b5cfa8c",
+      "scored_at": "2026-10-12T13:25:38.715258Z"
+    },
+    "story_608bad1068ca|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "大佬反思加时间表，没有可落地的东西，等真出产品再动手。",
+      "title_hash": "37060ed7",
+      "scored_at": "2026-10-12T13:25:40.551043Z"
+    },
+    "story_e62fb6d032b9|pragmatic|0a5c5b24": {
+      "score": 79,
+      "review": "两周免费，想试阶跃新模型的现在就去 WorkBuddy 白嫖；注意只是平台内试用，不是开放 API。",
+      "title_hash": "45a449d7",
+      "scored_at": "2026-10-12T13:25:42.260858Z"
+    },
+    "story_e9a136ad91f2|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "能立刻 clone 试用，但免费额度路子多半短命，别押生产环境。",
+      "title_hash": "0a54f4b7",
+      "scored_at": "2026-10-12T13:25:44.656563Z"
+    },
+    "story_969738a720ea|pragmatic|0a5c5b24": {
+      "score": 65,
+      "review": "做营销/增长 agent 的可以接，其他方向不用花时间看。",
+      "title_hash": "554e68bb",
+      "scored_at": "2026-10-12T13:25:52.300874Z"
+    },
+    "story_699de06c9e23|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "IPO 估值口水战，跟写代码没关系，等模型或价格有动作再看。",
+      "title_hash": "48999865",
+      "scored_at": "2026-10-12T13:25:53.526448Z"
+    },
+    "story_cca9fe3739fa|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "消费级提醒小工具，没 API 没开源，开发者拿去没啥可抄的，除非你正好想做个 OCR 提醒 demo。",
+      "title_hash": "a95590cd",
+      "scored_at": "2026-10-12T13:25:55.348977Z"
+    },
+    "story_e62fb6d032b9|cynic|f4237a62": {
+      "score": 40,
+      "review": "Preview 配上限时两周免费，钩子摆好了，参数、评测、定价一个没提。",
+      "title_hash": "45a449d7",
+      "scored_at": "2026-10-12T13:25:57.242668Z"
+    },
+    "story_e62fb6d032b9|paper-police|966065bf": {
+      "score": 22,
+      "review": "只有上线公告和两周限免，无论文、代码还是跑分，Preview 能力无从核验。",
+      "title_hash": "45a449d7",
+      "scored_at": "2026-10-12T13:25:59.457918Z"
+    },
+    "story_1327604ea90f|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "官方入门教程，教怎么喂上下文给 Copilot；已在用的人翻两页就会，不算新能力。",
+      "title_hash": "bba6d335",
+      "scored_at": "2026-10-12T18:14:21.267880Z"
+    },
+    "story_7924bc1de44f|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "能分辨人工还是机器人推送，做审计和溯源有用，但仅限有限预览，多数团队还得等。",
+      "title_hash": "4d6cffaa",
+      "scored_at": "2026-10-12T18:14:24.058941Z"
+    },
+    "story_cbebf0458204|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "先确认有没有开放 API 或权重，只有博客没接口的话今天用不上。",
+      "title_hash": "1ad906e4",
+      "scored_at": "2026-10-12T22:21:54.662439Z"
+    },
+    "story_b56e48a5a98d|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "自研芯片只动 Azure 后端成本，开发者今天无接口可用，等推理降价再关心。",
+      "title_hash": "af9ac607",
+      "scored_at": "2026-10-12T18:14:27.535118Z"
+    },
+    "story_f5cd9aba7e15|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "论文阶段，无代码无API，架构改造还用不上，等开源再说。",
+      "title_hash": "27c40d10",
+      "scored_at": "2026-10-12T18:14:29.246969Z"
+    },
+    "story_8a809173e2e5|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "用 Codex CLI 的先查一眼后台进程，自更新守护会偷跑流量还可能悄悄换版本，建议锁版本或关掉。",
+      "title_hash": "f54576b0",
+      "scored_at": "2026-10-12T22:21:45.469906Z"
+    },
+    "story_d243d2985244|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "没有新工具或API，只是内部流程转向，做开发的人今天无感。",
+      "title_hash": "7b56e0db",
+      "scored_at": "2026-10-12T22:21:47.205164Z"
+    },
+    "story_38e71646a8e4|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "只说发布，没提开源权重和API价格，先确认能不能真调到再动手。",
+      "title_hash": "22e55134",
+      "scored_at": "2026-10-12T22:21:49.413206Z"
+    },
+    "story_f0a7b95fb5f2|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "能上手试玩但没有分数和 API，暂时只是多一个盲测入口，等成绩和接入方式。",
+      "title_hash": "20a94591",
+      "scored_at": "2026-10-12T22:21:51.163166Z"
+    },
+    "story_b6844ce9c244|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "给做自动化外呼、代提交类 Agent 的人提个醒：涉及现实后果的动作必须加人工确认。",
+      "title_hash": "2dd617b8",
+      "scored_at": "2026-10-12T22:21:56.260127Z"
+    },
+    "story_75aedb54f50c|cynic|f4237a62": {
+      "score": 38,
+      "review": "Claude Opus 5.5 尚未存在，七步教程先替它占位，Meshy 顺手给自己打了广告。",
+      "title_hash": "66a7de00",
+      "scored_at": "2026-10-12T22:21:58.703945Z"
+    },
+    "story_75aedb54f50c|paper-police|966065bf": {
+      "score": 22,
+      "review": "厂商自宣教程，单条推文无仓库无评测，七步走完也复现不了。",
+      "title_hash": "66a7de00",
+      "scored_at": "2026-10-12T22:22:00.444164Z"
+    },
+    "story_8b03c7583593|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "只是并入订阅体系的消息，价格和权益细则没出，先别急着改付费方案。",
+      "title_hash": "35d967ec",
+      "scored_at": "2026-10-12T23:58:51.681017Z"
+    },
+    "story_028d06be8228|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "企业管理员可配遥测采集与用户归因，普通开发者无感；合规要审就去看设置。",
+      "title_hash": "91884919",
+      "scored_at": "2026-10-13T03:57:15.989263Z"
+    },
+    "story_b5fab2baca32|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "烧 5000 亿 token 才复刻 83%，说明大规模代码生成仍不划算，看看就行别照抄。",
+      "title_hash": "2840c67a",
+      "scored_at": "2026-10-13T03:57:17.873020Z"
+    },
+    "story_06f333b9aafa|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "私有源多的团队现在能在组织级一次配好，Dependabot 不用逐仓配凭证了。",
+      "title_hash": "c74f8d9d",
+      "scored_at": "2026-10-13T03:57:20.543177Z"
+    },
+    "story_a15db883d464|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "医学AI里程碑论文，方向值得记，但没开源没API，今天动不了手。",
+      "title_hash": "c9713623",
+      "scored_at": "2026-10-13T03:57:22.430682Z"
+    },
+    "story_eb0b5c187dd7|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "只有名字和烧烤剧透，没接口没价格没仓库，等真开放再花时间。",
+      "title_hash": "72622948",
+      "scored_at": "2026-10-13T03:57:24.034354Z"
+    },
+    "story_af833dea3300|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "烤肉直播里剧透的代号，没接口没价格，等真开源了再回来打分。",
+      "title_hash": "cf544ac0",
+      "scored_at": "2026-10-13T03:57:25.773254Z"
+    },
+    "story_b35bd2d0ea24|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "买 token 多了个电商渠道，但没降价也没新接口，开发者暂时不用改选型。",
+      "title_hash": "c59dca54",
+      "scored_at": "2026-10-13T03:57:27.687830Z"
+    },
+    "story_8575a22467d2|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "模型订阅搬上电商货架，渠道新闻；除非价格或额度变了，开发者不用管。",
+      "title_hash": "9bf0c1d1",
+      "scored_at": "2026-10-13T03:57:28.976059Z"
+    },
+    "story_df415c38ab80|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "换团队、转影视方向都是内部调整，API 没开、价格没变，做视频的今天该用啥还用啥。",
+      "title_hash": "d1d2a54d",
+      "scored_at": "2026-10-13T03:57:30.532713Z"
+    },
+    "story_06f333b9aafa|cynic|f4237a62": {
+      "score": 74,
+      "review": "匿名注册表省了配密钥的功夫，功能真实但微小；别把补丁当里程碑。",
+      "title_hash": "c74f8d9d",
+      "scored_at": "2026-10-13T03:57:34.213447Z"
+    },
+    "story_06f333b9aafa|paper-police|966065bf": {
+      "score": 65,
+      "review": "官方 changelog 记录了已上线功能，登录即可自验；无第三方复现，属例行公告。",
+      "title_hash": "c74f8d9d",
+      "scored_at": "2026-10-13T03:57:37.550847Z"
+    },
+    "story_8a809173e2e5|cynic|f4237a62": {
+      "score": 74,
+      "review": "一个命令行工具装完就常驻后台自更新，用户得翻进程才发现，这惊喜谁受得了。",
+      "title_hash": "f54576b0",
+      "scored_at": "2026-10-13T03:57:39.986284Z"
+    },
+    "story_8a809173e2e5|paper-police|966065bf": {
+      "score": 55,
+      "review": "开源仓库issue可查、代码可复现，但官方未确认，仅用户单方报告，等维护者定性。",
+      "title_hash": "f54576b0",
+      "scored_at": "2026-10-13T03:57:42.547638Z"
+    },
+    "story_cbebf0458204|cynic|f4237a62": {
+      "score": 42,
+      "review": "「个人版」加「Full 版」先占好价位，智能体的跑分、延迟、单价倒是一个没晒。",
+      "title_hash": "1ad906e4",
+      "scored_at": "2026-10-13T03:57:44.789750Z"
+    },
+    "story_cbebf0458204|paper-police|966065bf": {
+      "score": 22,
+      "review": "只有Meta自家博客一篇，无论文、无开源、无第三方跑分，宣称能力无从复现。",
+      "title_hash": "1ad906e4",
+      "scored_at": "2026-10-13T03:57:46.057968Z"
+    },
+    "story_043c252b6359|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "组织架构调整，不产出模型也不开放接口，做安全合规的可以存个档，其他人不用管。",
+      "title_hash": "95327ee0",
+      "scored_at": "2026-10-13T06:04:50.751786Z"
+    },
+    "story_b461a7921ae5|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "不是独立App，对开发者就是入口换了个壳，等API或端侧能力开放再说。",
+      "title_hash": "c8c3da10",
+      "scored_at": "2026-10-13T06:04:52.445617Z"
+    },
+    "story_8875de6ed31f|pragmatic|0a5c5b24": {
+      "score": 33,
+      "review": "内部组织调整，没出工具也没改接口，写代码的今天不用管。",
+      "title_hash": "4f7172ff",
+      "scored_at": "2026-10-13T06:04:54.014175Z"
+    },
+    "story_f43109fcb1e0|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "做跨境/批发电商的可留意选品和询盘工具，写代码的暂时用不上，没开放接口。",
+      "title_hash": "dd55a742",
+      "scored_at": "2026-10-13T06:39:33.964682Z"
+    },
+    "story_6af7e48011c4|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "大厂真把Claude写码、AI出图塞进正式管线，游戏从业者值得留意，但没细节可抄。",
+      "title_hash": "0a2e6116",
+      "scored_at": "2026-10-13T06:39:36.197202Z"
+    },
+    "story_1feb4fd617f0|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "日本用户延迟和合规或许受益，但项目落地前对其他人没动作可做。",
+      "title_hash": "222aef29",
+      "scored_at": "2026-10-13T06:39:37.291417Z"
+    },
+    "story_70b3aceee171|pragmatic|0a5c5b24": {
+      "score": 50,
+      "review": "只是澄清传闻加开放体验申请，没 API 没定价，开发者暂时用不上。",
+      "title_hash": "9d0600a1",
+      "scored_at": "2026-10-13T06:39:39.585755Z"
+    },
+    "story_fbbfb1d31614|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "版本升级值得试，但通篇好莱坞叙事，没见API和定价，先围观别急着换工作流。",
+      "title_hash": "8c6fc3c9",
+      "scored_at": "2026-10-13T06:39:42.160349Z"
+    },
+    "story_dba74a9fac78|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "没有可复现实验、没有论文链接，纯安全叙事，今天照样写你的代码。",
+      "title_hash": "61532b27",
+      "scored_at": "2026-10-13T07:19:13.780869Z"
+    },
+    "story_37a00aa0cf4e|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "没论文没复现步骤，恐惧叙事帮不了今天的活，等有具体实验再看。",
+      "title_hash": "04ba3c4a",
+      "scored_at": "2026-10-13T08:11:47.446489Z"
+    },
+    "story_9aa6c5a6f303|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "订阅打包多是面向消费者的套餐，除非含 API 额度降价，否则开发者今天没得动手。",
+      "title_hash": "1227199f",
+      "scored_at": "2026-10-13T08:11:49.748029Z"
+    },
+    "story_f77f25222c33|pragmatic|0a5c5b24": {
+      "score": 30,
+      "review": "只是内部部门调整，没工具没接口，除了看招聘的，其他人不用管。",
+      "title_hash": "f5823ebc",
+      "scored_at": "2026-10-13T08:11:51.464063Z"
+    },
+    "story_85e2a1811ea5|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "只是 Outlook 里的界面调整，Copilot 接口和计费都没动，开发者无需改任何代码。",
+      "title_hash": "023b876d",
+      "scored_at": "2026-10-13T08:11:53.145894Z"
+    },
+    "story_144f601e854b|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "算力基建和融资叙事，接口价格今天不会变，开发者无需行动。",
+      "title_hash": "c528e16c",
+      "scored_at": "2026-10-13T08:11:54.930758Z"
+    },
+    "story_299fe0589862|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "只有已开 GitHub 代码扫描的团队能多块看板，不看仪表盘的人无感。",
+      "title_hash": "a023e5f4",
+      "scored_at": "2026-10-13T13:04:39.328200Z"
+    },
+    "story_3f65ad068613|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "没接它 API 的当八卦看；接了的话赶紧评估迁移，平台易主后接口和价格都可能变。",
+      "title_hash": "d1e0c810",
+      "scored_at": "2026-10-13T13:04:41.261428Z"
+    },
+    "story_8033d9c7963f|pragmatic|0a5c5b24": {
+      "score": 55,
+      "review": "本地跑模型的笔记本方案就绪，但没价格没SDK，等10月16日实测再动。",
+      "title_hash": "6e8b35b2",
+      "scored_at": "2026-10-13T13:04:43.749761Z"
+    },
+    "story_43649a7a39af|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "军工采购合同，跟日常开发没交集；做气象AI的当行业风向看看就行。",
+      "title_hash": "0eca4926",
+      "scored_at": "2026-10-13T13:04:45.987645Z"
+    },
+    "story_25f006d4bed0|pragmatic|0a5c5b24": {
+      "score": 86,
+      "review": "开源权重可直接拉，端侧 3GB 跑多模态，做手机/边缘 AI 的今天就能试。",
+      "title_hash": "36cda106",
+      "scored_at": "2026-10-13T13:04:47.786666Z"
+    },
+    "story_11769109c22f|pragmatic|0a5c5b24": {
+      "score": 22,
+      "review": "单源爆料且剧情离奇，先质疑真假；对写代码的没半点可操作信息。",
+      "title_hash": "6bea409b",
+      "scored_at": "2026-10-13T13:04:49.831508Z"
+    },
+    "story_bcdd8d085b93|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "消费级硬件现货开售，没提开放SDK或API，开发者现在没得接。",
+      "title_hash": "df6807ad",
+      "scored_at": "2026-10-13T13:04:51.864160Z"
+    },
+    "story_decdd084ef50|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "长跑智能体上下文压缩确实能省 token，但目前绑死 ScaleDown 一家，先看代码再决定要不要接。",
+      "title_hash": "68cb67a8",
+      "scored_at": "2026-10-13T13:04:54.158396Z"
+    },
+    "story_0c6aa6cfd34e|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "游戏延期加内部口号，没有可用的工具或接口，对写代码的你没半点可抄的。",
+      "title_hash": "158b9774",
+      "scored_at": "2026-10-13T13:04:56.150752Z"
+    },
+    "story_25f006d4bed0|cynic|f4237a62": {
+      "score": 70,
+      "review": "35B 塞进 3GB，先交代量化位宽和实测帧率，别把'内存'重新定义一遍。",
+      "title_hash": "36cda106",
+      "scored_at": "2026-10-13T13:05:06.145162Z"
+    },
+    "story_25f006d4bed0|paper-police|966065bf": {
+      "score": 42,
+      "review": "官方公众号宣称开源，但无 arXiv、无仓库链接、无第三方跑分，3GB 内存数字待复现。",
+      "title_hash": "36cda106",
+      "scored_at": "2026-10-13T13:05:08.663199Z"
+    },
+    "story_decdd084ef50|cynic|f4237a62": {
+      "score": 44,
+      "review": "一次集成包发布会，压缩率、延迟、任务掉点一个数都没有，先等跑分。",
+      "title_hash": "68cb67a8",
+      "scored_at": "2026-10-13T13:05:11.354616Z"
+    },
+    "story_decdd084ef50|paper-police|966065bf": {
+      "score": 30,
+      "review": "厂商博客宣布集成，无评测数字、无基准、无第三方复现，先等仓库和跑分。",
+      "title_hash": "68cb67a8",
+      "scored_at": "2026-10-13T13:05:13.775502Z"
+    },
+    "story_7e7580bbc9b4|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "做机器人的可以去看接口和接入门槛，纯软件业务今天还用不上，先记个名字。",
+      "title_hash": "b66e6604",
+      "scored_at": "2026-10-13T20:34:10.467962Z"
+    },
+    "story_564a92d1b485|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "用 Dependabot 的话警报噪音会少点，不用改配置，升级后自然生效。",
+      "title_hash": "f9075074",
+      "scored_at": "2026-10-13T16:34:09.609719Z"
+    },
+    "story_454f718acba9|pragmatic|0a5c5b24": {
+      "score": 85,
+      "review": "新旗舰模型，先查 API 是否开放、定价和上下文上限，再排期迁移评测。",
+      "title_hash": "8e7cb565",
+      "scored_at": "2026-10-13T16:34:12.461216Z"
+    },
+    "story_3881ff799aa4|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "管账单的管理员能快速筛预算，普通开发者用不上。",
+      "title_hash": "186b6e2d",
+      "scored_at": "2026-10-13T16:34:14.778664Z"
+    },
+    "story_6ea79184eed9|pragmatic|0a5c5b24": {
+      "score": 45,
+      "review": "陪伴类 AI 烧钱模式的警钟；依赖其 API 的得赶紧找替代。",
+      "title_hash": "acbdef8e",
+      "scored_at": "2026-10-13T16:34:17.086832Z"
+    },
+    "story_2de9956c802f|pragmatic|0a5c5b24": {
+      "score": 28,
+      "review": "温情公关案例，语音克隆能力没变，开发者今天没有新东西可接。",
+      "title_hash": "1d86638a",
+      "scored_at": "2026-10-13T16:34:19.102842Z"
+    },
+    "story_2feed2883985|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "299 美元智能音箱，对开发者无新接口，HomeKit 该接的早接了。",
+      "title_hash": "92fd60f3",
+      "scored_at": "2026-10-13T16:34:21.395508Z"
+    },
+    "story_454f718acba9|cynic|f4237a62": {
+      "score": 48,
+      "review": "“最难的问题”是万能句式，先公布基准测试和成本，再谈难度。",
+      "title_hash": "8e7cb565",
+      "scored_at": "2026-10-13T16:34:23.901568Z"
+    },
+    "story_454f718acba9|paper-police|966065bf": {
+      "score": 30,
+      "review": "官方博客只有口号，无论文、代码或benchmark，无法复现。",
+      "title_hash": "8e7cb565",
+      "scored_at": "2026-10-13T16:34:26.341115Z"
+    },
+    "story_0b5ea0aa6745|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "Copilot 里多一个可选模型，今天就能切换试；写代码前先比一下和现有模型的效果再决定换不换。",
+      "title_hash": "12664f2d",
+      "scored_at": "2026-10-13T20:34:08.631766Z"
+    },
+    "story_e4780bdccfac|pragmatic|0a5c5b24": {
+      "score": 84,
+      "review": "权重已开源，A2B 稀疏激活让本地跑 Agent 省显存，端侧部署的今天就能下回来试。",
+      "title_hash": "307b8514",
+      "scored_at": "2026-10-13T20:34:12.704404Z"
+    },
+    "story_7d588311103d|pragmatic|0a5c5b24": {
+      "score": 78,
+      "review": "能用就先试，但先比价格和延迟再决定换不换；这类发布文案不含 benchmark，别急着迁生产。",
+      "title_hash": "38e2a0ad",
+      "scored_at": "2026-10-13T20:34:15.179351Z"
+    },
+    "story_245708e44bc0|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "推密钥扫描的误报降了，公开仓库自动生效；私有库得看是否开了 Advanced Security 付费。",
+      "title_hash": "9d6e2496",
+      "scored_at": "2026-10-13T20:34:16.926634Z"
+    },
+    "story_dab965516ebe|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "做AI视频的能直接试长片了，纯写后端/文本的今天不用动。",
+      "title_hash": "7c95d280",
+      "scored_at": "2026-10-13T20:34:19.426355Z"
+    },
+    "story_46f20f54d699|pragmatic|0a5c5b24": {
+      "score": 32,
+      "review": "安全框架博文，没模型卡没API没价格，读完也动不了手，等正式发布。",
+      "title_hash": "e522ffe4",
+      "scored_at": "2026-10-13T20:34:21.423232Z"
+    },
+    "story_d010181126b6|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "以后往仓库推 Anthropic 密钥会被直接拦，先排查 CI 和配置文件里的硬编码密钥。",
+      "title_hash": "aeb331bf",
+      "scored_at": "2026-10-13T20:34:23.278260Z"
+    },
+    "story_f625de565a09|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "同档智能打六折，批量推理今天就能切过去压成本，先拿自己数据 A/B 验一轮质量。",
+      "title_hash": "c7adc1d5",
+      "scored_at": "2026-10-13T20:34:24.785432Z"
+    },
+    "story_35a5de0aa347|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "AI 自主挖洞已能拿真金白银，安全团队该关注；但没放出工具，今天用不上。",
+      "title_hash": "fcae7aa8",
+      "scored_at": "2026-10-13T20:34:27.222772Z"
+    },
+    "story_64ef9b1ab8ef|pragmatic|0a5c5b24": {
+      "score": 65,
+      "review": "用 GitHub Code Quality 的团队可追溯谁忽略了问题，合规审计省事；不用的别管。",
+      "title_hash": "4c3b4d97",
+      "scored_at": "2026-10-13T20:34:29.484890Z"
+    },
+    "story_552c975a2127|pragmatic|0a5c5b24": {
+      "score": 64,
+      "review": "思路可抄（长任务+自动验证），但模型没开放，自家祖传代码库别指望一夜优化。",
+      "title_hash": "38e05915",
+      "scored_at": "2026-10-13T20:34:32.000926Z"
+    },
+    "story_d3e22af5fa1a|pragmatic|0a5c5b24": {
+      "score": 88,
+      "review": "新模型已在 OpenRouter 挂出，改个模型名就能试，先跑通再比价。",
+      "title_hash": "4cb4b0c8",
+      "scored_at": "2026-10-13T20:34:33.418260Z"
+    },
+    "story_de0f8dfb214b|pragmatic|0a5c5b24": {
+      "score": 82,
+      "review": "先别急着迁移，确认 API 是否同期开放、定价和限流变了没，App 能跑不等于能接生产。",
+      "title_hash": "fa07a45b",
+      "scored_at": "2026-10-13T20:34:35.420979Z"
+    },
+    "story_68cb7c4dc20a|pragmatic|0a5c5b24": {
+      "score": 18,
+      "review": "安全八卦，跟你的代码没关系，明天照常写 bug。",
+      "title_hash": "f1ea2a1b",
+      "scored_at": "2026-10-13T20:34:36.643198Z"
+    },
+    "story_0b5ea0aa6745|cynic|f4237a62": {
+      "score": 58,
+      "review": "模型塞进下拉菜单就叫更新，跑分和计费一个字没提，选它靠信仰？",
+      "title_hash": "12664f2d",
+      "scored_at": "2026-10-13T20:34:44.475622Z"
+    },
+    "story_0b5ea0aa6745|paper-police|966065bf": {
+      "score": 35,
+      "review": "只是上架公告，无论文无代码无跑分，能查的只有一条 changelog。",
+      "title_hash": "12664f2d",
+      "scored_at": "2026-10-13T20:34:46.515308Z"
+    },
+    "story_f625de565a09|cynic|f4237a62": {
+      "score": 74,
+      "review": "追平不叫领先，60% 账单才是真本事——前提是你信 AA 的 token 计法。",
+      "title_hash": "c7adc1d5",
+      "scored_at": "2026-10-13T20:34:49.024055Z"
+    },
+    "story_f625de565a09|paper-police|966065bf": {
+      "score": 45,
+      "review": "榜单方自报数字，方法虽公开却只有一条推文，无论文无代码，复现了再认。",
+      "title_hash": "c7adc1d5",
+      "scored_at": "2026-10-13T20:34:51.105308Z"
+    },
+    "story_d3e22af5fa1a|cynic|f4237a62": {
+      "score": 35,
+      "review": "只有一句“已上线”，跑分、定价、上下文全欠奉，DeepMind 自己都没吭声。",
+      "title_hash": "4cb4b0c8",
+      "scored_at": "2026-10-13T20:34:53.474680Z"
+    },
+    "story_d3e22af5fa1a|paper-police|966065bf": {
+      "score": 34,
+      "review": "仅一条推文说上线，模型页可查但无卡无论文无第三方评测，跑分说话。",
+      "title_hash": "4cb4b0c8",
+      "scored_at": "2026-10-13T20:34:55.351128Z"
+    },
+    "story_e1f4c7a875e0|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "只是提醒推理成本能压垮消费级产品，选型时算清单用户毛利即可，没有可动手的东西。",
+      "title_hash": "455c00c5",
+      "scored_at": "2026-10-13T22:20:42.549168Z"
+    },
+    "story_de72441365c9|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "文本榜第2是真能打，但WebDev才第15，等API和定价出来再谈换不换。",
+      "title_hash": "1b69bb0e",
+      "scored_at": "2026-10-13T22:20:44.739334Z"
+    },
+    "story_624c9e1c6e13|pragmatic|0a5c5b24": {
+      "score": 72,
+      "review": "自建 GitHub App 或做集成的，可以趁机收紧权限、少担泄露风险；普通用户略过。",
+      "title_hash": "d8de87fb",
+      "scored_at": "2026-10-14T02:28:32.576406Z"
+    },
+    "story_37d5124eb4e9|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "能力够用但体验拉胯，选型上暂时没换的理由，先观望下个版本。",
+      "title_hash": "f7e86eae",
+      "scored_at": "2026-10-14T02:28:34.956959Z"
+    },
+    "story_c910ad326bd2|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "新模型能直接试，跑一遍自己的任务再定；但单人主观排名别当基准，等实测数据。",
+      "title_hash": "5a074c6e",
+      "scored_at": "2026-10-14T02:28:37.221874Z"
+    },
+    "story_e5c405f2adfd|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "用 VS Copilot 或 SSMS 的赶紧看有没有补丁，AI 插件能远程执行代码，别拖。",
+      "title_hash": "94060382",
+      "scored_at": "2026-10-14T02:28:38.949928Z"
+    },
+    "story_75de6036cf42|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "GPT-6 都还没有，单来源爆料，别当生产力工具，等真实 API 出来再说。",
+      "title_hash": "fdd719d2",
+      "scored_at": "2026-10-14T02:28:41.050230Z"
+    },
+    "story_ae8e1b14ad88|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "政府合作的反诈模型，没开源权重也没API，开发者今天抄不到东西，等放模型再看。",
+      "title_hash": "2a2ff7db",
+      "scored_at": "2026-10-14T06:28:24.926627Z"
+    },
+    "story_10babe9f9579|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "安全团队可以把 AI 挖洞纳入选型清单了，但这事本身没给你能立刻跑的工具。",
+      "title_hash": "2e3daf1c",
+      "scored_at": "2026-10-14T06:28:27.486514Z"
+    },
+    "story_f028cfea5f92|pragmatic|0a5c5b24": {
+      "score": 65,
+      "review": "用企微的团队可直接把群聊消息勾给人派活，省了搭工作流的手工活；先小范围试。",
+      "title_hash": "891616d6",
+      "scored_at": "2026-10-14T06:28:31.417468Z"
+    },
+    "story_e4780bdccfac|cynic|f4237a62": {
+      "score": 68,
+      "review": "24B 总参数也好意思叫端侧？A2B 只激活 2B 是真功夫，但请先报显存门槛。",
+      "title_hash": "307b8514",
+      "scored_at": "2026-10-14T06:28:41.840468Z"
+    },
+    "story_e4780bdccfac|paper-police|966065bf": {
+      "score": 58,
+      "review": "博客给了模型与评测数字，权重或可下载，但缺论文和第三方复现，暂算技术报告级。",
+      "title_hash": "307b8514",
+      "scored_at": "2026-10-14T06:28:45.419352Z"
+    },
+    "story_5013494879cd|pragmatic|0a5c5b24": {
+      "score": 24,
+      "review": "政策倡议文，没有新模型也没放开接口，等落地条款再看。",
+      "title_hash": "e4b9a046",
+      "scored_at": "2026-10-14T10:44:35.826008Z"
+    },
+    "story_89d1f81d7a75|pragmatic|0a5c5b24": {
+      "score": 62,
+      "review": "豆包导ChatGPT记录能省迁移功夫，千问办公电商版值得试；其余是合规动态。",
+      "title_hash": "cb4c72f8",
+      "scored_at": "2026-10-14T10:44:38.594700Z"
+    },
+    "story_0b5e45b58095|pragmatic|0a5c5b24": {
+      "score": 80,
+      "review": "Actions 依赖能锁版本了，供应链投毒和随机挂 CI 都少一截，预览期就能开。",
+      "title_hash": "4cbe3415",
+      "scored_at": "2026-10-14T16:20:38.489178Z"
+    },
+    "story_a6b4e45b4f15|pragmatic|0a5c5b24": {
+      "score": 65,
+      "review": "万级Agent长跑的编排和状态管理值得抄，但案例文多讲成绩少给代码，先扫架构图。",
+      "title_hash": "823ae75e",
+      "scored_at": "2026-10-14T16:20:41.561110Z"
+    },
+    "story_071716baff83|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "Lovable 用户能在同一窗口投广告做 SEO，省事但绑死平台；非用户不用管。",
+      "title_hash": "f4b3d214",
+      "scored_at": "2026-10-14T16:20:43.952535Z"
+    },
+    "story_7dd1db50cda0|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "气象预报的学术进展，除非你在做气象建模，否则今天改不了任何代码。",
+      "title_hash": "8957a73d",
+      "scored_at": "2026-10-14T16:20:45.038808Z"
+    },
+    "story_d89175ca1e0e|pragmatic|0a5c5b24": {
+      "score": 60,
+      "review": "搞气候/天气建模的能直接拿来跑，省一大笔算力；不相干的绕道。",
+      "title_hash": "d5b53137",
+      "scored_at": "2026-10-14T21:12:03.294999Z"
+    },
+    "story_5d5ac7e11bf8|pragmatic|0a5c5b24": {
+      "score": 76,
+      "review": "GitHub 官方功能更新，新版加 Max 档，多半是更高配额或价格，按需开启前先看清额度。",
+      "title_hash": "eaa4f53e",
+      "scored_at": "2026-10-14T21:12:06.398371Z"
+    },
+    "story_d966792613ef|pragmatic|0a5c5b24": {
+      "score": 47,
+      "review": "更像厂商案例软文，没新接口也没降价；除非你想抄 agent 干非编码活的思路，否则先跳过。",
+      "title_hash": "d8d614fe",
+      "scored_at": "2026-10-14T21:12:08.352362Z"
+    },
+    "story_0a3d139d09ff|pragmatic|0a5c5b24": {
+      "score": 70,
+      "review": "Codex 里锁了 GPT-5.5 的配置会失效，赶紧改模型名并重跑一遍回归。",
+      "title_hash": "bf068a62",
+      "scored_at": "2026-10-14T21:12:09.656675Z"
+    },
+    "story_64acddaea2df|pragmatic|0a5c5b24": {
+      "score": 35,
+      "review": "客户案例软文，没有可复用的接口或方案，看完也抄不了。",
+      "title_hash": "b0bb2e0c",
+      "scored_at": "2026-10-14T21:12:10.988060Z"
+    },
+    "story_92ccdb815e7c|pragmatic|0a5c5b24": {
+      "score": 38,
+      "review": "破产清算牵出用户对话数据归属问题，提醒做 AI 应用的人提前在条款里写清数据处置。",
+      "title_hash": "cd467560",
+      "scored_at": "2026-10-14T21:12:12.707637Z"
+    },
+    "story_0ed0dbeb6252|pragmatic|0a5c5b24": {
+      "score": 52,
+      "review": "研究博客，没给可用的 API 或开源库，做审稿/文档 agent 的可以抄思路。",
+      "title_hash": "6e95e3b7",
+      "scored_at": "2026-10-14T21:12:15.025058Z"
+    },
+    "story_0a906409add4|pragmatic|0a5c5b24": {
+      "score": 58,
+      "review": "又一条榜单排名，模型没开放下载也查不到价格，等能调用再说。",
+      "title_hash": "40288335",
+      "scored_at": "2026-10-14T21:12:17.085841Z"
+    },
+    "story_0350a8e708fa|pragmatic|0a5c5b24": {
+      "score": 68,
+      "review": "语音 Agent 选型多一个榜首备选，但先查 API 价格和延迟再决定换不换。",
+      "title_hash": "c6e6f37f",
+      "scored_at": "2026-10-14T21:12:18.492792Z"
+    },
+    "story_a0101e7bbc61|pragmatic|0a5c5b24": {
+      "score": 66,
+      "review": "上下文压缩思路可借鉴，但只是博客没新 API，别指望照抄就省 token。",
+      "title_hash": "1567215a",
+      "scored_at": "2026-10-14T21:12:20.448133Z"
+    },
+    "story_0b5e45b58095|cynic|f4237a62": {
+      "score": 74,
+      "review": "锁 action 版本喊了五年才进 preview：GA 之前，该被投毒的照样被投毒。",
+      "title_hash": "4cbe3415",
+      "scored_at": "2026-10-14T21:12:23.019525Z"
+    },
+    "story_0b5e45b58095|paper-police|966065bf": {
+      "score": 55,
+      "review": "官方changelog可溯源，公开预览能自测，但无独立验证与基准，不构成铁证。",
+      "title_hash": "4cbe3415",
+      "scored_at": "2026-10-14T21:12:25.824153Z"
+    },
+    "story_5d5ac7e11bf8|cynic|f4237a62": {
+      "score": 66,
+      "review": "更新是真更新，但\"Max\"更像订阅档位的修辞，不是任何性能数字。",
+      "title_hash": "eaa4f53e",
+      "scored_at": "2026-10-14T21:12:33.787237Z"
+    },
+    "story_5d5ac7e11bf8|paper-police|966065bf": {
+      "score": 30,
+      "review": "官方更新只宣布功能上线，无论文无开源无可复现评测，等实测数据。",
+      "title_hash": "eaa4f53e",
+      "scored_at": "2026-10-14T21:12:35.540583Z"
+    },
+    "story_c910ad326bd2|cynic|f4237a62": {
+      "score": 42,
+      "review": "单人上手的体感测试，跑分、任务集全没给，就敢替三家模型排座次。",
+      "title_hash": "5a074c6e",
+      "scored_at": "2026-10-14T21:12:38.076946Z"
+    },
+    "story_c910ad326bd2|paper-police|966065bf": {
+      "score": 15,
+      "review": "仅一条推文个人体感，无评测方法、无数据、无复现路径，不足为证。",
+      "title_hash": "5a074c6e",
+      "scored_at": "2026-10-14T21:12:39.703154Z"
+    },
+    "story_5ff9beed0eee|pragmatic|0a5c5b24": {
+      "score": 42,
+      "review": "做欧盟生意的要开始留合规痕迹了，纯自研自用的暂时不用动。",
+      "title_hash": "f4cb2682",
+      "scored_at": "2026-10-15T00:24:00.224365Z"
+    },
+    "story_d6deb20c7940|pragmatic|0a5c5b24": {
+      "score": 74,
+      "review": "Pro/Ultra 订阅者今天就能切来试；没提 API 和价格，生产选型先别动。",
+      "title_hash": "48b47576",
+      "scored_at": "2026-10-15T00:24:03.632158Z"
+    },
+    "story_d1615be89346|pragmatic|0a5c5b24": {
+      "score": 25,
+      "review": "厂商案例软文，没代码没接口，看完也抄不来，等有开源方案再说。",
+      "title_hash": "04e2237a",
+      "scored_at": "2026-10-15T00:24:06.761542Z"
+    },
+    "story_a7bf3db1c48a|pragmatic|0a5c5b24": {
+      "score": 78,
+      "review": "用 Claude Code 的建议关掉 idleCompaction，否则空闲后从摘要续跑，长任务会悄悄丢上下文细节。",
+      "title_hash": "7b64ebd1",
+      "scored_at": "2026-10-15T00:24:09.581332Z"
+    },
+    "story_5950a931f17e|pragmatic|0a5c5b24": {
+      "score": 48,
+      "review": "登顶只是马斯克自己发的推，没给 API 价格和可用性，语音选型先别急着换。",
+      "title_hash": "048c1e45",
+      "scored_at": "2026-10-15T00:24:13.140193Z"
+    },
+    "story_a7bf3db1c48a|cynic|f4237a62": {
+      "score": 70,
+      "review": "空闲就悄悄把上下文换成摘要，好歹留了开关和阈值——默认替用户做减法的勇气不小。",
+      "title_hash": "7b64ebd1",
+      "scored_at": "2026-10-15T00:24:16.310403Z"
+    },
+    "story_a7bf3db1c48a|paper-police|966065bf": {
+      "score": 30,
+      "review": "单条员工推文说配置项，无文档链接无论文，产品里试一次才作数。",
+      "title_hash": "7b64ebd1",
+      "scored_at": "2026-10-15T00:24:20.738263Z"
+    }
+  }
+}
