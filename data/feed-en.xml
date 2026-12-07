@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 07 Dec 2026 11:18:09 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 14:17:57 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
 <title>AI 大模型周榜：Gemini 4 Carbon 居首，GLM 5.4 与 Kling 4.0 亮眼</title>
@@ -64,12 +64,36 @@
 <pubDate>Mon, 07 Dec 2026 08:18:58 +0000</pubDate>
 </item>
 <item>
+<title>Gemini 4 Live &amp; Live Translate — Faster live voice AI and speech translation in 70+ languages</title>
+<link>https://www.producthunt.com/products/gemini-6</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/gemini-6</guid>
+<description>Faster live voice AI and speech translation in 70+ languages (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 14:21:29 +0000</pubDate>
+</item>
+<item>
 <title>不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想</title>
 <link>https://www.aibase.com/news/32735</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32735</guid>
 <description>不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 07 Dec 2026 08:18:58 +0000</pubDate>
+</item>
+<item>
+<title>AI 数学是什么样的：一窥次 n log n 乘法算法</title>
+<link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
+<guid isPermaLink="true">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
+<description>AI 数学是什么样的：一窥次 n log n 乘法算法 (vitalik.eth.limo)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 07 Dec 2026 14:05:41 +0000</pubDate>
+</item>
+<item>
+<title>Human Context MCP — Insights &amp; icebreakers for every contact from Socialprofiler</title>
+<link>https://www.producthunt.com/products/socialprofiler</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/socialprofiler</guid>
+<description>Insights &amp; icebreakers for every contact from Socialprofiler (Product Hunt)</description>
+<category>Worth watching</category>
+<pubDate>Mon, 07 Dec 2026 14:21:29 +0000</pubDate>
 </item>
 <item>
 <title>运行 LLM 蜜罐网络的经验总结</title>
@@ -112,20 +136,20 @@
 <pubDate>Mon, 07 Dec 2026 08:28:33 +0000</pubDate>
 </item>
 <item>
-<title>LLM 用户界面反模式及如何避免</title>
-<link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-<guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-<description>LLM 用户界面反模式及如何避免 (gist.github.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Sun, 06 Dec 2026 15:09:44 +0000</pubDate>
-</item>
-<item>
 <title>剪映插件上线豆包工作一周，使用次数破千万</title>
 <link>https://www.aibase.com/news/32734</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32734</guid>
 <description>剪映插件上线豆包工作一周，使用次数破千万 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Mon, 07 Dec 2026 08:18:58 +0000</pubDate>
+</item>
+<item>
+<title>Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts</title>
+<link>https://twitter.com/rohanpaul_ai/status/2128994665320079536</link>
+<guid isPermaLink="true">https://twitter.com/rohanpaul_ai/status/2128994665320079536</guid>
+<description>Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts</description>
+<category>Worth watching</category>
+<pubDate>Sun, 06 Dec 2026 22:32:45 +0000</pubDate>
 </item>
 <item>
 <title>StudyBolt – 将所有 AI 学习工具整合到一个平台</title>
@@ -136,34 +160,10 @@
 <pubDate>Sun, 06 Dec 2026 21:49:36 +0000</pubDate>
 </item>
 <item>
-<title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
-<link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
-<guid isPermaLink="true">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
-<description>What AI math is like: a look into the sub-n-log-n multiplication algorithm (Hacker News)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 07 Dec 2026 07:08:03 +0000</pubDate>
-</item>
-<item>
 <title>腾讯利用开放权重模型和推理轨迹解决了65道未解数学题</title>
 <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
 <guid isPermaLink="true">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
 <description>腾讯利用开放权重模型和推理轨迹解决了65道未解数学题 (hy.tencent.ai)</description>
-<category>Worth watching</category>
-<pubDate>Sun, 06 Dec 2026 16:45:34 +0000</pubDate>
-</item>
-<item>
-<title>微信 11 月更新 10 项功能，视频号内测“AI 文转视频”</title>
-<link>https://www.aibase.com/news/32741</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32741</guid>
-<description>微信 11 月更新 10 项功能，视频号内测“AI 文转视频” (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 07 Dec 2026 08:18:58 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的</title>
-<link>https://twitter.com/ns123abc/status/2128911006709457268</link>
-<guid isPermaLink="true">https://twitter.com/ns123abc/status/2128911006709457268</guid>
-<description>OpenAI首席财务官透露，“30亿美元广告年化收入”是按一天的数据年化计算的 (twitter.com)</description>
 <category>Worth watching</category>
 <pubDate>Sun, 06 Dec 2026 16:45:34 +0000</pubDate>
 </item>
