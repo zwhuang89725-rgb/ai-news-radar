@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-08T05:19:04.282436Z",
+  "generated_at": "2026-12-08T08:17:58.325020Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_b1b2c72f78c9",
+      "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+          "title_zh": "集线器上的后量子 SSH",
+          "title_en": "Post-quantum SSH on the Hub",
+          "title_original": "Post-quantum SSH on the Hub",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+          "title_zh": "集线器上的后量子 SSH",
+          "title_en": "Post-quantum SSH on the Hub",
+          "title_original": "Post-quantum SSH on the Hub",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8397,
+      "importance": 0.8397,
+      "importance_score": 0.8397,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8871,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T00:00:00Z",
+      "latest_at": "2026-12-08T00:00:00Z",
+      "primary_item": {
+        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+        "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+        "title_zh": "集线器上的后量子 SSH",
+        "title_en": "Post-quantum SSH on the Hub",
+        "title_original": "Post-quantum SSH on the Hub",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T08:22:00.002766Z"
+      }
+    },
     {
       "story_id": "story_3d213a674060",
       "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -52,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8289,
-      "importance": 0.8289,
-      "importance_score": 0.8289,
+      "score": 0.8224,
+      "importance": 0.8224,
+      "importance_score": 0.8224,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.93,
-        "recency": 0.8492,
+        "recency": 0.8134,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -139,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8225,
-      "importance": 0.8225,
-      "importance_score": 0.8225,
+      "score": 0.8161,
+      "importance": 0.8161,
+      "importance_score": 0.8161,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8359,
+        "recency": 0.8007,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,30 +261,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_d8f5540e10a1",
-      "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-      "url": "https://www.aibase.com/news/32759",
-      "primary_url": "https://www.aibase.com/news/32759",
+      "story_id": "story_fd39c8fd3837",
+      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+      "url": "https://www.aibase.com/news/32768",
+      "primary_url": "https://www.aibase.com/news/32768",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+          "title_zh": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
           "title_en": null,
-          "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "title_original": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32759",
+          "url": "https://www.aibase.com/news/32768",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -208,18 +295,18 @@
       ],
       "items": [
         {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+          "title_zh": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
           "title_en": null,
-          "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "title_original": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32759",
+          "url": "https://www.aibase.com/news/32768",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -242,17 +329,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-        "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-        "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+        "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+        "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+        "title_zh": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
         "title_en": null,
-        "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+        "title_original": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32759",
+        "url": "https://www.aibase.com/news/32768",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -260,30 +347,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_fd1dd66e0239",
-      "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-      "url": "https://www.aibase.com/news/32760",
-      "primary_url": "https://www.aibase.com/news/32760",
+      "story_id": "story_6a1168e67eea",
+      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+      "url": "https://www.aibase.com/news/32766",
+      "primary_url": "https://www.aibase.com/news/32766",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "title_zh": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
+          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+          "title_zh": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
           "title_en": null,
-          "title_original": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "title_original": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32760",
+          "url": "https://www.aibase.com/news/32766",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -294,18 +381,18 @@
       ],
       "items": [
         {
-          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "title_zh": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
+          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+          "title_zh": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
           "title_en": null,
-          "title_original": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "title_original": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32760",
+          "url": "https://www.aibase.com/news/32766",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -328,17 +415,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-        "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-        "title_zh": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+        "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
+        "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+        "title_zh": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
         "title_en": null,
-        "title_original": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+        "title_original": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32760",
+        "url": "https://www.aibase.com/news/32766",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -346,30 +433,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_626451508e79",
-      "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
-      "url": "https://www.aibase.com/news/32762",
-      "primary_url": "https://www.aibase.com/news/32762",
+      "story_id": "story_63aacefe4e22",
+      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+      "url": "https://www.aibase.com/news/32772",
+      "primary_url": "https://www.aibase.com/news/32772",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8e4d9462f94acb60cb1a30439f3e23d1250cc37b",
-          "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
-          "title_zh": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "title_zh": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
           "title_en": null,
-          "title_original": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "title_original": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32762",
+          "url": "https://www.aibase.com/news/32772",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -380,18 +467,18 @@
       ],
       "items": [
         {
-          "id": "8e4d9462f94acb60cb1a30439f3e23d1250cc37b",
-          "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
-          "title_zh": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "title_zh": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
           "title_en": null,
-          "title_original": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "title_original": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32762",
+          "url": "https://www.aibase.com/news/32772",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -414,17 +501,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "8e4d9462f94acb60cb1a30439f3e23d1250cc37b",
-        "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
-        "title_zh": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+        "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+        "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+        "title_zh": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
         "title_en": null,
-        "title_original": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+        "title_original": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32762",
+        "url": "https://www.aibase.com/news/32772",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -432,30 +519,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_cc9ab62e17af",
-      "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
-      "url": "https://www.aibase.com/news/32758",
-      "primary_url": "https://www.aibase.com/news/32758",
+      "story_id": "story_6296b97f7144",
+      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+      "url": "https://www.aibase.com/news/32770",
+      "primary_url": "https://www.aibase.com/news/32770",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "7b94879a17184990022653a355550c17d086a0fc",
-          "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
-          "title_zh": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "title_zh": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
           "title_en": null,
-          "title_original": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+          "title_original": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32758",
+          "url": "https://www.aibase.com/news/32770",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -466,18 +553,18 @@
       ],
       "items": [
         {
-          "id": "7b94879a17184990022653a355550c17d086a0fc",
-          "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
-          "title_zh": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "title_zh": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
           "title_en": null,
-          "title_original": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+          "title_original": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32758",
+          "url": "https://www.aibase.com/news/32770",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -500,17 +587,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "7b94879a17184990022653a355550c17d086a0fc",
-        "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
-        "title_zh": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+        "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+        "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+        "title_zh": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
         "title_en": null,
-        "title_original": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+        "title_original": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32758",
+        "url": "https://www.aibase.com/news/32770",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -518,30 +605,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_b76da62523ae",
-      "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
-      "url": "https://www.aibase.com/news/32761",
-      "primary_url": "https://www.aibase.com/news/32761",
+      "story_id": "story_6602675e5aee",
+      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+      "url": "https://www.aibase.com/news/32773",
+      "primary_url": "https://www.aibase.com/news/32773",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "182c5dae1273ac78a2a7ce4b4d754343dd728444",
-          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
-          "title_zh": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "title_en": null,
-          "title_original": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32761",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -552,18 +639,18 @@
       ],
       "items": [
         {
-          "id": "182c5dae1273ac78a2a7ce4b4d754343dd728444",
-          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
-          "title_zh": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "title_en": null,
-          "title_original": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32761",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -586,17 +673,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "182c5dae1273ac78a2a7ce4b4d754343dd728444",
-        "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
-        "title_zh": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+        "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
         "title_en": null,
-        "title_original": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+        "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32761",
+        "url": "https://www.aibase.com/news/32773",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -604,30 +691,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_e354a2066964",
-      "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
-      "url": "https://www.aibase.com/news/32765",
-      "primary_url": "https://www.aibase.com/news/32765",
+      "story_id": "story_8bbe7565fd93",
+      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+      "url": "https://www.aibase.com/news/32769",
+      "primary_url": "https://www.aibase.com/news/32769",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1323afeaff0382bcce1d8a0965372db17853bd94",
-          "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
-          "title_zh": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
           "title_en": null,
-          "title_original": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32765",
+          "url": "https://www.aibase.com/news/32769",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -638,18 +725,18 @@
       ],
       "items": [
         {
-          "id": "1323afeaff0382bcce1d8a0965372db17853bd94",
-          "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
-          "title_zh": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
           "title_en": null,
-          "title_original": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32765",
+          "url": "https://www.aibase.com/news/32769",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -672,17 +759,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "1323afeaff0382bcce1d8a0965372db17853bd94",
-        "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
-        "title_zh": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+        "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+        "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+        "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
         "title_en": null,
-        "title_original": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+        "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32765",
+        "url": "https://www.aibase.com/news/32769",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -690,7 +777,210 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
+      }
+    },
+    {
+      "story_id": "story_a9a68465444a",
+      "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "primary_url": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
+          "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_zh": null,
+          "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0a950371aba087be480b890b145e753ec05c60b8",
+          "title": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。 / jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_zh": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。",
+          "title_en": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_original": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending"
+      ],
+      "items": [
+        {
+          "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
+          "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_zh": null,
+          "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0a950371aba087be480b890b145e753ec05c60b8",
+          "title": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。 / jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_zh": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。",
+          "title_en": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_original": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-07T11:18:09.764603Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
+      "primary_item": {
+        "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
+        "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "title_zh": null,
+        "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/jackwener/OpenCLI",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T08:22:00.002766Z"
+      }
+    },
+    {
+      "story_id": "story_e6cae03bdbbc",
+      "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+      "url": "https://www.aibase.com/news/32771",
+      "primary_url": "https://www.aibase.com/news/32771",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "title_zh": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "title_en": null,
+          "title_original": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32771",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:17:58.325020Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "title_zh": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "title_en": null,
+          "title_original": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32771",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:17:58.325020Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
+      "primary_item": {
+        "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+        "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+        "title_zh": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+        "title_en": null,
+        "title_original": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32771",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -775,15 +1065,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
+      "score": 0.5865,
+      "importance": 0.5865,
+      "importance_score": 0.5865,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9995,
+        "recency": 0.9573,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -808,30 +1098,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_5a765ecf76af",
-      "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-      "url": "https://www.aibase.com/news/32764",
-      "primary_url": "https://www.aibase.com/news/32764",
+      "story_id": "story_719b27bb7b62",
+      "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+      "url": "https://www.aibase.com/news/32767",
+      "primary_url": "https://www.aibase.com/news/32767",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "097f22b6a8eb6412998c263131e34f4c613ab5f9",
-          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-          "title_zh": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "id": "624df27ee746989eeceee54244808640ed4ced96",
+          "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+          "title_zh": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
           "title_en": null,
-          "title_original": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "title_original": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32764",
+          "url": "https://www.aibase.com/news/32767",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -842,18 +1132,18 @@
       ],
       "items": [
         {
-          "id": "097f22b6a8eb6412998c263131e34f4c613ab5f9",
-          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-          "title_zh": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "id": "624df27ee746989eeceee54244808640ed4ced96",
+          "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+          "title_zh": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
           "title_en": null,
-          "title_original": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "title_original": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32764",
+          "url": "https://www.aibase.com/news/32767",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "published_at": "2026-12-08T08:17:58.325020Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -876,17 +1166,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "097f22b6a8eb6412998c263131e34f4c613ab5f9",
-        "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
-        "title_zh": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+        "id": "624df27ee746989eeceee54244808640ed4ced96",
+        "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+        "title_zh": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
         "title_en": null,
-        "title_original": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+        "title_original": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32764",
+        "url": "https://www.aibase.com/news/32767",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -894,7 +1184,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -979,15 +1269,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5935,
-      "importance": 0.5935,
-      "importance_score": 0.5935,
+      "score": 0.5859,
+      "importance": 0.5859,
+      "importance_score": 0.5859,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.996,
+        "recency": 0.954,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1012,93 +1302,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_24f0080f1549",
-      "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-      "url": "https://www.aibase.com/news/32763",
-      "primary_url": "https://www.aibase.com/news/32763",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_5cb256ecd942",
+      "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "primary_url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "b452a42c51e3b01560819839695e90a4b6cbbaa6",
-          "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-          "title_zh": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-          "title_en": null,
-          "title_original": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+          "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
+          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
+          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32763",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-08T07:00:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
+          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
+          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50805124",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-08T07:00:38Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "b452a42c51e3b01560819839695e90a4b6cbbaa6",
-          "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-          "title_zh": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-          "title_en": null,
-          "title_original": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+          "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
+          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
+          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32763",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
+          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-08T07:00:38Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7cc5fd5a9079ea8f4421354cacc663d789568783",
+          "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
+          "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50805124",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-08T07:00:38Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5425,
+      "importance": 0.5425,
+      "importance_score": 0.5425,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9816,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
+      "earliest_at": "2026-12-08T07:00:38Z",
+      "latest_at": "2026-12-08T07:00:38Z",
       "primary_item": {
-        "id": "b452a42c51e3b01560819839695e90a4b6cbbaa6",
-        "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-        "title_zh": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
-        "title_en": null,
-        "title_original": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+        "id": "73a38d1939a7105b02be68008d21d3e86d151ac7",
+        "title": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦） / Zeit AI (YC S24) is hiring a product engineer (London)",
+        "title_zh": "Zeit AI (YC S24) 正在招聘一名产品工程师（伦敦）",
+        "title_en": "Zeit AI (YC S24) is hiring a product engineer (London)",
+        "title_original": "Zeit AI (YC S24) is hiring a product engineer (London)",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32763",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -1216,15 +1538,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5433,
-      "importance": 0.5433,
-      "importance_score": 0.5433,
+      "score": 0.5368,
+      "importance": 0.5368,
+      "importance_score": 0.5368,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8471,
+        "recency": 0.8114,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1249,7 +1571,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -1367,15 +1689,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5421,
-      "importance": 0.5421,
-      "importance_score": 0.5421,
+      "score": 0.5357,
+      "importance": 0.5357,
+      "importance_score": 0.5357,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8407,
+        "recency": 0.8052,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1400,158 +1722,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
-      }
-    },
-    {
-      "story_id": "story_849e32ed84c1",
-      "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "primary_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "source": "vitalik.eth.limo",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "title_zh": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "title_en": null,
-          "title_original": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T14:05:41.066000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "7b598eb0d8445069e08ceea354200c52008fa896",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_zh": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "title_en": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_original": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T07:08:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "63448ea186b994de543ec8f60e3c69abd53f6f96",
-          "title": "人工智能数学是什么样的：探究 sub-n-log-n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_zh": "人工智能数学是什么样的：探究 sub-n-log-n 乘法算法",
-          "title_en": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_original": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50792109",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T07:08:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "vitalik.eth.limo"
-      ],
-      "items": [
-        {
-          "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "title_zh": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "title_en": null,
-          "title_original": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T14:05:41.066000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "7b598eb0d8445069e08ceea354200c52008fa896",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_zh": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "title_en": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_original": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T07:08:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "63448ea186b994de543ec8f60e3c69abd53f6f96",
-          "title": "人工智能数学是什么样的：探究 sub-n-log-n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_zh": "人工智能数学是什么样的：探究 sub-n-log-n 乘法算法",
-          "title_en": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "title_original": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50792109",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T07:08:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5353,
-      "importance": 0.5353,
-      "importance_score": 0.5353,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8027,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T07:08:03Z",
-      "latest_at": "2026-12-07T14:05:41.066000Z",
-      "primary_item": {
-        "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-        "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-        "title_zh": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-        "title_en": null,
-        "title_original": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "source": "vitalik.eth.limo",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -1636,15 +1807,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5932,
-      "importance": 0.5932,
-      "importance_score": 0.5932,
+      "score": 0.5857,
+      "importance": 0.5857,
+      "importance_score": 0.5857,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9946,
+        "recency": 0.9527,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1669,7 +1840,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
@@ -1754,15 +1925,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5318,
-      "importance": 0.5318,
-      "importance_score": 0.5318,
+      "score": 0.5248,
+      "importance": 0.5248,
+      "importance_score": 0.5248,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.922,
+        "recency": 0.8831,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1787,266 +1958,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     },
     {
-      "story_id": "story_900e5734191e",
-      "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "primary_url": "https://getfrostbyte.dev/?via=hn",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "26b70e3362b94372235e3fab851d83ed09d544c6",
-          "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_zh": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案",
-          "title_en": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_original": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T23:38:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e88023572fac19ed13652241a31583e045aa08f1",
-          "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_zh": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案",
-          "title_en": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_original": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50802246",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T23:38:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "26b70e3362b94372235e3fab851d83ed09d544c6",
-          "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_zh": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案",
-          "title_en": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_original": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T23:38:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e88023572fac19ed13652241a31583e045aa08f1",
-          "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_zh": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案",
-          "title_en": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "title_original": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50802246",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T23:38:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5316,
-      "importance": 0.5316,
-      "importance_score": 0.5316,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9213,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T23:38:36Z",
-      "latest_at": "2026-12-07T23:38:36Z",
-      "primary_item": {
-        "id": "26b70e3362b94372235e3fab851d83ed09d544c6",
-        "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-        "title_zh": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案",
-        "title_en": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-        "title_original": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://getfrostbyte.dev/?via=hn",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
-      }
-    },
-    {
-      "story_id": "story_f01388d4d4d0",
-      "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "primary_url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "source": "www.thecityreporter.nyc",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "title_zh": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "title_en": null,
-          "title_original": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "www.thecityreporter.nyc",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T21:17:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0cacff9b928edbffd1cfb80942567afc176207ca",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场” / NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "title_zh": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "title_en": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "title_original": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T18:47:02Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "www.thecityreporter.nyc"
-      ],
-      "items": [
-        {
-          "id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "title_zh": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "title_en": null,
-          "title_original": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "www.thecityreporter.nyc",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T21:17:42Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0cacff9b928edbffd1cfb80942567afc176207ca",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场” / NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "title_zh": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "title_en": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "title_original": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T18:47:02Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5261,
-      "importance": 0.5261,
-      "importance_score": 0.5261,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8906,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T18:47:02Z",
-      "latest_at": "2026-12-07T21:17:42Z",
-      "primary_item": {
-        "id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
-        "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-        "title_zh": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-        "title_en": null,
-        "title_original": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-        "source": "www.thecityreporter.nyc",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
-      }
-    },
-    {
-      "story_id": "story_5a083fcb3679",
-      "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-      "url": "https://www.aibase.com/news/32753",
-      "primary_url": "https://www.aibase.com/news/32753",
+      "story_id": "story_d8f5540e10a1",
+      "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+      "url": "https://www.aibase.com/news/32759",
+      "primary_url": "https://www.aibase.com/news/32759",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c4af1039a28b6ec9e99cf0b59f4a23d8448329ce",
-          "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-          "title_zh": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
+          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
+          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
           "title_en": null,
-          "title_original": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
+          "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32753",
+          "url": "https://www.aibase.com/news/32759",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T02:19:14.393835Z",
+          "published_at": "2026-12-08T05:19:04.282436Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2057,18 +1992,18 @@
       ],
       "items": [
         {
-          "id": "c4af1039a28b6ec9e99cf0b59f4a23d8448329ce",
-          "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-          "title_zh": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
+          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
+          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
           "title_en": null,
-          "title_original": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
+          "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32753",
+          "url": "https://www.aibase.com/news/32759",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T02:19:14.393835Z",
+          "published_at": "2026-12-08T05:19:04.282436Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2083,7 +2018,7 @@
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2091,17 +2026,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T02:19:14.393835Z",
-      "latest_at": "2026-12-08T02:19:14.393835Z",
+      "earliest_at": "2026-12-08T05:19:04.282436Z",
+      "latest_at": "2026-12-08T05:19:04.282436Z",
       "primary_item": {
-        "id": "c4af1039a28b6ec9e99cf0b59f4a23d8448329ce",
-        "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-        "title_zh": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
+        "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
+        "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+        "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
         "title_en": null,
-        "title_original": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
+        "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32753",
+        "url": "https://www.aibase.com/news/32759",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -2109,7 +2044,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T05:22:56.162378Z"
+        "scored_at": "2026-12-08T08:22:00.002766Z"
       }
     }
   ]
