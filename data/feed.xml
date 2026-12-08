@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 20:17:58 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:19:13 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed.xml"/>
 <item>
 <title>SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval</title>
@@ -16,6 +16,22 @@
 <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
 </item>
 <item>
+<title>Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+</title>
+<link>https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 22:21:55 +0000</pubDate>
+</item>
+<item>
+<title>扩大对关键漏洞的协调响应 / Scaling a coordinated response to critical vulnerabilities</title>
+<link>https://openai.com/index/vulnerability-response-with-ai</link>
+<guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
 <title>使用 gh secure 在两分钟内保护您的代码仓库 / Secure your repository in two minutes with gh secure</title>
 <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</link>
 <guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</guid>
@@ -24,17 +40,33 @@
 <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
 </item>
 <item>
-<title>新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives</title>
-<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</guid>
-<description>GitHub Changelog</description>
-<category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
-</item>
-<item>
 <title>使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
 <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search</link>
 <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/nano-banana-3-search</guid>
+<description>Google AI Blog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Nano Banana 3 为您的图像带来精确的创意控制 / Nano Banana 3 brings precise creative control to your images</title>
+<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
+<guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</guid>
+<description>Google DeepMind</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
+</item>
+<item>
+<title>Dependabot 警报现在在不活动的代码仓库上暂停 / Dependabot alerts now pause on inactive repositories</title>
+<link>https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 21:56:45 +0000</pubDate>
+</item>
+<item>
+<title>在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
+<link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</link>
+<guid isPermaLink="true">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</guid>
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
@@ -48,28 +80,12 @@
 <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Nano Banana 3 为您的图像带来精确的创意控制 / Nano Banana 3 brings precise creative control to your images</title>
-<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
-<guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</guid>
-<description>Google DeepMind</description>
+<title>通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API</title>
+<link>https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
-</item>
-<item>
-<title>在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-<link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</link>
-<guid isPermaLink="true">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</guid>
-<description>Google AI Blog</description>
-<category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise</title>
-<link>https://openai.com/index/millennium-expands-openai-access</link>
-<guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate>
 </item>
 <item>
 <title>集线器上的后量子 SSH / Post-quantum SSH on the Hub</title>
@@ -80,12 +96,36 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise</title>
+<link>https://openai.com/index/millennium-expands-openai-access</link>
+<guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available</title>
+<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 21:48:06 +0000</pubDate>
+</item>
+<item>
 <title>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元</title>
 <link>https://www.aibase.com/news/32777</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32777</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Tue, 08 Dec 2026 11:17:56 +0000</pubDate>
+</item>
+<item>
+<title>新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives</title>
+<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</guid>
+<description>GitHub Changelog</description>
+<category>官方更新</category>
+<pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
 </item>
 <item>
 <title>微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力</title>
@@ -112,60 +152,20 @@
 <pubDate>Tue, 08 Dec 2026 08:17:58 +0000</pubDate>
 </item>
 <item>
+<title>Nothing 售价 199 美元的笔记耳机是该公司在人工智能生产力方面的首个赌注 / Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</title>
+<link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity</guid>
+<description>TechCrunch AI</description>
+<category>值得关注</category>
+<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配</title>
 <link>https://www.aibase.com/news/32766</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32766</guid>
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Tue, 08 Dec 2026 08:17:58 +0000</pubDate>
-</item>
-<item>
-<title>Agnost AI 的 Evals — AI 代理的自我维护评估 / Evals by Agnost AI — Self-maintaining evals for your AI agents</title>
-<link>https://www.producthunt.com/products/agnost-ai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/agnost-ai</guid>
-<description>Self-maintaining evals for your AI agents（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Tue, 08 Dec 2026 20:18:14 +0000</pubDate>
-</item>
-<item>
-<title>在 Jensen Huang 听证会上提问的参议员收到了 120 万美元与 Anthropic 相关的捐款</title>
-<link>https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</link>
-<guid isPermaLink="true">https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</guid>
-<description>www.inkl.com</description>
-<category>多源热议</category>
-<pubDate>Tue, 08 Dec 2026 18:36:58 +0000</pubDate>
-</item>
-<item>
-<title>Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改</title>
-<link>https://www.aibase.com/news/32772</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32772</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Tue, 08 Dec 2026 08:17:58 +0000</pubDate>
-</item>
-<item>
-<title>rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.</title>
-<link>https://github.com/rohitg00/ai-engineering-from-scratch</link>
-<guid isPermaLink="true">https://github.com/rohitg00/ai-engineering-from-scratch</guid>
-<description>Learn AI Engineering! Learn it. Build it. Ship it for others.（GitHub Trending）</description>
-<category>值得关注</category>
-<pubDate>Tue, 08 Dec 2026 11:17:56 +0000</pubDate>
-</item>
-<item>
-<title>OpenRouter 发布的《2026 年 AI 现状》</title>
-<link>https://openrouter.ai/state-of-ai/2026</link>
-<guid isPermaLink="true">https://openrouter.ai/state-of-ai/2026</guid>
-<description>openrouter.ai</description>
-<category>多源热议</category>
-<pubDate>Tue, 08 Dec 2026 19:24:56 +0000</pubDate>
-</item>
-<item>
-<title>本地 LLM 开发时代来了吗？</title>
-<link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</link>
-<guid isPermaLink="true">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</guid>
-<description>blog.klabbet.com</description>
-<category>多源热议</category>
-<pubDate>Tue, 08 Dec 2026 19:08:39 +0000</pubDate>
 </item>
 </channel>
 </rss>

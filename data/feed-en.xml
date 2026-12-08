@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 20:17:58 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 23:19:13 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
 <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
@@ -16,6 +16,22 @@
 <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
 </item>
 <item>
+<title>Dependabot self-hosted runners will require Docker 23+</title>
+<link>https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga</guid>
+<description>Dependabot self-hosted runners will require Docker 23+ (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 22:21:55 +0000</pubDate>
+</item>
+<item>
+<title>Scaling a coordinated response to critical vulnerabilities</title>
+<link>https://openai.com/index/vulnerability-response-with-ai</link>
+<guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+<description>Scaling a coordinated response to critical vulnerabilities (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 18:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Secure your repository in two minutes with gh secure</title>
 <link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</link>
 <guid isPermaLink="true">https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</guid>
@@ -24,18 +40,34 @@
 <pubDate>Tue, 08 Dec 2026 20:06:26 +0000</pubDate>
 </item>
 <item>
-<title>New Lightfield detector, fewer Google false positives</title>
-<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</guid>
-<description>New Lightfield detector, fewer Google false positives (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
-</item>
-<item>
 <title>Create and edit images in Search with Nano Banana 3, our best image model yet.</title>
 <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search</link>
 <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/nano-banana-3-search</guid>
 <description>Create and edit images in Search with Nano Banana 3, our best image model yet. (Google AI Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Nano Banana 3 brings precise creative control to your images</title>
+<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
+<guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</guid>
+<description>Nano Banana 3 brings precise creative control to your images (Google DeepMind)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
+</item>
+<item>
+<title>Dependabot alerts now pause on inactive repositories</title>
+<link>https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga</guid>
+<description>Dependabot alerts now pause on inactive repositories (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 21:56:45 +0000</pubDate>
+</item>
+<item>
+<title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
+<link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</link>
+<guid isPermaLink="true">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</guid>
+<description>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
 </item>
@@ -48,28 +80,12 @@
 <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Nano Banana 3 brings precise creative control to your images</title>
-<link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</link>
-<guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images</guid>
-<description>Nano Banana 3 brings precise creative control to your images (Google DeepMind)</description>
+<title>Manage custom pattern dry runs via REST API</title>
+<link>https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api</guid>
+<description>Manage custom pattern dry runs via REST API (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 14:20:38 +0000</pubDate>
-</item>
-<item>
-<title>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</title>
-<link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</link>
-<guid isPermaLink="true">https://blog.google/products/marketingplatform/analytics/end-of-year-analytics</guid>
-<description>See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. (Google AI Blog)</description>
-<category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Millennium expands access to OpenAI models and expertise</title>
-<link>https://openai.com/index/millennium-expands-openai-access</link>
-<guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
-<description>Millennium expands access to OpenAI models and expertise (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 21:56:25 +0000</pubDate>
 </item>
 <item>
 <title>Post-quantum SSH on the Hub</title>
@@ -80,12 +96,36 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Millennium expands access to OpenAI models and expertise</title>
+<link>https://openai.com/index/millennium-expands-openai-access</link>
+<guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+<description>Millennium expands access to OpenAI models and expertise (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Secret scanning for GitHub Actions workflow logs is generally available</title>
+<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs</guid>
+<description>Secret scanning for GitHub Actions workflow logs is generally available (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 21:48:06 +0000</pubDate>
+</item>
+<item>
 <title>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元</title>
 <link>https://www.aibase.com/news/32777</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32777</guid>
 <description>四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 08 Dec 2026 11:17:56 +0000</pubDate>
+</item>
+<item>
+<title>New Lightfield detector, fewer Google false positives</title>
+<link>https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga</guid>
+<description>New Lightfield detector, fewer Google false positives (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 08 Dec 2026 19:32:08 +0000</pubDate>
 </item>
 <item>
 <title>微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力</title>
@@ -112,60 +152,20 @@
 <pubDate>Tue, 08 Dec 2026 08:17:58 +0000</pubDate>
 </item>
 <item>
+<title>Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</title>
+<link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity</link>
+<guid isPermaLink="true">https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity</guid>
+<description>Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity (TechCrunch AI)</description>
+<category>Worth watching</category>
+<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配</title>
 <link>https://www.aibase.com/news/32766</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32766</guid>
 <description>Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 08 Dec 2026 08:17:58 +0000</pubDate>
-</item>
-<item>
-<title>Evals by Agnost AI — Self-maintaining evals for your AI agents</title>
-<link>https://www.producthunt.com/products/agnost-ai</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/agnost-ai</guid>
-<description>Self-maintaining evals for your AI agents (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 08 Dec 2026 20:18:14 +0000</pubDate>
-</item>
-<item>
-<title>在 Jensen Huang 听证会上提问的参议员收到了 120 万美元与 Anthropic 相关的捐款</title>
-<link>https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</link>
-<guid isPermaLink="true">https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations</guid>
-<description>在 Jensen Huang 听证会上提问的参议员收到了 120 万美元与 Anthropic 相关的捐款 (www.inkl.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 08 Dec 2026 18:36:58 +0000</pubDate>
-</item>
-<item>
-<title>Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改</title>
-<link>https://www.aibase.com/news/32772</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32772</guid>
-<description>Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 08 Dec 2026 08:17:58 +0000</pubDate>
-</item>
-<item>
-<title>rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.</title>
-<link>https://github.com/rohitg00/ai-engineering-from-scratch</link>
-<guid isPermaLink="true">https://github.com/rohitg00/ai-engineering-from-scratch</guid>
-<description>Learn AI Engineering! Learn it. Build it. Ship it for others. (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 08 Dec 2026 11:17:56 +0000</pubDate>
-</item>
-<item>
-<title>OpenRouter 发布的《2026 年 AI 现状》</title>
-<link>https://openrouter.ai/state-of-ai/2026</link>
-<guid isPermaLink="true">https://openrouter.ai/state-of-ai/2026</guid>
-<description>OpenRouter 发布的《2026 年 AI 现状》 (openrouter.ai)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 08 Dec 2026 19:24:56 +0000</pubDate>
-</item>
-<item>
-<title>本地 LLM 开发时代来了吗？</title>
-<link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</link>
-<guid isPermaLink="true">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</guid>
-<description>本地 LLM 开发时代来了吗？ (blog.klabbet.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 08 Dec 2026 19:08:39 +0000</pubDate>
 </item>
 </channel>
 </rss>
