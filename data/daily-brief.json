@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:17:58.325020Z",
+  "generated_at": "2026-12-08T11:17:56.882244Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8397,
-      "importance": 0.8397,
-      "importance_score": 0.8397,
+      "score": 0.8329,
+      "importance": 0.8329,
+      "importance_score": 0.8329,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8871,
+        "recency": 0.8495,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8224,
-      "importance": 0.8224,
-      "importance_score": 0.8224,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.93,
-        "recency": 0.8134,
+        "recency": 0.7789,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8161,
-      "importance": 0.8161,
-      "importance_score": 0.8161,
+      "score": 0.81,
+      "importance": 0.81,
+      "importance_score": 0.81,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8007,
+        "recency": 0.7668,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,265 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
+      }
+    },
+    {
+      "story_id": "story_6385d49deb5a",
+      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+      "url": "https://www.aibase.com/news/32777",
+      "primary_url": "https://www.aibase.com/news/32777",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "title_zh": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "title_en": null,
+          "title_original": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32777",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T11:17:56.882244Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "title_zh": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "title_en": null,
+          "title_original": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32777",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T11:17:56.882244Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T11:17:56.882244Z",
+      "latest_at": "2026-12-08T11:17:56.882244Z",
+      "primary_item": {
+        "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+        "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "title_zh": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "title_en": null,
+        "title_original": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32777",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T11:22:00.755069Z"
+      }
+    },
+    {
+      "story_id": "story_b104c786c3d8",
+      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+      "url": "https://www.aibase.com/news/32776",
+      "primary_url": "https://www.aibase.com/news/32776",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "title_zh": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "title_en": null,
+          "title_original": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32776",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T11:17:56.882244Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "title_zh": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "title_en": null,
+          "title_original": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32776",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T11:17:56.882244Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T11:17:56.882244Z",
+      "latest_at": "2026-12-08T11:17:56.882244Z",
+      "primary_item": {
+        "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+        "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "title_zh": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "title_en": null,
+        "title_original": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32776",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T11:22:00.755069Z"
+      }
+    },
+    {
+      "story_id": "story_777663919a78",
+      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+      "url": "https://www.aibase.com/news/32775",
+      "primary_url": "https://www.aibase.com/news/32775",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
+          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "title_zh": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "title_en": null,
+          "title_original": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32775",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T11:17:56.882244Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
+          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "title_zh": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "title_en": null,
+          "title_original": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32775",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T11:17:56.882244Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T11:17:56.882244Z",
+      "latest_at": "2026-12-08T11:17:56.882244Z",
+      "primary_item": {
+        "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
+        "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+        "title_zh": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+        "title_en": null,
+        "title_original": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32775",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -313,15 +571,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -347,7 +605,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -399,15 +657,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -433,7 +691,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -485,15 +743,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -519,7 +777,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
+      }
+    },
+    {
+      "story_id": "story_8e653ad90d7a",
+      "title": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "primary_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "39067d6e400028574d6636ec69812ea029a2bf93",
+          "title": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "title_zh": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。",
+          "title_en": "rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "title_original": "rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
+          "title": "rohitg00 / 从头构建AI工程 / rohitg00 /      ai-engineering-from-scratch",
+          "title_zh": "rohitg00 / 从头构建AI工程",
+          "title_en": "rohitg00 /      ai-engineering-from-scratch",
+          "title_original": "rohitg00 /      ai-engineering-from-scratch",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-08T11:05:15.491000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "39067d6e400028574d6636ec69812ea029a2bf93",
+          "title": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "title_zh": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。",
+          "title_en": "rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "title_original": "rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
+          "title": "rohitg00 / 从头构建AI工程 / rohitg00 /      ai-engineering-from-scratch",
+          "title_zh": "rohitg00 / 从头构建AI工程",
+          "title_en": "rohitg00 /      ai-engineering-from-scratch",
+          "title_original": "rohitg00 /      ai-engineering-from-scratch",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-08T11:05:15.491000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T11:05:15.491000Z",
+      "latest_at": "2026-12-08T11:17:56.882244Z",
+      "primary_item": {
+        "id": "39067d6e400028574d6636ec69812ea029a2bf93",
+        "title": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。 / rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "title_zh": "rohitg00/ai-engineering-from-scratch — 学习人工智能工程！学习它。建造它。寄给别人。",
+        "title_en": "rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "title_original": "rohitg00/ai-engineering-from-scratch — Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -571,15 +947,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -605,382 +981,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
-      }
-    },
-    {
-      "story_id": "story_6602675e5aee",
-      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-      "url": "https://www.aibase.com/news/32773",
-      "primary_url": "https://www.aibase.com/news/32773",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "title_en": null,
-          "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32773",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:17:58.325020Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "title_en": null,
-          "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32773",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:17:58.325020Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:17:58.325020Z",
-      "latest_at": "2026-12-08T08:17:58.325020Z",
-      "primary_item": {
-        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-        "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-        "title_en": null,
-        "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32773",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
-      }
-    },
-    {
-      "story_id": "story_8bbe7565fd93",
-      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-      "url": "https://www.aibase.com/news/32769",
-      "primary_url": "https://www.aibase.com/news/32769",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
-          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "title_en": null,
-          "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32769",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:17:58.325020Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
-          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "title_en": null,
-          "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32769",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:17:58.325020Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:17:58.325020Z",
-      "latest_at": "2026-12-08T08:17:58.325020Z",
-      "primary_item": {
-        "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
-        "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-        "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-        "title_en": null,
-        "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32769",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
-      }
-    },
-    {
-      "story_id": "story_a9a68465444a",
-      "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "primary_url": "https://github.com/jackwener/OpenCLI",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
-          "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "title_zh": null,
-          "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/jackwener/OpenCLI",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0a950371aba087be480b890b145e753ec05c60b8",
-          "title": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。 / jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "title_zh": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。",
-          "title_en": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "title_original": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/jackwener/OpenCLI",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending"
-      ],
-      "items": [
-        {
-          "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
-          "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "title_zh": null,
-          "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/jackwener/OpenCLI",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0a950371aba087be480b890b145e753ec05c60b8",
-          "title": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。 / jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "title_zh": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。",
-          "title_en": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "title_original": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/jackwener/OpenCLI",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T11:18:09.764603Z",
-      "latest_at": "2026-12-08T08:17:58.325020Z",
-      "primary_item": {
-        "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
-        "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "title_zh": null,
-        "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/jackwener/OpenCLI",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
-      }
-    },
-    {
-      "story_id": "story_e6cae03bdbbc",
-      "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-      "url": "https://www.aibase.com/news/32771",
-      "primary_url": "https://www.aibase.com/news/32771",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
-          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "title_zh": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "title_en": null,
-          "title_original": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32771",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:17:58.325020Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
-          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "title_zh": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "title_en": null,
-          "title_original": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32771",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T08:17:58.325020Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T08:17:58.325020Z",
-      "latest_at": "2026-12-08T08:17:58.325020Z",
-      "primary_item": {
-        "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
-        "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-        "title_zh": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-        "title_en": null,
-        "title_original": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32771",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -1065,15 +1066,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5865,
-      "importance": 0.5865,
-      "importance_score": 0.5865,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9573,
+        "recency": 0.9168,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1098,26 +1099,143 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
-      "story_id": "story_719b27bb7b62",
-      "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
-      "url": "https://www.aibase.com/news/32767",
-      "primary_url": "https://www.aibase.com/news/32767",
+      "story_id": "story_a9a68465444a",
+      "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "primary_url": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
+          "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_zh": null,
+          "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0a950371aba087be480b890b145e753ec05c60b8",
+          "title": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。 / jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_zh": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。",
+          "title_en": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_original": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending"
+      ],
+      "items": [
+        {
+          "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
+          "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_zh": null,
+          "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0a950371aba087be480b890b145e753ec05c60b8",
+          "title": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。 / jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_zh": "jackwener/OpenCLI — 将任何网站制作成 CLI 并通过 AI 代理使用您登录的浏览器。",
+          "title_en": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "title_original": "jackwener/OpenCLI — Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/jackwener/OpenCLI",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5866,
+      "importance": 0.5866,
+      "importance_score": 0.5866,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9576,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-07T11:18:09.764603Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
+      "primary_item": {
+        "id": "5ce627cc96753ebe446be6471e7fbc87d56b5c08",
+        "title": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "title_zh": null,
+        "title_en": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "title_original": "jackwener/OpenCLI — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "summary": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/jackwener/OpenCLI",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T11:22:00.755069Z"
+      }
+    },
+    {
+      "story_id": "story_6602675e5aee",
+      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+      "url": "https://www.aibase.com/news/32773",
+      "primary_url": "https://www.aibase.com/news/32773",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "624df27ee746989eeceee54244808640ed4ced96",
-          "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
-          "title_zh": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "title_en": null,
-          "title_original": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+          "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32767",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1132,14 +1250,14 @@
       ],
       "items": [
         {
-          "id": "624df27ee746989eeceee54244808640ed4ced96",
-          "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
-          "title_zh": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "title_en": null,
-          "title_original": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+          "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32767",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1150,15 +1268,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1169,14 +1287,14 @@
       "earliest_at": "2026-12-08T08:17:58.325020Z",
       "latest_at": "2026-12-08T08:17:58.325020Z",
       "primary_item": {
-        "id": "624df27ee746989eeceee54244808640ed4ced96",
-        "title": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
-        "title_zh": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+        "title_zh": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
         "title_en": null,
-        "title_original": "韩国出招严防 AI 考场作弊！公职招考全员扫金属探测器",
+        "title_original": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32767",
+        "url": "https://www.aibase.com/news/32773",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1184,7 +1302,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -1269,15 +1387,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5859,
-      "importance": 0.5859,
-      "importance_score": 0.5859,
+      "score": 0.5786,
+      "importance": 0.5786,
+      "importance_score": 0.5786,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.954,
+        "recency": 0.9136,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1302,7 +1420,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -1387,15 +1505,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5425,
-      "importance": 0.5425,
-      "importance_score": 0.5425,
+      "score": 0.535,
+      "importance": 0.535,
+      "importance_score": 0.535,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9816,
+        "recency": 0.9399,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1420,158 +1538,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
-      }
-    },
-    {
-      "story_id": "story_c2a3e67c19e9",
-      "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "primary_url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "source": "www.doubleai.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c4f1912e3efee8dd55744010d0c1cc2ba87fd69e",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "title_zh": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "title_en": null,
-          "title_original": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "www.doubleai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:49:32.895000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3667e73bcb5edfcb1c810c27159731b9c4699df5",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_zh": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "title_en": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_original": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T08:28:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "87533ebbad290f168ce1887e6e07433b223c28c6",
-          "title": "Maxwell 使 B200 上的 DeepSeek-v4.1-Flash 比同类 GB300 更快 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_zh": "Maxwell 使 B200 上的 DeepSeek-v4.1-Flash 比同类 GB300 更快",
-          "title_en": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_original": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50792703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T08:28:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.doubleai.com"
-      ],
-      "items": [
-        {
-          "id": "c4f1912e3efee8dd55744010d0c1cc2ba87fd69e",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "title_zh": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "title_en": null,
-          "title_original": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "www.doubleai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:49:32.895000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3667e73bcb5edfcb1c810c27159731b9c4699df5",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_zh": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "title_en": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_original": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T08:28:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "87533ebbad290f168ce1887e6e07433b223c28c6",
-          "title": "Maxwell 使 B200 上的 DeepSeek-v4.1-Flash 比同类 GB300 更快 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_zh": "Maxwell 使 B200 上的 DeepSeek-v4.1-Flash 比同类 GB300 更快",
-          "title_en": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "title_original": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50792703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T08:28:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5368,
-      "importance": 0.5368,
-      "importance_score": 0.5368,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8114,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T08:28:33Z",
-      "latest_at": "2026-12-07T17:49:32.895000Z",
-      "primary_item": {
-        "id": "c4f1912e3efee8dd55744010d0c1cc2ba87fd69e",
-        "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-        "title_zh": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-        "title_en": null,
-        "title_original": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-        "source": "www.doubleai.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -1689,15 +1656,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5357,
-      "importance": 0.5357,
-      "importance_score": 0.5357,
+      "score": 0.5296,
+      "importance": 0.5296,
+      "importance_score": 0.5296,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8052,
+        "recency": 0.7711,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1722,7 +1689,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
+      }
+    },
+    {
+      "story_id": "story_8bbe7565fd93",
+      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+      "url": "https://www.aibase.com/news/32769",
+      "primary_url": "https://www.aibase.com/news/32769",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "title_en": null,
+          "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32769",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:17:58.325020Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "title_en": null,
+          "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32769",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:17:58.325020Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9576,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T08:17:58.325020Z",
+      "latest_at": "2026-12-08T08:17:58.325020Z",
+      "primary_item": {
+        "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+        "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+        "title_zh": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+        "title_en": null,
+        "title_original": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32769",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -1807,15 +1860,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5857,
-      "importance": 0.5857,
-      "importance_score": 0.5857,
+      "score": 0.5784,
+      "importance": 0.5784,
+      "importance_score": 0.5784,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9527,
+        "recency": 0.9123,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1840,7 +1893,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     },
     {
@@ -1925,15 +1978,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5248,
-      "importance": 0.5248,
-      "importance_score": 0.5248,
+      "score": 0.518,
+      "importance": 0.518,
+      "importance_score": 0.518,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8831,
+        "recency": 0.8457,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1958,93 +2011,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
-      }
-    },
-    {
-      "story_id": "story_d8f5540e10a1",
-      "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-      "url": "https://www.aibase.com/news/32759",
-      "primary_url": "https://www.aibase.com/news/32759",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "title_en": null,
-          "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32759",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "title_en": null,
-          "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32759",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T05:19:04.282436Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9579,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T05:19:04.282436Z",
-      "latest_at": "2026-12-08T05:19:04.282436Z",
-      "primary_item": {
-        "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-        "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-        "title_zh": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-        "title_en": null,
-        "title_original": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32759",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-08T08:22:00.002766Z"
+        "scored_at": "2026-12-08T11:22:00.755069Z"
       }
     }
   ]
