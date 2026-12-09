@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-09T11:17:58.813629Z",
+  "generated_at": "2026-12-09T14:17:50.465331Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 28,
+  "total_events": 27,
   "events": [
-    {
-      "story_id": "story_87b39b35ec79",
-      "item_id": "40516ced83f89f26e696581f9c849b58d9c6e9da",
-      "merged_into": "story_87b39b35ec79",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_a2108409ca8a",
-      "item_id": "426276df67c1488bb23990267242d64941b9b449",
-      "merged_into": "story_a2108409ca8a",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_d91040be8677",
       "item_id": "5fd4619292a60a0b06bb8b273324345bc54dec49",
@@ -123,13 +109,6 @@
       "similarity": 1.0
     },
     {
-      "story_id": "story_87b39b35ec79",
-      "item_id": "7cb687246ee7282ba2308d214b0b74c4e23023a2",
-      "merged_into": "story_87b39b35ec79",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
-    {
       "story_id": "story_dc6cb7ca1d2d",
       "item_id": "c6f21df70eefd80e10a5e5c5e33982465dd436c2",
       "merged_into": "story_dc6cb7ca1d2d",
@@ -179,6 +158,13 @@
       "similarity": 1.0
     },
     {
+      "story_id": "story_42c69b77968e",
+      "item_id": "adacd0baa1e08399d95fc526f6096bd0d3902ea6",
+      "merged_into": "story_42c69b77968e",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
       "story_id": "story_aaeebae03c5b",
       "item_id": "612eba42edc27464b56f4984fd524f916b57109e",
       "merged_into": "story_aaeebae03c5b",
@@ -196,6 +182,13 @@
       "story_id": "story_5762962c2d5e",
       "item_id": "54c7ddf320891552aa3c98eca87752a1b0161f92",
       "merged_into": "story_5762962c2d5e",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_ec2419a6b648",
+      "item_id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
+      "merged_into": "story_ec2419a6b648",
       "reason": "canonical_url",
       "similarity": 1.0
     }
