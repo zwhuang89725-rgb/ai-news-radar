@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-10T08:18:04.030532Z",
+  "generated_at": "2026-12-10T11:19:10.024523Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_c16cef9f93e2",
+      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T09:18:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T09:18:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8608,
+      "importance": 0.8608,
+      "importance_score": 0.8608,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.9713,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T09:18:08Z",
+      "latest_at": "2026-12-10T09:18:08Z",
+      "primary_item": {
+        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
     {
       "story_id": "story_4e8fd881b536",
       "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
@@ -52,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8483,
-      "importance": 0.8483,
-      "importance_score": 0.8483,
+      "score": 0.8408,
+      "importance": 0.8408,
+      "importance_score": 0.8408,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9793,
+        "recency": 0.9375,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -172,15 +259,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8452,
-      "importance": 0.8452,
-      "importance_score": 0.8452,
+      "score": 0.8386,
+      "importance": 0.8386,
+      "importance_score": 0.8386,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.868,
+        "recency": 0.831,
         "story_heat": 0.25
       },
       "category": "official",
@@ -208,94 +295,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_59b8c8d3ebb1",
-      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8291,
-      "importance": 0.8291,
-      "importance_score": 0.8291,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8282,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T19:14:53Z",
-      "latest_at": "2026-12-09T19:14:53Z",
-      "primary_item": {
-        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-        "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -347,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8274,
-      "importance": 0.8274,
-      "importance_score": 0.8274,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9079,
+        "recency": 0.8692,
         "story_heat": 0.0
       },
       "category": "official",
@@ -382,302 +382,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_bac928c45773",
-      "title": "人工智能消耗多少水和电？ / How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "primary_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3ec638543f8f5f41ad988bd71cf2a89467f40321",
-          "title": "人工智能消耗多少水和电？ / How much water and electricity does AI use?",
-          "title_zh": "人工智能消耗多少水和电？",
-          "title_en": "How much water and electricity does AI use?",
-          "title_original": "How much water and electricity does AI use?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T09:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "14090ea16cf301b403cfcfae9d4003dbbb6b5971",
-          "title": "人工智能消耗多少水和电？",
-          "title_zh": "人工智能消耗多少水和电？",
-          "title_en": null,
-          "title_original": "人工智能消耗多少水和电？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-09T23:40:33.170000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "OpenAI News",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "3ec638543f8f5f41ad988bd71cf2a89467f40321",
-          "title": "人工智能消耗多少水和电？ / How much water and electricity does AI use?",
-          "title_zh": "人工智能消耗多少水和电？",
-          "title_en": "How much water and electricity does AI use?",
-          "title_original": "How much water and electricity does AI use?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T09:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "14090ea16cf301b403cfcfae9d4003dbbb6b5971",
-          "title": "人工智能消耗多少水和电？",
-          "title_zh": "人工智能消耗多少水和电？",
-          "title_en": null,
-          "title_original": "人工智能消耗多少水和电？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-09T23:40:33.170000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8256,
-      "importance": 0.8256,
-      "importance_score": 0.8256,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7143,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T09:00:00Z",
-      "latest_at": "2026-12-09T23:40:33.170000Z",
-      "primary_item": {
-        "id": "3ec638543f8f5f41ad988bd71cf2a89467f40321",
-        "title": "人工智能消耗多少水和电？ / How much water and electricity does AI use?",
-        "title_zh": "人工智能消耗多少水和电？",
-        "title_en": "How much water and electricity does AI use?",
-        "title_original": "How much water and electricity does AI use?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_b4b9f476f807",
-      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8285,
-      "importance": 0.8285,
-      "importance_score": 0.8285,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8693,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T22:36:10Z",
-      "latest_at": "2026-12-09T22:36:10Z",
-      "primary_item": {
-        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-        "title_en": "Severity filters for GitHub Copilot code review",
-        "title_original": "Severity filters for GitHub Copilot code review",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_97f61073bbcb",
-      "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8245,
-      "importance": 0.8245,
-      "importance_score": 0.8245,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.8027,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T17:04:49Z",
-      "latest_at": "2026-12-09T17:04:49Z",
-      "primary_item": {
-        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-        "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -729,15 +434,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
+      "score": 0.8122,
+      "importance": 0.8122,
+      "importance_score": 0.8122,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8134,
+        "recency": 0.7787,
         "story_heat": 0.0
       },
       "category": "official",
@@ -764,67 +469,67 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
-      "story_id": "story_e40d6fe2b2b0",
-      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "source": "GitHub AI & ML",
+      "story_id": "story_59b8c8d3ebb1",
+      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-          "title_zh": "从算法到量子计算的创意编码",
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
+          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z",
+          "published_at": "2026-12-09T19:14:53Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub AI & ML"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-          "title_zh": "从算法到量子计算的创意编码",
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
+          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z",
+          "published_at": "2026-12-09T19:14:53Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8115,
-      "importance": 0.8115,
-      "importance_score": 0.8115,
+      "score": 0.8227,
+      "importance": 0.8227,
+      "importance_score": 0.8227,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8192,
+        "ai_relevance": 0.95,
+        "recency": 0.7929,
         "story_heat": 0.0
       },
       "category": "official",
@@ -833,85 +538,85 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T18:29:37Z",
-      "latest_at": "2026-12-09T18:29:37Z",
+      "earliest_at": "2026-12-09T19:14:53Z",
+      "latest_at": "2026-12-09T19:14:53Z",
       "primary_item": {
-        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-        "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-        "title_zh": "从算法到量子计算的创意编码",
-        "title_en": "Creative coding from algoraves to quantum computing",
-        "title_original": "Creative coding from algoraves to quantum computing",
+        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+        "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-        "source": "GitHub AI & ML",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
-      "story_id": "story_554860ae2956",
-      "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-      "source": "Google AI Blog",
+      "story_id": "story_b4b9f476f807",
+      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
-          "title_en": "We’re co-designing an AI research assistant for policymakers.",
-          "title_original": "We’re co-designing an AI research assistant for policymakers.",
+          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+          "title_en": "Severity filters for GitHub Copilot code review",
+          "title_original": "Severity filters for GitHub Copilot code review",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-          "source": "Google AI Blog",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:00:00Z",
+          "published_at": "2026-12-09T22:36:10Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Google AI Blog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
-          "title_en": "We’re co-designing an AI research assistant for policymakers.",
-          "title_original": "We’re co-designing an AI research assistant for policymakers.",
+          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+          "title_en": "Severity filters for GitHub Copilot code review",
+          "title_original": "Severity filters for GitHub Copilot code review",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-          "source": "Google AI Blog",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:00:00Z",
+          "published_at": "2026-12-09T22:36:10Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8083,
-      "importance": 0.8083,
-      "importance_score": 0.8083,
+      "score": 0.8218,
+      "importance": 0.8218,
+      "importance_score": 0.8218,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8018,
+        "ai_relevance": 0.91,
+        "recency": 0.8322,
         "story_heat": 0.0
       },
       "category": "official",
@@ -920,111 +625,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T17:00:00Z",
-      "latest_at": "2026-12-09T17:00:00Z",
+      "earliest_at": "2026-12-09T22:36:10Z",
+      "latest_at": "2026-12-09T22:36:10Z",
       "primary_item": {
-        "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
-        "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
-        "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
-        "title_en": "We’re co-designing an AI research assistant for policymakers.",
-        "title_original": "We’re co-designing an AI research assistant for policymakers.",
+        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+        "title_en": "Severity filters for GitHub Copilot code review",
+        "title_original": "Severity filters for GitHub Copilot code review",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
-        "source": "Google AI Blog",
+        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_35aa81e204a3",
-      "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-      "url": "https://www.aibase.com/news/32825",
-      "primary_url": "https://www.aibase.com/news/32825",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_en": null,
-          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32825",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "title_en": null,
-          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32825",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T08:18:04.030532Z",
-      "latest_at": "2026-12-10T08:18:04.030532Z",
-      "primary_item": {
-        "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
-        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "title_en": null,
-        "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32825",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -1076,15 +695,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8142,
-      "importance": 0.8142,
-      "importance_score": 0.8142,
+      "score": 0.8082,
+      "importance": 0.8082,
+      "importance_score": 0.8082,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7903,
+        "recency": 0.7566,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1111,7 +730,354 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
+    {
+      "story_id": "story_e40d6fe2b2b0",
+      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "title_zh": "从算法到量子计算的创意编码",
+          "title_en": "Creative coding from algoraves to quantum computing",
+          "title_original": "Creative coding from algoraves to quantum computing",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T18:29:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+          "title_zh": "从算法到量子计算的创意编码",
+          "title_en": "Creative coding from algoraves to quantum computing",
+          "title_original": "Creative coding from algoraves to quantum computing",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T18:29:37Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8052,
+      "importance": 0.8052,
+      "importance_score": 0.8052,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7843,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T18:29:37Z",
+      "latest_at": "2026-12-09T18:29:37Z",
+      "primary_item": {
+        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
+        "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
+        "title_zh": "从算法到量子计算的创意编码",
+        "title_en": "Creative coding from algoraves to quantum computing",
+        "title_original": "Creative coding from algoraves to quantum computing",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
+    {
+      "story_id": "story_554860ae2956",
+      "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
+          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
+          "title_en": "We’re co-designing an AI research assistant for policymakers.",
+          "title_original": "We’re co-designing an AI research assistant for policymakers.",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
+          "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+          "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
+          "title_en": "We’re co-designing an AI research assistant for policymakers.",
+          "title_original": "We’re co-designing an AI research assistant for policymakers.",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8022,
+      "importance": 0.8022,
+      "importance_score": 0.8022,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7676,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T17:00:00Z",
+      "latest_at": "2026-12-09T17:00:00Z",
+      "primary_item": {
+        "id": "5689c244a4470dc4d3326dd5be5faf31d6d385d5",
+        "title": "我们正在为政策制定者共同设计人工智能研究助理。 / We’re co-designing an AI research assistant for policymakers.",
+        "title_zh": "我们正在为政策制定者共同设计人工智能研究助理。",
+        "title_en": "We’re co-designing an AI research assistant for policymakers.",
+        "title_original": "We’re co-designing an AI research assistant for policymakers.",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
+    {
+      "story_id": "story_907faa65f8bf",
+      "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+      "url": "https://www.aibase.com/news/32831",
+      "primary_url": "https://www.aibase.com/news/32831",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "872bdcf6160bb052fc464c98a1248add011c013a",
+          "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "title_zh": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "title_en": null,
+          "title_original": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32831",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T11:19:10.024523Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "872bdcf6160bb052fc464c98a1248add011c013a",
+          "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "title_zh": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "title_en": null,
+          "title_original": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32831",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T11:19:10.024523Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T11:19:10.024523Z",
+      "latest_at": "2026-12-10T11:19:10.024523Z",
+      "primary_item": {
+        "id": "872bdcf6160bb052fc464c98a1248add011c013a",
+        "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "title_zh": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "title_en": null,
+        "title_original": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32831",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
+    {
+      "story_id": "story_97f61073bbcb",
+      "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
+          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
+          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8183,
+      "importance": 0.8183,
+      "importance_score": 0.8183,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7684,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T17:04:49Z",
+      "latest_at": "2026-12-09T17:04:49Z",
+      "primary_item": {
+        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+        "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
+        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -1163,15 +1129,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8084,
-      "importance": 0.8084,
-      "importance_score": 0.8084,
+      "score": 0.8022,
+      "importance": 0.8022,
+      "importance_score": 0.8022,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8021,
+        "recency": 0.7679,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1198,7 +1164,179 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
+    {
+      "story_id": "story_013ec8a43e32",
+      "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+      "url": "https://www.aibase.com/news/32832",
+      "primary_url": "https://www.aibase.com/news/32832",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "533f63527836a65c6eed3a7472b0538e198a6383",
+          "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "title_zh": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "title_en": null,
+          "title_original": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32832",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T11:19:10.024523Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "533f63527836a65c6eed3a7472b0538e198a6383",
+          "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "title_zh": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "title_en": null,
+          "title_original": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32832",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T11:19:10.024523Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T11:19:10.024523Z",
+      "latest_at": "2026-12-10T11:19:10.024523Z",
+      "primary_item": {
+        "id": "533f63527836a65c6eed3a7472b0538e198a6383",
+        "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "title_zh": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "title_en": null,
+        "title_original": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32832",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
+      }
+    },
+    {
+      "story_id": "story_35aa81e204a3",
+      "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+      "url": "https://www.aibase.com/news/32825",
+      "primary_url": "https://www.aibase.com/news/32825",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_en": null,
+          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32825",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T08:18:04.030532Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_en": null,
+          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32825",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T08:18:04.030532Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9573,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
+      "primary_item": {
+        "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "title_en": null,
+        "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32825",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -1250,15 +1388,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9573,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1284,7 +1422,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -1336,15 +1474,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9573,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1370,7 +1508,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
@@ -1422,15 +1560,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9573,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1456,198 +1594,242 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
-      "story_id": "story_56ababe5dd64",
-      "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-      "url": "https://www.aibase.com/news/32822",
-      "primary_url": "https://www.aibase.com/news/32822",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_bfbfbd17ea7d",
+      "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "primary_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "sarajacobs.house.gov",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
-          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "id": "1d20b4edae314d72f46148b40516546d3de3891c",
+          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
           "title_en": null,
-          "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32822",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "sarajacobs.house.gov",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-10T06:02:47.246000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6e2375a246d558795efd9cd66e86bbd42d41b3c4",
+          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-10T04:24:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "76b0fe74c41b06cb4067c85093bba41e5d59966a",
+          "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
+          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50833479",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-10T04:24:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "270483fcda8077f07442769109b512c44962d1a5",
+          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-10T04:24:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7c2f0689ee462bc222fd1ac64375d87b55fe9a78",
+          "title": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_zh": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf]",
+          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50833479",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-10T04:24:35Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 5,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "sarajacobs.house.gov"
       ],
       "items": [
         {
-          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
-          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-          "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "id": "1d20b4edae314d72f46148b40516546d3de3891c",
+          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
           "title_en": null,
-          "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32822",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "sarajacobs.house.gov",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-10T06:02:47.246000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6e2375a246d558795efd9cd66e86bbd42d41b3c4",
+          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-10T04:24:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "76b0fe74c41b06cb4067c85093bba41e5d59966a",
+          "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
+          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50833479",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-10T04:24:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "270483fcda8077f07442769109b512c44962d1a5",
+          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-10T04:24:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7c2f0689ee462bc222fd1ac64375d87b55fe9a78",
+          "title": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_zh": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf]",
+          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50833479",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-10T04:24:35Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6076,
+      "importance": 0.6076,
+      "importance_score": 0.6076,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9267,
+        "story_heat": 1.0
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-10T08:18:04.030532Z",
-      "latest_at": "2026-12-10T08:18:04.030532Z",
+      "earliest_at": "2026-12-10T04:24:35Z",
+      "latest_at": "2026-12-10T06:02:47.246000Z",
       "primary_item": {
-        "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
-        "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
-        "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+        "id": "1d20b4edae314d72f46148b40516546d3de3891c",
+        "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
+        "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
         "title_en": null,
-        "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+        "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32822",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "sarajacobs.house.gov",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     },
     {
-      "story_id": "story_fd7c8ffa72c1",
-      "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-      "url": "https://www.aibase.com/news/32829",
-      "primary_url": "https://www.aibase.com/news/32829",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
-          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_en": null,
-          "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32829",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
-          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "title_en": null,
-          "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32829",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T08:18:04.030532Z",
-      "latest_at": "2026-12-10T08:18:04.030532Z",
-      "primary_item": {
-        "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
-        "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-        "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-        "title_en": null,
-        "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32829",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_a7174ed526ac",
-      "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "url": "https://github.com/langbot-app/LangBot",
-      "primary_url": "https://github.com/langbot-app/LangBot",
+      "story_id": "story_78d8c68fea84",
+      "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "primary_url": "https://github.com/MiniMax-AI/minimax-code",
       "source": "GitHub Trending",
       "source_name": "GitHub Trending",
       "sources": [
         {
-          "id": "1e6991bc725b6c2d50ee1a8e38f4ec9f57ea955e",
-          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "title_en": null,
-          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "id": "a8380c128406950a6f68a2046a825baa6caa0ceb",
+          "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "title_zh": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能",
+          "title_en": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "title_original": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
           "recommend_reason_zh": null,
-          "url": "https://github.com/langbot-app/LangBot",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
           "source": "GitHub Trending",
           "source_name": "GitHub Trending",
           "site_id": "github_trending",
@@ -1656,36 +1838,37 @@
           "recency_basis": null
         },
         {
-          "id": "4a41cd04e2a30cba5217d019ff768958a75f385c",
-          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "title_en": null,
-          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "id": "c0b8b8b8e8fb3943eab8611077c32eadd02338fb",
+          "title": "MiniMax-AI /      minimax-code",
+          "title_zh": null,
+          "title_en": "MiniMax-AI /      minimax-code",
+          "title_original": "MiniMax-AI /      minimax-code",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/langbot-app/LangBot",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-10T11:22:35.418000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 2,
       "source_names": [
-        "GitHub Trending"
+        "GitHub Trending",
+        "github"
       ],
       "items": [
         {
-          "id": "1e6991bc725b6c2d50ee1a8e38f4ec9f57ea955e",
-          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "title_en": null,
-          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "id": "a8380c128406950a6f68a2046a825baa6caa0ceb",
+          "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "title_zh": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能",
+          "title_en": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "title_original": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
           "recommend_reason_zh": null,
-          "url": "https://github.com/langbot-app/LangBot",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
           "source": "GitHub Trending",
           "source_name": "GitHub Trending",
           "site_id": "github_trending",
@@ -1694,50 +1877,50 @@
           "recency_basis": null
         },
         {
-          "id": "4a41cd04e2a30cba5217d019ff768958a75f385c",
-          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "title_en": null,
-          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "id": "c0b8b8b8e8fb3943eab8611077c32eadd02338fb",
+          "title": "MiniMax-AI /      minimax-code",
+          "title_zh": null,
+          "title_en": "MiniMax-AI /      minimax-code",
+          "title_original": "MiniMax-AI /      minimax-code",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/langbot-app/LangBot",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-10T11:22:35.418000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6115,
-      "importance": 0.6115,
-      "importance_score": 0.6115,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5112,
+        "editorial": 0.468,
         "source_tier": 0.54,
-        "ai_relevance": 0.71,
-        "recency": 0.9576,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-09T11:17:58.813629Z",
-      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "earliest_at": "2026-12-10T11:19:10.024523Z",
+      "latest_at": "2026-12-10T11:22:35.418000Z",
       "primary_item": {
-        "id": "1e6991bc725b6c2d50ee1a8e38f4ec9f57ea955e",
-        "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "title_en": null,
-        "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "id": "a8380c128406950a6f68a2046a825baa6caa0ceb",
+        "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "title_zh": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能",
+        "title_en": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "title_original": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
         "recommend_reason_zh": null,
-        "url": "https://github.com/langbot-app/LangBot",
+        "url": "https://github.com/MiniMax-AI/minimax-code",
         "source": "GitHub Trending",
         "source_name": "GitHub Trending"
       },
@@ -1745,93 +1928,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
-      }
-    },
-    {
-      "story_id": "story_6a507ef04c8b",
-      "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-      "url": "https://www.aibase.com/news/32826",
-      "primary_url": "https://www.aibase.com/news/32826",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
-          "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-          "title_zh": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-          "title_en": null,
-          "title_original": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32826",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
-          "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-          "title_zh": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-          "title_en": null,
-          "title_original": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32826",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T08:18:04.030532Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T08:18:04.030532Z",
-      "latest_at": "2026-12-10T08:18:04.030532Z",
-      "primary_item": {
-        "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
-        "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-        "title_zh": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-        "title_en": null,
-        "title_original": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32826",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T08:22:21.694475Z"
+        "scored_at": "2026-12-10T11:22:55.220420Z"
       }
     }
   ]
