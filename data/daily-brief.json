@@ -1,8 +1,95 @@
 {
-  "generated_at": "2026-12-10T05:18:01.066940Z",
+  "generated_at": "2026-12-10T08:18:04.030532Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_4e8fd881b536",
+      "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "primary_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
+          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
+          "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T06:51:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
+          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
+          "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T06:51:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8483,
+      "importance": 0.8483,
+      "importance_score": 0.8483,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9793,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T06:51:01Z",
+      "latest_at": "2026-12-10T06:51:01Z",
+      "primary_item": {
+        "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
+        "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
+        "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T08:22:21.694475Z"
+      }
+    },
     {
       "story_id": "story_385024218f7b",
       "title": "在符合条件的编码代理商中试用您的 Google AI Ultra 计划 / Try your Google AI Ultra plan in eligible coding agents",
@@ -85,15 +172,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8522,
-      "importance": 0.8522,
-      "importance_score": 0.8522,
+      "score": 0.8452,
+      "importance": 0.8452,
+      "importance_score": 0.8452,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9065,
+        "recency": 0.868,
         "story_heat": 0.25
       },
       "category": "official",
@@ -121,7 +208,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -173,15 +260,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8357,
-      "importance": 0.8357,
-      "importance_score": 0.8357,
+      "score": 0.8291,
+      "importance": 0.8291,
+      "importance_score": 0.8291,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8649,
+        "recency": 0.8282,
         "story_heat": 0.0
       },
       "category": "official",
@@ -208,94 +295,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
-      }
-    },
-    {
-      "story_id": "story_b4b9f476f807",
-      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8354,
-      "importance": 0.8354,
-      "importance_score": 0.8354,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9078,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T22:36:10Z",
-      "latest_at": "2026-12-09T22:36:10Z",
-      "primary_item": {
-        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-        "title_en": "Severity filters for GitHub Copilot code review",
-        "title_original": "Severity filters for GitHub Copilot code review",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -347,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8347,
-      "importance": 0.8347,
-      "importance_score": 0.8347,
+      "score": 0.8274,
+      "importance": 0.8274,
+      "importance_score": 0.8274,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9481,
+        "recency": 0.9079,
         "story_heat": 0.0
       },
       "category": "official",
@@ -382,7 +382,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -467,15 +467,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8313,
-      "importance": 0.8313,
-      "importance_score": 0.8313,
+      "score": 0.8256,
+      "importance": 0.8256,
+      "importance_score": 0.8256,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7459,
+        "recency": 0.7143,
         "story_heat": 0.25
       },
       "category": "official",
@@ -503,7 +503,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
+      }
+    },
+    {
+      "story_id": "story_b4b9f476f807",
+      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+          "title_en": "Severity filters for GitHub Copilot code review",
+          "title_original": "Severity filters for GitHub Copilot code review",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T22:36:10Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+          "title_en": "Severity filters for GitHub Copilot code review",
+          "title_original": "Severity filters for GitHub Copilot code review",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T22:36:10Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8285,
+      "importance": 0.8285,
+      "importance_score": 0.8285,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8693,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T22:36:10Z",
+      "latest_at": "2026-12-09T22:36:10Z",
+      "primary_item": {
+        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+        "title_en": "Severity filters for GitHub Copilot code review",
+        "title_original": "Severity filters for GitHub Copilot code review",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -555,15 +642,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8309,
-      "importance": 0.8309,
-      "importance_score": 0.8309,
+      "score": 0.8245,
+      "importance": 0.8245,
+      "importance_score": 0.8245,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8382,
+        "recency": 0.8027,
         "story_heat": 0.0
       },
       "category": "official",
@@ -590,7 +677,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -642,15 +729,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.8249,
-      "importance_score": 0.8249,
+      "score": 0.8184,
+      "importance": 0.8184,
+      "importance_score": 0.8184,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8494,
+        "recency": 0.8134,
         "story_heat": 0.0
       },
       "category": "official",
@@ -677,7 +764,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -729,15 +816,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.818,
-      "importance": 0.818,
-      "importance_score": 0.818,
+      "score": 0.8115,
+      "importance": 0.8115,
+      "importance_score": 0.8115,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8555,
+        "recency": 0.8192,
         "story_heat": 0.0
       },
       "category": "official",
@@ -764,7 +851,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -816,15 +903,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8147,
-      "importance": 0.8147,
-      "importance_score": 0.8147,
+      "score": 0.8083,
+      "importance": 0.8083,
+      "importance_score": 0.8083,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8373,
+        "recency": 0.8018,
         "story_heat": 0.0
       },
       "category": "official",
@@ -851,30 +938,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
-      "story_id": "story_5bd77837c950",
-      "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
-      "url": "https://www.aibase.com/news/32819",
-      "primary_url": "https://www.aibase.com/news/32819",
+      "story_id": "story_35aa81e204a3",
+      "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+      "url": "https://www.aibase.com/news/32825",
+      "primary_url": "https://www.aibase.com/news/32825",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
-          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
-          "title_zh": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
           "title_en": null,
-          "title_original": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32819",
+          "url": "https://www.aibase.com/news/32825",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -885,18 +972,18 @@
       ],
       "items": [
         {
-          "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
-          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
-          "title_zh": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
           "title_en": null,
-          "title_original": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32819",
+          "url": "https://www.aibase.com/news/32825",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -919,17 +1006,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T05:18:01.066940Z",
-      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
       "primary_item": {
-        "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
-        "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
-        "title_zh": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+        "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "title_zh": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
         "title_en": null,
-        "title_original": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+        "title_original": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32819",
+        "url": "https://www.aibase.com/news/32825",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -937,7 +1024,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -989,15 +1076,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8205,
-      "importance": 0.8205,
-      "importance_score": 0.8205,
+      "score": 0.8142,
+      "importance": 0.8142,
+      "importance_score": 0.8142,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8253,
+        "recency": 0.7903,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1024,7 +1111,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -1076,15 +1163,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8148,
-      "importance": 0.8148,
-      "importance_score": 0.8148,
+      "score": 0.8084,
+      "importance": 0.8084,
+      "importance_score": 0.8084,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8376,
+        "recency": 0.8021,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1111,30 +1198,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
-      "story_id": "story_cb634fc399ec",
-      "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
-      "url": "https://www.aibase.com/news/32816",
-      "primary_url": "https://www.aibase.com/news/32816",
+      "story_id": "story_835463c56491",
+      "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+      "url": "https://www.aibase.com/news/32824",
+      "primary_url": "https://www.aibase.com/news/32824",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
-          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
-          "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
+          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "title_zh": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
           "title_en": null,
-          "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_original": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32816",
+          "url": "https://www.aibase.com/news/32824",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1145,18 +1232,18 @@
       ],
       "items": [
         {
-          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
-          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
-          "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
+          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "title_zh": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
           "title_en": null,
-          "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_original": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32816",
+          "url": "https://www.aibase.com/news/32824",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1179,17 +1266,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T05:18:01.066940Z",
-      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
       "primary_item": {
-        "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
-        "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
-        "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
+        "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+        "title_zh": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
         "title_en": null,
-        "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "title_original": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32816",
+        "url": "https://www.aibase.com/news/32824",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1197,30 +1284,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
-      "story_id": "story_060afa3029b6",
-      "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
-      "url": "https://www.aibase.com/news/32818",
-      "primary_url": "https://www.aibase.com/news/32818",
+      "story_id": "story_225e4f5d092d",
+      "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+      "url": "https://www.aibase.com/news/32828",
+      "primary_url": "https://www.aibase.com/news/32828",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
-          "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
-          "title_zh": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
+          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
           "title_en": null,
-          "title_original": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32818",
+          "url": "https://www.aibase.com/news/32828",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1231,18 +1318,18 @@
       ],
       "items": [
         {
-          "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
-          "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
-          "title_zh": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
+          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
           "title_en": null,
-          "title_original": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32818",
+          "url": "https://www.aibase.com/news/32828",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1265,17 +1352,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T05:18:01.066940Z",
-      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
       "primary_item": {
-        "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
-        "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
-        "title_zh": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+        "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
+        "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+        "title_zh": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
         "title_en": null,
-        "title_original": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+        "title_original": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32818",
+        "url": "https://www.aibase.com/news/32828",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1283,30 +1370,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
-      "story_id": "story_cc648c50db3e",
-      "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
-      "url": "https://www.aibase.com/news/32820",
-      "primary_url": "https://www.aibase.com/news/32820",
+      "story_id": "story_2744a2d49476",
+      "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+      "url": "https://www.aibase.com/news/32821",
+      "primary_url": "https://www.aibase.com/news/32821",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "bccebc5bf52cd33562ff05710b47673a81806798",
-          "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
-          "title_zh": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+          "id": "2259175320b204a8fb262ce12409abe17659b1af",
+          "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+          "title_zh": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
           "title_en": null,
-          "title_original": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+          "title_original": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32820",
+          "url": "https://www.aibase.com/news/32821",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1317,18 +1404,18 @@
       ],
       "items": [
         {
-          "id": "bccebc5bf52cd33562ff05710b47673a81806798",
-          "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
-          "title_zh": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+          "id": "2259175320b204a8fb262ce12409abe17659b1af",
+          "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+          "title_zh": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
           "title_en": null,
-          "title_original": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+          "title_original": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32820",
+          "url": "https://www.aibase.com/news/32821",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1351,17 +1438,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T05:18:01.066940Z",
-      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
       "primary_item": {
-        "id": "bccebc5bf52cd33562ff05710b47673a81806798",
-        "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
-        "title_zh": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+        "id": "2259175320b204a8fb262ce12409abe17659b1af",
+        "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+        "title_zh": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
         "title_en": null,
-        "title_original": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+        "title_original": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32820",
+        "url": "https://www.aibase.com/news/32821",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1369,30 +1456,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
-      "story_id": "story_73fcda5be361",
-      "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
-      "url": "https://www.aibase.com/news/32817",
-      "primary_url": "https://www.aibase.com/news/32817",
+      "story_id": "story_56ababe5dd64",
+      "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+      "url": "https://www.aibase.com/news/32822",
+      "primary_url": "https://www.aibase.com/news/32822",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
-          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
-          "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
+          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
           "title_en": null,
-          "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32817",
+          "url": "https://www.aibase.com/news/32822",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1403,18 +1490,18 @@
       ],
       "items": [
         {
-          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
-          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
-          "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
+          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
           "title_en": null,
-          "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32817",
+          "url": "https://www.aibase.com/news/32822",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T05:18:01.066940Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1437,17 +1524,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T05:18:01.066940Z",
-      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
       "primary_item": {
-        "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
-        "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
-        "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
+        "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+        "title_zh": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
         "title_en": null,
-        "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "title_original": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32817",
+        "url": "https://www.aibase.com/news/32822",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1455,7 +1542,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
+      }
+    },
+    {
+      "story_id": "story_fd7c8ffa72c1",
+      "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+      "url": "https://www.aibase.com/news/32829",
+      "primary_url": "https://www.aibase.com/news/32829",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
+          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "title_en": null,
+          "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32829",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T08:18:04.030532Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
+          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "title_en": null,
+          "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32829",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-10T08:18:04.030532Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
+      "primary_item": {
+        "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
+        "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+        "title_zh": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+        "title_en": null,
+        "title_original": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32829",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
@@ -1539,15 +1712,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6192,
-      "importance": 0.6192,
-      "importance_score": 0.6192,
+      "score": 0.6115,
+      "importance": 0.6115,
+      "importance_score": 0.6115,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.54,
         "ai_relevance": 0.71,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1572,30 +1745,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     },
     {
-      "story_id": "story_5a46f7fcf270",
-      "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-      "url": "https://www.aibase.com/news/32809",
-      "primary_url": "https://www.aibase.com/news/32809",
+      "story_id": "story_6a507ef04c8b",
+      "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+      "url": "https://www.aibase.com/news/32826",
+      "primary_url": "https://www.aibase.com/news/32826",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
-          "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-          "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
+          "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+          "title_zh": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
           "title_en": null,
-          "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "title_original": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32809",
+          "url": "https://www.aibase.com/news/32826",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1606,33 +1779,33 @@
       ],
       "items": [
         {
-          "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
-          "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-          "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
+          "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+          "title_zh": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
           "title_en": null,
-          "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "title_original": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32809",
+          "url": "https://www.aibase.com/news/32826",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T08:18:04.030532Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1640,17 +1813,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
+      "earliest_at": "2026-12-10T08:18:04.030532Z",
+      "latest_at": "2026-12-10T08:18:04.030532Z",
       "primary_item": {
-        "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
-        "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-        "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+        "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
+        "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+        "title_zh": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
         "title_en": null,
-        "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+        "title_original": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32809",
+        "url": "https://www.aibase.com/news/32826",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1658,243 +1831,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
-      }
-    },
-    {
-      "story_id": "story_045dd64e11d1",
-      "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-      "url": "https://www.producthunt.com/products/switch-11",
-      "primary_url": "https://www.producthunt.com/products/switch-11",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "summary": "Your AI agents are now teammates in Slack or Teams",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-09T19:28:51Z",
-          "updated_at": "2026-12-10T05:17:13Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
-          "title": "Switch AI",
-          "title_zh": null,
-          "title_en": "Switch AI",
-          "title_original": "Switch AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T14:21:26.872000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "summary": "Your AI agents are now teammates in Slack or Teams",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-09T19:28:51Z",
-          "updated_at": "2026-12-10T05:17:13Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
-          "title": "Switch AI",
-          "title_zh": null,
-          "title_en": "Switch AI",
-          "title_original": "Switch AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T14:21:26.872000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9998,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-09T14:21:26.872000Z",
-      "latest_at": "2026-12-10T05:17:13Z",
-      "primary_item": {
-        "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-        "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-        "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "summary": "Your AI agents are now teammates in Slack or Teams",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/switch-11",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
-      }
-    },
-    {
-      "story_id": "story_87744070dfaf",
-      "title": "OpenAI“高级用户”正在增加水和能源的使用 / OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-      "primary_url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-      "source": "Wired AI",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "1230609d479c9c00fd0b26b040a59cc3e31436f0",
-          "title": "OpenAI“高级用户”正在增加水和能源的使用 / OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "title_zh": "OpenAI“高级用户”正在增加水和能源的使用",
-          "title_en": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "title_original": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-          "source": "Wired AI",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-09T21:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e760d4d1b36d37e17dd417f25346ed4dea75987c",
-          "title": "OpenAI 高级用户正在推动大量的水和能源使用 / OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-          "title_zh": "OpenAI 高级用户正在推动大量的水和能源使用",
-          "title_en": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-          "title_original": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-          "source": "Wired",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-09T21:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Wired",
-        "Wired AI"
-      ],
-      "items": [
-        {
-          "id": "1230609d479c9c00fd0b26b040a59cc3e31436f0",
-          "title": "OpenAI“高级用户”正在增加水和能源的使用 / OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "title_zh": "OpenAI“高级用户”正在增加水和能源的使用",
-          "title_en": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "title_original": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-          "source": "Wired AI",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-09T21:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e760d4d1b36d37e17dd417f25346ed4dea75987c",
-          "title": "OpenAI 高级用户正在推动大量的水和能源使用 / OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-          "title_zh": "OpenAI 高级用户正在推动大量的水和能源使用",
-          "title_en": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-          "title_original": "OpenAI Power Users Are Driving a Massive Amount of Water and Energy Use",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-          "source": "Wired",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-09T21:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.59,
-      "importance": 0.59,
-      "importance_score": 0.59,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5112,
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.887,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-09T21:00:00Z",
-      "latest_at": "2026-12-09T21:00:00Z",
-      "primary_item": {
-        "id": "1230609d479c9c00fd0b26b040a59cc3e31436f0",
-        "title": "OpenAI“高级用户”正在增加水和能源的使用 / OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-        "title_zh": "OpenAI“高级用户”正在增加水和能源的使用",
-        "title_en": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-        "title_original": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-        "source": "Wired AI",
-        "source_name": "OPML RSS"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T05:21:50.884660Z"
+        "scored_at": "2026-12-10T08:22:21.694475Z"
       }
     }
   ]
