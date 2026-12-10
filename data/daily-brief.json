@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-10T17:19:00.485324Z",
+  "generated_at": "2026-12-10T20:17:42.965359Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_0fdc2cecc1b6",
-      "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "story_id": "story_b5d0b1b9d5ef",
+      "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "title_zh": "Nemotron 模型背后的开放数据",
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z",
+          "published_at": "2026-12-10T19:15:09Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -34,33 +34,33 @@
       ],
       "items": [
         {
-          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
-          "title_en": "Training the next Olmo with Google Cloud TPUs",
-          "title_original": "Training the next Olmo with Google Cloud TPUs",
+          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+          "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+          "title_zh": "Nemotron 模型背后的开放数据",
+          "title_en": "The Open Data Behind Nemotron Models",
+          "title_original": "The Open Data Behind Nemotron Models",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T15:05:52Z",
+          "published_at": "2026-12-10T19:15:09Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8603,
-      "importance": 0.8603,
-      "importance_score": 0.8603,
+      "score": 0.8573,
+      "importance": 0.8573,
+      "importance_score": 0.8573,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.9685,
+        "ai_relevance": 0.95,
+        "recency": 0.9851,
         "story_heat": 0.0
       },
       "category": "official",
@@ -69,17 +69,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T15:05:52Z",
-      "latest_at": "2026-12-10T15:05:52Z",
+      "earliest_at": "2026-12-10T19:15:09Z",
+      "latest_at": "2026-12-10T19:15:09Z",
       "primary_item": {
-        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
-        "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
-        "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
-        "title_en": "Training the next Olmo with Google Cloud TPUs",
-        "title_original": "Training the next Olmo with Google Cloud TPUs",
+        "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
+        "title": "Nemotron 模型背后的开放数据 / The Open Data Behind Nemotron Models",
+        "title_zh": "Nemotron 模型背后的开放数据",
+        "title_en": "The Open Data Behind Nemotron Models",
+        "title_original": "The Open Data Behind Nemotron Models",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -87,7 +87,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
+      }
+    },
+    {
+      "story_id": "story_f675f68dacff",
+      "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
+          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+          "title_zh": "GitHub Copilot 中的编程工具调用",
+          "title_en": "Programmatic tool calling in GitHub Copilot",
+          "title_original": "Programmatic tool calling in GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T19:34:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
+          "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+          "title_zh": "GitHub Copilot 中的编程工具调用",
+          "title_en": "Programmatic tool calling in GitHub Copilot",
+          "title_original": "Programmatic tool calling in GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T19:34:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8501,
+      "importance": 0.8501,
+      "importance_score": 0.8501,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9896,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T19:34:24Z",
+      "latest_at": "2026-12-10T19:34:24Z",
+      "primary_item": {
+        "id": "4b7bd2693dc514d433fcd0010ab7d5aa0f16bd8c",
+        "title": "GitHub Copilot 中的编程工具调用 / Programmatic tool calling in GitHub Copilot",
+        "title_zh": "GitHub Copilot 中的编程工具调用",
+        "title_en": "Programmatic tool calling in GitHub Copilot",
+        "title_original": "Programmatic tool calling in GitHub Copilot",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -139,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8461,
-      "importance": 0.8461,
-      "importance_score": 0.8461,
+      "score": 0.8387,
+      "importance": 0.8387,
+      "importance_score": 0.8387,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9671,
+        "recency": 0.9264,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -226,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8435,
-      "importance": 0.8435,
-      "importance_score": 0.8435,
+      "score": 0.8359,
+      "importance": 0.8359,
+      "importance_score": 0.8359,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.997,
+        "recency": 0.9551,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -313,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8432,
-      "importance": 0.8432,
-      "importance_score": 0.8432,
+      "score": 0.8356,
+      "importance": 0.8356,
+      "importance_score": 0.8356,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9954,
+        "recency": 0.9535,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,117 +435,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
-      "story_id": "story_4e8fd881b536",
-      "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
-          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
-          "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T06:51:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
-          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
-          "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T06:51:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8268,
-      "importance": 0.8268,
-      "importance_score": 0.8268,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8597,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T06:51:01Z",
-      "latest_at": "2026-12-10T06:51:01Z",
-      "primary_item": {
-        "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
-        "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        "title_zh": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
-        "title_en": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        "title_original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
-      }
-    },
-    {
-      "story_id": "story_c16cef9f93e2",
-      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "story_id": "story_0fdc2cecc1b6",
+      "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "primary_url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z",
+          "published_at": "2026-12-10T15:05:52Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -469,33 +469,33 @@
       ],
       "items": [
         {
-          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+          "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+          "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+          "title_en": "Training the next Olmo with Google Cloud TPUs",
+          "title_original": "Training the next Olmo with Google Cloud TPUs",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T09:18:08Z",
+          "published_at": "2026-12-10T15:05:52Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8463,
-      "importance": 0.8463,
-      "importance_score": 0.8463,
+      "score": 0.853,
+      "importance": 0.853,
+      "importance_score": 0.853,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8907,
+        "recency": 0.9277,
         "story_heat": 0.0
       },
       "category": "official",
@@ -504,17 +504,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T09:18:08Z",
-      "latest_at": "2026-12-10T09:18:08Z",
+      "earliest_at": "2026-12-10T15:05:52Z",
+      "latest_at": "2026-12-10T15:05:52Z",
       "primary_item": {
-        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
-        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
-        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "id": "ba98fb80e1824e9db50ebc91f45cff4eb65b73fd",
+        "title": "使用 Google Cloud TPU 训练下一个 Olmo / Training the next Olmo with Google Cloud TPUs",
+        "title_zh": "使用 Google Cloud TPU 训练下一个 Olmo",
+        "title_en": "Training the next Olmo with Google Cloud TPUs",
+        "title_original": "Training the next Olmo with Google Cloud TPUs",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -522,7 +522,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
+      }
+    },
+    {
+      "story_id": "story_400810623fd0",
+      "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
+          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title_zh": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+          "title_en": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:56:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
+          "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title_zh": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+          "title_en": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:56:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.846,
+      "importance": 0.846,
+      "importance_score": 0.846,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9667,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T17:56:49Z",
+      "latest_at": "2026-12-10T17:56:49Z",
+      "primary_item": {
+        "id": "7e5f365774d501f41e316a7acf82863ccf1167ed",
+        "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交 / GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "title_zh": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+        "title_en": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "title_original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -574,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8436,
-      "importance": 0.8436,
-      "importance_score": 0.8436,
+      "score": 0.8364,
+      "importance": 0.8364,
+      "importance_score": 0.8364,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9532,
+        "recency": 0.9131,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,7 +696,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -661,15 +748,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8432,
-      "importance": 0.8432,
-      "importance_score": 0.8432,
+      "score": 0.8356,
+      "importance": 0.8356,
+      "importance_score": 0.8356,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9954,
+        "recency": 0.9535,
         "story_heat": 0.0
       },
       "category": "official",
@@ -696,7 +783,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -748,15 +835,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8075,
-      "importance": 0.8075,
-      "importance_score": 0.8075,
+      "score": 0.8014,
+      "importance": 0.8014,
+      "importance_score": 0.8014,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7971,
+        "recency": 0.7635,
         "story_heat": 0.0
       },
       "category": "official",
@@ -783,7 +870,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -835,15 +922,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8356,
-      "importance": 0.8356,
-      "importance_score": 0.8356,
+      "score": 0.8283,
+      "importance": 0.8283,
+      "importance_score": 0.8283,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9531,
+        "recency": 0.913,
         "story_heat": 0.0
       },
       "category": "official",
@@ -870,7 +957,181 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
+      }
+    },
+    {
+      "story_id": "story_dc4bd39fabb8",
+      "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "449f2461985bc62e77f414c7cc42b6f54cadaf35",
+          "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+          "title_zh": "GitHub Copilot 中的图像生成已普遍可用",
+          "title_en": "Image generation in GitHub Copilot is generally available",
+          "title_original": "Image generation in GitHub Copilot is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:42:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "449f2461985bc62e77f414c7cc42b6f54cadaf35",
+          "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+          "title_zh": "GitHub Copilot 中的图像生成已普遍可用",
+          "title_en": "Image generation in GitHub Copilot is generally available",
+          "title_original": "Image generation in GitHub Copilot is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T17:42:01Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8454,
+      "importance": 0.8454,
+      "importance_score": 0.8454,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9632,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T17:42:01Z",
+      "latest_at": "2026-12-10T17:42:01Z",
+      "primary_item": {
+        "id": "449f2461985bc62e77f414c7cc42b6f54cadaf35",
+        "title": "GitHub Copilot 中的图像生成已普遍可用 / Image generation in GitHub Copilot is generally available",
+        "title_zh": "GitHub Copilot 中的图像生成已普遍可用",
+        "title_en": "Image generation in GitHub Copilot is generally available",
+        "title_original": "Image generation in GitHub Copilot is generally available",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T20:21:52.326247Z"
+      }
+    },
+    {
+      "story_id": "story_c16cef9f93e2",
+      "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "primary_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T09:18:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+          "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+          "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T09:18:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8396,
+      "importance": 0.8396,
+      "importance_score": 0.8396,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.8532,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T09:18:08Z",
+      "latest_at": "2026-12-10T09:18:08Z",
+      "primary_item": {
+        "id": "771640b1d89c03168d8c9fe39d275fcd364db34d",
+        "title": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别 / QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "title_zh": "QVAC TranscribePsy2：从手机到 GPU 更准确的多语言语音识别",
+        "title_en": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "title_original": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -922,15 +1183,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8406,
-      "importance": 0.8406,
-      "importance_score": 0.8406,
+      "score": 0.8332,
+      "importance": 0.8332,
+      "importance_score": 0.8332,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9812,
+        "recency": 0.9399,
         "story_heat": 0.0
       },
       "category": "official",
@@ -957,30 +1218,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
-      "story_id": "story_b4b9f476f807",
-      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "story_id": "story_e7fb59162728",
+      "title": "问题状态和代码仓库板预览改进 / Issue statuses and repository boards preview improvements",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
+          "id": "9284bf0cb65a9dab53c0e9029a78380e6af5bd44",
+          "title": "问题状态和代码仓库板预览改进 / Issue statuses and repository boards preview improvements",
+          "title_zh": "问题状态和代码仓库板预览改进",
+          "title_en": "Issue statuses and repository boards preview improvements",
+          "title_original": "Issue statuses and repository boards preview improvements",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
+          "published_at": "2026-12-10T19:43:04Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -991,33 +1252,33 @@
       ],
       "items": [
         {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
+          "id": "9284bf0cb65a9dab53c0e9029a78380e6af5bd44",
+          "title": "问题状态和代码仓库板预览改进 / Issue statuses and repository boards preview improvements",
+          "title_zh": "问题状态和代码仓库板预览改进",
+          "title_en": "Issue statuses and repository boards preview improvements",
+          "title_original": "Issue statuses and repository boards preview improvements",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
+          "published_at": "2026-12-10T19:43:04Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8094,
-      "importance": 0.8094,
-      "importance_score": 0.8094,
+      "score": 0.8425,
+      "importance": 0.8425,
+      "importance_score": 0.8425,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7632,
+        "ai_relevance": 0.87,
+        "recency": 0.9917,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1026,17 +1287,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T22:36:10Z",
-      "latest_at": "2026-12-09T22:36:10Z",
+      "earliest_at": "2026-12-10T19:43:04Z",
+      "latest_at": "2026-12-10T19:43:04Z",
       "primary_item": {
-        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-        "title_en": "Severity filters for GitHub Copilot code review",
-        "title_original": "Severity filters for GitHub Copilot code review",
+        "id": "9284bf0cb65a9dab53c0e9029a78380e6af5bd44",
+        "title": "问题状态和代码仓库板预览改进 / Issue statuses and repository boards preview improvements",
+        "title_zh": "问题状态和代码仓库板预览改进",
+        "title_en": "Issue statuses and repository boards preview improvements",
+        "title_original": "Issue statuses and repository boards preview improvements",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1044,181 +1305,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
-      }
-    },
-    {
-      "story_id": "story_2e690900f462",
-      "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "primary_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
-          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
-          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
-          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
-          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8302,
-      "importance": 0.8302,
-      "importance_score": 0.8302,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.7788,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T00:00:00Z",
-      "latest_at": "2026-12-10T00:00:00Z",
-      "primary_item": {
-        "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
-        "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
-        "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
-      }
-    },
-    {
-      "story_id": "story_e40d6fe2b2b0",
-      "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-          "title_zh": "从算法到量子计算的创意编码",
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-          "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-          "title_zh": "从算法到量子计算的创意编码",
-          "title_en": "Creative coding from algoraves to quantum computing",
-          "title_original": "Creative coding from algoraves to quantum computing",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T18:29:37Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7935,
-      "importance": 0.7935,
-      "importance_score": 0.7935,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7192,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T18:29:37Z",
-      "latest_at": "2026-12-09T18:29:37Z",
-      "primary_item": {
-        "id": "5b8ba1b9522731da40c7587a4beff0417c35a4a2",
-        "title": "从算法到量子计算的创意编码 / Creative coding from algoraves to quantum computing",
-        "title_zh": "从算法到量子计算的创意编码",
-        "title_en": "Creative coding from algoraves to quantum computing",
-        "title_original": "Creative coding from algoraves to quantum computing",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -1270,21 +1357,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.917,
+        "recency": 0.8784,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-10T11:19:10.024523Z",
       "latest_at": "2026-12-10T11:19:10.024523Z",
@@ -1304,67 +1390,67 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
-      "story_id": "story_546526d906a3",
-      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "primary_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI News",
+      "story_id": "story_2e690900f462",
+      "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "primary_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
-          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI News",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T18:00:00Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-          "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
-          "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-          "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "source": "OpenAI News",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T18:00:00Z",
+          "published_at": "2026-12-10T00:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8005,
-      "importance": 0.8005,
-      "importance_score": 0.8005,
+      "score": 0.8243,
+      "importance": 0.8243,
+      "importance_score": 0.8243,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7141,
+        "ai_relevance": 1.0,
+        "recency": 0.746,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1373,25 +1459,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T18:00:00Z",
-      "latest_at": "2026-12-09T18:00:00Z",
+      "earliest_at": "2026-12-10T00:00:00Z",
+      "latest_at": "2026-12-10T00:00:00Z",
       "primary_item": {
-        "id": "c0f868442f93f600afe651a0b5d5f0186b6023b5",
-        "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害 / OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "title_zh": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
-        "title_en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "title_original": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+        "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+        "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "source": "OpenAI News",
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -1476,15 +1562,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8262,
-      "importance": 0.8262,
-      "importance_score": 0.8262,
+      "score": 0.8204,
+      "importance": 0.8204,
+      "importance_score": 0.8204,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7621,
+        "recency": 0.73,
         "story_heat": 0.25
       },
       "category": "official",
@@ -1512,67 +1598,67 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
-      "story_id": "story_5ae0b6d62dac",
-      "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "primary_url": "https://huggingface.co/blog/phonon-15-languages",
-      "source": "Hugging Face Blog",
+      "story_id": "story_58a42190e1fc",
+      "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "c0ba3e8d0674181e070d8b8db6a1604fdcaf1587",
-          "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
-          "title_zh": "Phonon TTS 现在支持 15 种语言",
-          "title_en": "Phonon TTS now speaks 15 languages",
-          "title_original": "Phonon TTS now speaks 15 languages",
+          "id": "1009abb03ff16fc6960b520978f59dfb23851103",
+          "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+          "title_zh": "问题工件现在普遍可用",
+          "title_en": "Issue artifacts are now generally available",
+          "title_original": "Issue artifacts are now generally available",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/phonon-15-languages",
-          "source": "Hugging Face Blog",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
+          "published_at": "2026-12-10T18:37:50Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "c0ba3e8d0674181e070d8b8db6a1604fdcaf1587",
-          "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
-          "title_zh": "Phonon TTS 现在支持 15 种语言",
-          "title_en": "Phonon TTS now speaks 15 languages",
-          "title_original": "Phonon TTS now speaks 15 languages",
+          "id": "1009abb03ff16fc6960b520978f59dfb23851103",
+          "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+          "title_zh": "问题工件现在普遍可用",
+          "title_en": "Issue artifacts are now generally available",
+          "title_original": "Issue artifacts are now generally available",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/phonon-15-languages",
-          "source": "Hugging Face Blog",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
+          "published_at": "2026-12-10T18:37:50Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8202,
-      "importance": 0.8202,
-      "importance_score": 0.8202,
+      "score": 0.8397,
+      "importance": 0.8397,
+      "importance_score": 0.8397,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7788,
+        "ai_relevance": 0.87,
+        "recency": 0.9762,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1581,25 +1667,25 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T00:00:00Z",
-      "latest_at": "2026-12-10T00:00:00Z",
+      "earliest_at": "2026-12-10T18:37:50Z",
+      "latest_at": "2026-12-10T18:37:50Z",
       "primary_item": {
-        "id": "c0ba3e8d0674181e070d8b8db6a1604fdcaf1587",
-        "title": "Phonon TTS 现在支持 15 种语言 / Phonon TTS now speaks 15 languages",
-        "title_zh": "Phonon TTS 现在支持 15 种语言",
-        "title_en": "Phonon TTS now speaks 15 languages",
-        "title_original": "Phonon TTS now speaks 15 languages",
+        "id": "1009abb03ff16fc6960b520978f59dfb23851103",
+        "title": "问题工件现在普遍可用 / Issue artifacts are now generally available",
+        "title_zh": "问题工件现在普遍可用",
+        "title_en": "Issue artifacts are now generally available",
+        "title_original": "Issue artifacts are now generally available",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/phonon-15-languages",
-        "source": "Hugging Face Blog",
+        "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     },
     {
@@ -1651,21 +1737,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.917,
+        "recency": 0.8784,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-10T11:19:10.024523Z",
       "latest_at": "2026-12-10T11:19:10.024523Z",
@@ -1685,94 +1770,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
-      }
-    },
-    {
-      "story_id": "story_86ebfce58fd5",
-      "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "primary_url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dc32ff68cb9e087d55202e2e7e8f73e2c5ae659a",
-          "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
-          "title_zh": "通过开放模型加速 Color 的测试版开发",
-          "title_en": "Accelerating Color’s beta development with open models",
-          "title_original": "Accelerating Color’s beta development with open models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/color-speech",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "dc32ff68cb9e087d55202e2e7e8f73e2c5ae659a",
-          "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
-          "title_zh": "通过开放模型加速 Color 的测试版开发",
-          "title_en": "Accelerating Color’s beta development with open models",
-          "title_original": "Accelerating Color’s beta development with open models",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/color-speech",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8202,
-      "importance": 0.8202,
-      "importance_score": 0.8202,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7788,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T00:00:00Z",
-      "latest_at": "2026-12-10T00:00:00Z",
-      "primary_item": {
-        "id": "dc32ff68cb9e087d55202e2e7e8f73e2c5ae659a",
-        "title": "通过开放模型加速 Color 的测试版开发 / Accelerating Color’s beta development with open models",
-        "title_zh": "通过开放模型加速 Color 的测试版开发",
-        "title_en": "Accelerating Color’s beta development with open models",
-        "title_original": "Accelerating Color’s beta development with open models",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/color-speech",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T17:22:59.412456Z"
+        "scored_at": "2026-12-10T20:21:52.326247Z"
       }
     }
   ]
