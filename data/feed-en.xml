@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 11:19:10 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 14:17:36 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
 <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
@@ -14,6 +14,14 @@
 <description>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 10 Dec 2026 09:18:08 +0000</pubDate>
+</item>
+<item>
+<title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
+<guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
+<description>AlphaFold Kinome: Mapping the internal wiring of the cell (Google DeepMind)</description>
+<category>Official update</category>
+<pubDate>Thu, 10 Dec 2026 13:59:25 +0000</pubDate>
 </item>
 <item>
 <title>Work with Word, Excel and PowerPoint files in the GitHub Copilot app</title>
@@ -40,20 +48,20 @@
 <pubDate>Thu, 10 Dec 2026 01:36:41 +0000</pubDate>
 </item>
 <item>
+<title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+<link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+<guid isPermaLink="true">https://huggingface.co/blog/evaleval-eu-ai-office</guid>
+<description>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</title>
 <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
 <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
 <description>OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
-</item>
-<item>
-<title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-<link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-<guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-<description>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
 </item>
 <item>
 <title>Severity filters for GitHub Copilot code review</title>
@@ -96,12 +104,12 @@
 <pubDate>Thu, 10 Dec 2026 11:19:10 +0000</pubDate>
 </item>
 <item>
-<title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
-<link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
-<description>Agents That Wake Up: How CUGA Listens, Acts and Reports Back (Hugging Face Blog)</description>
+<title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+<link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+<guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+<description>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10) (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Wed, 09 Dec 2026 17:04:49 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
 </item>
 <item>
 <title>12 years of the GitHub Security Bug Bounty program</title>
@@ -118,6 +126,14 @@
 <description>Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 10 Dec 2026 11:19:10 +0000</pubDate>
+</item>
+<item>
+<title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+<link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+<description>Agents That Wake Up: How CUGA Listens, Acts and Reports Back (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Wed, 09 Dec 2026 17:04:49 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”</title>
@@ -150,22 +166,6 @@
 <description>不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 10 Dec 2026 08:18:04 +0000</pubDate>
-</item>
-<item>
-<title>可能限制发布开放权重 AI 模型的美国法律草案 [pdf]</title>
-<link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-<guid isPermaLink="true">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
-<description>可能限制发布开放权重 AI 模型的美国法律草案 [pdf] (sarajacobs.house.gov)</description>
-<category>Multi-source buzz</category>
-<pubDate>Thu, 10 Dec 2026 06:02:47 +0000</pubDate>
-</item>
-<item>
-<title>MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</title>
-<link>https://github.com/MiniMax-AI/minimax-code</link>
-<guid isPermaLink="true">https://github.com/MiniMax-AI/minimax-code</guid>
-<description>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Thu, 10 Dec 2026 11:22:35 +0000</pubDate>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:19:10.024523Z",
+  "generated_at": "2026-12-10T14:17:36.928880Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8608,
-      "importance": 0.8608,
-      "importance_score": 0.8608,
+      "score": 0.8535,
+      "importance": 0.8535,
+      "importance_score": 0.8535,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9713,
+        "recency": 0.9305,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
+      }
+    },
+    {
+      "story_id": "story_bf04376ac929",
+      "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "primary_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "936af501cac55a25b259cef12be4e9177a299143",
+          "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T13:59:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "936af501cac55a25b259cef12be4e9177a299143",
+          "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+          "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T13:59:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8432,
+      "importance": 0.8432,
+      "importance_score": 0.8432,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9956,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T13:59:25Z",
+      "latest_at": "2026-12-10T13:59:25Z",
+      "primary_item": {
+        "id": "936af501cac55a25b259cef12be4e9177a299143",
+        "title": "AlphaFold 激酶组：绘制细胞内部线路图 / AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+        "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "title_original": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -139,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8408,
-      "importance": 0.8408,
-      "importance_score": 0.8408,
+      "score": 0.8337,
+      "importance": 0.8337,
+      "importance_score": 0.8337,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9375,
+        "recency": 0.8981,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -202,7 +289,7 @@
           "recency_basis": null
         },
         {
-          "id": "d8e67ba3012c2bb9f8a042b304fae800102e6478",
+          "id": "2f5cf1ec3b09a5d0d0517638e2492e7336518f12",
           "title": "符合条件的编码代理中的 Google AI Ultra 计划 / Google AI Ultra plan in eligible coding agents",
           "title_zh": "符合条件的编码代理中的 Google AI Ultra 计划",
           "title_en": "Google AI Ultra plan in eligible coding agents",
@@ -210,9 +297,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-09T22:38:06Z",
           "updated_at": null,
           "recency_basis": null
@@ -221,7 +308,7 @@
       "source_count": 2,
       "source_names": [
         "Google AI Blog",
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
@@ -241,7 +328,7 @@
           "recency_basis": null
         },
         {
-          "id": "d8e67ba3012c2bb9f8a042b304fae800102e6478",
+          "id": "2f5cf1ec3b09a5d0d0517638e2492e7336518f12",
           "title": "符合条件的编码代理中的 Google AI Ultra 计划 / Google AI Ultra plan in eligible coding agents",
           "title_zh": "符合条件的编码代理中的 Google AI Ultra 计划",
           "title_en": "Google AI Ultra plan in eligible coding agents",
@@ -249,9 +336,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-09T22:38:06Z",
           "updated_at": null,
           "recency_basis": null
@@ -259,15 +346,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8386,
-      "importance": 0.8386,
-      "importance_score": 0.8386,
+      "score": 0.8323,
+      "importance": 0.8323,
+      "importance_score": 0.8323,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.831,
+        "recency": 0.7961,
         "story_heat": 0.25
       },
       "category": "official",
@@ -295,7 +382,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -347,15 +434,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8205,
-      "importance": 0.8205,
-      "importance_score": 0.8205,
+      "score": 0.8139,
+      "importance": 0.8139,
+      "importance_score": 0.8139,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8692,
+        "recency": 0.8327,
         "story_heat": 0.0
       },
       "category": "official",
@@ -382,7 +469,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
+      }
+    },
+    {
+      "story_id": "story_2e690900f462",
+      "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "primary_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+          "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+          "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-10T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8364,
+      "importance": 0.8364,
+      "importance_score": 0.8364,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 1.0,
+        "recency": 0.8135,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-10T00:00:00Z",
+      "latest_at": "2026-12-10T00:00:00Z",
+      "primary_item": {
+        "id": "b73f0bfb4278c3381c001272af82bf5cb8455840",
+        "title": "欧盟人工智能办公室有害操纵评估的开放、标准化报告 / Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "title_zh": "欧盟人工智能办公室有害操纵评估的开放、标准化报告",
+        "title_en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "title_original": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -434,15 +608,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8122,
-      "importance": 0.8122,
-      "importance_score": 0.8122,
+      "score": 0.8063,
+      "importance": 0.8063,
+      "importance_score": 0.8063,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7787,
+        "recency": 0.746,
         "story_heat": 0.0
       },
       "category": "official",
@@ -469,94 +643,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
-      }
-    },
-    {
-      "story_id": "story_59b8c8d3ebb1",
-      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T19:14:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8227,
-      "importance": 0.8227,
-      "importance_score": 0.8227,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7929,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T19:14:53Z",
-      "latest_at": "2026-12-09T19:14:53Z",
-      "primary_item": {
-        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
-        "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
-        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -608,15 +695,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8218,
-      "importance": 0.8218,
-      "importance_score": 0.8218,
+      "score": 0.8155,
+      "importance": 0.8155,
+      "importance_score": 0.8155,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8322,
+        "recency": 0.7973,
         "story_heat": 0.0
       },
       "category": "official",
@@ -643,7 +730,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -695,15 +782,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8082,
-      "importance": 0.8082,
-      "importance_score": 0.8082,
+      "score": 0.8025,
+      "importance": 0.8025,
+      "importance_score": 0.8025,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7566,
+        "recency": 0.7247,
         "story_heat": 0.0
       },
       "category": "official",
@@ -730,7 +817,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -782,15 +869,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8052,
-      "importance": 0.8052,
-      "importance_score": 0.8052,
+      "score": 0.7992,
+      "importance": 0.7992,
+      "importance_score": 0.7992,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7843,
+        "recency": 0.7513,
         "story_heat": 0.0
       },
       "category": "official",
@@ -817,7 +904,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -869,15 +956,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8022,
-      "importance": 0.8022,
-      "importance_score": 0.8022,
+      "score": 0.7964,
+      "importance": 0.7964,
+      "importance_score": 0.7964,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7676,
+        "recency": 0.7353,
         "story_heat": 0.0
       },
       "category": "official",
@@ -904,7 +991,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -956,15 +1043,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.958,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -990,30 +1077,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
-      "story_id": "story_97f61073bbcb",
-      "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "story_id": "story_59b8c8d3ebb1",
+      "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "primary_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z",
+          "published_at": "2026-12-09T19:14:53Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1024,33 +1111,33 @@
       ],
       "items": [
         {
-          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+          "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+          "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T17:04:49Z",
+          "published_at": "2026-12-09T19:14:53Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8183,
-      "importance": 0.8183,
-      "importance_score": 0.8183,
+      "score": 0.8167,
+      "importance": 0.8167,
+      "importance_score": 0.8167,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7684,
+        "recency": 0.7596,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1059,17 +1146,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T17:04:49Z",
-      "latest_at": "2026-12-09T17:04:49Z",
+      "earliest_at": "2026-12-09T19:14:53Z",
+      "latest_at": "2026-12-09T19:14:53Z",
       "primary_item": {
-        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
-        "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
-        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "id": "f9aaec3d88441c3f5157bea7d9683babd8ff46b6",
+        "title": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么 / What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "title_zh": "在 Lenovo ThinkStation PGX (NVIDIA GB10) 上使用小语言模型可以在 24 小时内构建什么",
+        "title_en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "title_original": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       },
@@ -1077,7 +1164,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -1129,15 +1216,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8022,
-      "importance": 0.8022,
-      "importance_score": 0.8022,
+      "score": 0.7964,
+      "importance": 0.7964,
+      "importance_score": 0.7964,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7679,
+        "recency": 0.7356,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1164,7 +1251,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -1216,15 +1303,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.958,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1250,7 +1337,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
+      }
+    },
+    {
+      "story_id": "story_97f61073bbcb",
+      "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "primary_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
+          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+          "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
+          "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T17:04:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8125,
+      "importance": 0.8125,
+      "importance_score": 0.8125,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7361,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T17:04:49Z",
+      "latest_at": "2026-12-09T17:04:49Z",
+      "primary_item": {
+        "id": "3e5fcf51c6a482c1a68fca1348cbe112d5058a9c",
+        "title": "醒来的特工：CUGA 如何倾听、行动和报告 / Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "title_zh": "醒来的特工：CUGA 如何倾听、行动和报告",
+        "title_en": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "title_original": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -1302,15 +1476,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9573,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1336,7 +1510,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -1388,15 +1562,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9573,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1422,7 +1596,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -1474,15 +1648,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9573,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1508,7 +1682,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     },
     {
@@ -1560,15 +1734,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9573,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1594,341 +1768,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
-      }
-    },
-    {
-      "story_id": "story_bfbfbd17ea7d",
-      "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "primary_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "source": "sarajacobs.house.gov",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1d20b4edae314d72f46148b40516546d3de3891c",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": null,
-          "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "sarajacobs.house.gov",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T06:02:47.246000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6e2375a246d558795efd9cd66e86bbd42d41b3c4",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "76b0fe74c41b06cb4067c85093bba41e5d59966a",
-          "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50833479",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "270483fcda8077f07442769109b512c44962d1a5",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "7c2f0689ee462bc222fd1ac64375d87b55fe9a78",
-          "title": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_zh": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf]",
-          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50833479",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 5,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "sarajacobs.house.gov"
-      ],
-      "items": [
-        {
-          "id": "1d20b4edae314d72f46148b40516546d3de3891c",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": null,
-          "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "sarajacobs.house.gov",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T06:02:47.246000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6e2375a246d558795efd9cd66e86bbd42d41b3c4",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "76b0fe74c41b06cb4067c85093bba41e5d59966a",
-          "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf] / A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_zh": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
-          "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "title_original": "A bill to provide for federal oversight of frontier AI [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50833479",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "270483fcda8077f07442769109b512c44962d1a5",
-          "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "7c2f0689ee462bc222fd1ac64375d87b55fe9a78",
-          "title": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf] / US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_zh": "美国法律草案可能限制公开权重人工智能模型的发布 [pdf]",
-          "title_en": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "title_original": "US draft law that could restrict publication of open weights AI models [pdf]",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50833479",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T04:24:35Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.6076,
-      "importance": 0.6076,
-      "importance_score": 0.6076,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9267,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-10T04:24:35Z",
-      "latest_at": "2026-12-10T06:02:47.246000Z",
-      "primary_item": {
-        "id": "1d20b4edae314d72f46148b40516546d3de3891c",
-        "title": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-        "title_zh": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-        "title_en": null,
-        "title_original": "可能限制发布开放权重 AI 模型的美国法律草案 [pdf]",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "source": "sarajacobs.house.gov",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
-      }
-    },
-    {
-      "story_id": "story_78d8c68fea84",
-      "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "primary_url": "https://github.com/MiniMax-AI/minimax-code",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "a8380c128406950a6f68a2046a825baa6caa0ceb",
-          "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "title_zh": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能",
-          "title_en": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "title_original": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c0b8b8b8e8fb3943eab8611077c32eadd02338fb",
-          "title": "MiniMax-AI /      minimax-code",
-          "title_zh": null,
-          "title_en": "MiniMax-AI /      minimax-code",
-          "title_original": "MiniMax-AI /      minimax-code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T11:22:35.418000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "a8380c128406950a6f68a2046a825baa6caa0ceb",
-          "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "title_zh": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能",
-          "title_en": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "title_original": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c0b8b8b8e8fb3943eab8611077c32eadd02338fb",
-          "title": "MiniMax-AI /      minimax-code",
-          "title_zh": null,
-          "title_en": "MiniMax-AI /      minimax-code",
-          "title_original": "MiniMax-AI /      minimax-code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/MiniMax-AI/minimax-code",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T11:22:35.418000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-10T11:19:10.024523Z",
-      "latest_at": "2026-12-10T11:22:35.418000Z",
-      "primary_item": {
-        "id": "a8380c128406950a6f68a2046a825baa6caa0ceb",
-        "title": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能 / MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "title_zh": "MiniMax-AI/minimax-code — MiniMax Code：在成本和注意力约束下提供智能",
-        "title_en": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "title_original": "MiniMax-AI/minimax-code — MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/MiniMax-AI/minimax-code",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T11:22:55.220420Z"
+        "scored_at": "2026-12-10T14:21:24.854861Z"
       }
     }
   ]
