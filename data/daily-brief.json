@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:18:02.041548Z",
+  "generated_at": "2026-12-10T05:18:01.066940Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -85,15 +85,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8594,
-      "importance": 0.8594,
-      "importance_score": 0.8594,
+      "score": 0.8522,
+      "importance": 0.8522,
+      "importance_score": 0.8522,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9466,
+        "recency": 0.9065,
         "story_heat": 0.25
       },
       "category": "official",
@@ -121,94 +121,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
-      }
-    },
-    {
-      "story_id": "story_b4b9f476f807",
-      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-          "title_en": "Severity filters for GitHub Copilot code review",
-          "title_original": "Severity filters for GitHub Copilot code review",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-09T22:36:10Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8426,
-      "importance": 0.8426,
-      "importance_score": 0.8426,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.948,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-09T22:36:10Z",
-      "latest_at": "2026-12-09T22:36:10Z",
-      "primary_item": {
-        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
-        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
-        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
-        "title_en": "Severity filters for GitHub Copilot code review",
-        "title_original": "Severity filters for GitHub Copilot code review",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -260,15 +173,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8426,
-      "importance": 0.8426,
-      "importance_score": 0.8426,
+      "score": 0.8357,
+      "importance": 0.8357,
+      "importance_score": 0.8357,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9032,
+        "recency": 0.8649,
         "story_heat": 0.0
       },
       "category": "official",
@@ -295,7 +208,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
+      }
+    },
+    {
+      "story_id": "story_b4b9f476f807",
+      "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+          "title_en": "Severity filters for GitHub Copilot code review",
+          "title_original": "Severity filters for GitHub Copilot code review",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T22:36:10Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+          "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+          "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+          "title_en": "Severity filters for GitHub Copilot code review",
+          "title_original": "Severity filters for GitHub Copilot code review",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-09T22:36:10Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8354,
+      "importance": 0.8354,
+      "importance_score": 0.8354,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9078,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T22:36:10Z",
+      "latest_at": "2026-12-09T22:36:10Z",
+      "primary_item": {
+        "id": "0f0043d808f5f7701cc7715166a624cc16e35edd",
+        "title": "GitHub Copilot 代码审查的严重性过滤器 / Severity filters for GitHub Copilot code review",
+        "title_zh": "GitHub Copilot 代码审查的严重性过滤器",
+        "title_en": "Severity filters for GitHub Copilot code review",
+        "title_original": "Severity filters for GitHub Copilot code review",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -347,15 +347,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8422,
-      "importance": 0.8422,
-      "importance_score": 0.8422,
+      "score": 0.8347,
+      "importance": 0.8347,
+      "importance_score": 0.8347,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9901,
+        "recency": 0.9481,
         "story_heat": 0.0
       },
       "category": "official",
@@ -382,7 +382,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -467,15 +467,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8372,
-      "importance": 0.8372,
-      "importance_score": 0.8372,
+      "score": 0.8313,
+      "importance": 0.8313,
+      "importance_score": 0.8313,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7789,
+        "recency": 0.7459,
         "story_heat": 0.25
       },
       "category": "official",
@@ -503,7 +503,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -555,15 +555,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8376,
-      "importance": 0.8376,
-      "importance_score": 0.8376,
+      "score": 0.8309,
+      "importance": 0.8309,
+      "importance_score": 0.8309,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8753,
+        "recency": 0.8382,
         "story_heat": 0.0
       },
       "category": "official",
@@ -590,7 +590,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -642,15 +642,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8317,
-      "importance": 0.8317,
-      "importance_score": 0.8317,
+      "score": 0.8249,
+      "importance": 0.8249,
+      "importance_score": 0.8249,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.887,
+        "recency": 0.8494,
         "story_heat": 0.0
       },
       "category": "official",
@@ -677,7 +677,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -729,15 +729,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8248,
-      "importance": 0.8248,
-      "importance_score": 0.8248,
+      "score": 0.818,
+      "importance": 0.818,
+      "importance_score": 0.818,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8934,
+        "recency": 0.8555,
         "story_heat": 0.0
       },
       "category": "official",
@@ -764,7 +764,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -816,15 +816,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8214,
-      "importance": 0.8214,
-      "importance_score": 0.8214,
+      "score": 0.8147,
+      "importance": 0.8147,
+      "importance_score": 0.8147,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8743,
+        "recency": 0.8373,
         "story_heat": 0.0
       },
       "category": "official",
@@ -851,30 +851,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
-      "story_id": "story_5a46f7fcf270",
-      "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-      "url": "https://www.aibase.com/news/32809",
-      "primary_url": "https://www.aibase.com/news/32809",
+      "story_id": "story_5bd77837c950",
+      "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+      "url": "https://www.aibase.com/news/32819",
+      "primary_url": "https://www.aibase.com/news/32819",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
-          "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-          "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
+          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "title_zh": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
           "title_en": null,
-          "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "title_original": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32809",
+          "url": "https://www.aibase.com/news/32819",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -885,18 +885,18 @@
       ],
       "items": [
         {
-          "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
-          "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-          "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
+          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "title_zh": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
           "title_en": null,
-          "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "title_original": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32809",
+          "url": "https://www.aibase.com/news/32819",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -919,17 +919,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
+      "earliest_at": "2026-12-10T05:18:01.066940Z",
+      "latest_at": "2026-12-10T05:18:01.066940Z",
       "primary_item": {
-        "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
-        "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
-        "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+        "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
+        "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+        "title_zh": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
         "title_en": null,
-        "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+        "title_original": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32809",
+        "url": "https://www.aibase.com/news/32819",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -937,7 +937,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -989,15 +989,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8271,
-      "importance": 0.8271,
-      "importance_score": 0.8271,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8618,
+        "recency": 0.8253,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1024,7 +1024,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -1076,15 +1076,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8214,
-      "importance": 0.8214,
-      "importance_score": 0.8214,
+      "score": 0.8148,
+      "importance": 0.8148,
+      "importance_score": 0.8148,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8747,
+        "recency": 0.8376,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1111,30 +1111,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
-      "story_id": "story_4955f755ce5c",
-      "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
-      "url": "https://www.aibase.com/news/32812",
-      "primary_url": "https://www.aibase.com/news/32812",
+      "story_id": "story_cb634fc399ec",
+      "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+      "url": "https://www.aibase.com/news/32816",
+      "primary_url": "https://www.aibase.com/news/32816",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "be5855e7713bc7cd1a9b2bdc1cec34b455679520",
-          "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
-          "title_zh": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
           "title_en": null,
-          "title_original": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32812",
+          "url": "https://www.aibase.com/news/32816",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1145,18 +1145,18 @@
       ],
       "items": [
         {
-          "id": "be5855e7713bc7cd1a9b2bdc1cec34b455679520",
-          "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
-          "title_zh": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
           "title_en": null,
-          "title_original": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32812",
+          "url": "https://www.aibase.com/news/32816",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1179,17 +1179,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
+      "earliest_at": "2026-12-10T05:18:01.066940Z",
+      "latest_at": "2026-12-10T05:18:01.066940Z",
       "primary_item": {
-        "id": "be5855e7713bc7cd1a9b2bdc1cec34b455679520",
-        "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
-        "title_zh": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+        "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+        "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "title_zh": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
         "title_en": null,
-        "title_original": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+        "title_original": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32812",
+        "url": "https://www.aibase.com/news/32816",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1197,30 +1197,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
-      "story_id": "story_82939ab4176a",
-      "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-      "url": "https://www.aibase.com/news/32810",
-      "primary_url": "https://www.aibase.com/news/32810",
+      "story_id": "story_060afa3029b6",
+      "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+      "url": "https://www.aibase.com/news/32818",
+      "primary_url": "https://www.aibase.com/news/32818",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "09233303980fa8ca70667e1ac77b31dcc14c662a",
-          "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "title_zh": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+          "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
+          "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "title_zh": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
           "title_en": null,
-          "title_original": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+          "title_original": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32810",
+          "url": "https://www.aibase.com/news/32818",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1231,18 +1231,18 @@
       ],
       "items": [
         {
-          "id": "09233303980fa8ca70667e1ac77b31dcc14c662a",
-          "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-          "title_zh": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+          "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
+          "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "title_zh": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
           "title_en": null,
-          "title_original": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+          "title_original": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32810",
+          "url": "https://www.aibase.com/news/32818",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1265,17 +1265,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
+      "earliest_at": "2026-12-10T05:18:01.066940Z",
+      "latest_at": "2026-12-10T05:18:01.066940Z",
       "primary_item": {
-        "id": "09233303980fa8ca70667e1ac77b31dcc14c662a",
-        "title": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
-        "title_zh": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+        "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
+        "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+        "title_zh": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
         "title_en": null,
-        "title_original": "ChatGPT 连续两年登顶美区免费 iPhone 应用榜，Gemini 跃升至第二",
+        "title_original": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32810",
+        "url": "https://www.aibase.com/news/32818",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1283,30 +1283,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
-      "story_id": "story_3cb4d7fce8ce",
-      "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
-      "url": "https://www.aibase.com/news/32813",
-      "primary_url": "https://www.aibase.com/news/32813",
+      "story_id": "story_cc648c50db3e",
+      "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+      "url": "https://www.aibase.com/news/32820",
+      "primary_url": "https://www.aibase.com/news/32820",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
-          "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
-          "title_zh": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "id": "bccebc5bf52cd33562ff05710b47673a81806798",
+          "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+          "title_zh": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
           "title_en": null,
-          "title_original": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "title_original": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32813",
+          "url": "https://www.aibase.com/news/32820",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1317,18 +1317,18 @@
       ],
       "items": [
         {
-          "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
-          "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
-          "title_zh": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "id": "bccebc5bf52cd33562ff05710b47673a81806798",
+          "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+          "title_zh": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
           "title_en": null,
-          "title_original": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "title_original": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32813",
+          "url": "https://www.aibase.com/news/32820",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1351,17 +1351,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
+      "earliest_at": "2026-12-10T05:18:01.066940Z",
+      "latest_at": "2026-12-10T05:18:01.066940Z",
       "primary_item": {
-        "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
-        "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
-        "title_zh": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "id": "bccebc5bf52cd33562ff05710b47673a81806798",
+        "title": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
+        "title_zh": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
         "title_en": null,
-        "title_original": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "title_original": "蚂蚁数科发布“星澜计划2.0”:开放智能体工厂，AI生态再扩容",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32813",
+        "url": "https://www.aibase.com/news/32820",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1369,30 +1369,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
-      "story_id": "story_adcd4f1ba2dc",
-      "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
-      "url": "https://www.aibase.com/news/32814",
-      "primary_url": "https://www.aibase.com/news/32814",
+      "story_id": "story_73fcda5be361",
+      "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+      "url": "https://www.aibase.com/news/32817",
+      "primary_url": "https://www.aibase.com/news/32817",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
-          "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
-          "title_zh": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
           "title_en": null,
-          "title_original": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32814",
+          "url": "https://www.aibase.com/news/32817",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1403,18 +1403,18 @@
       ],
       "items": [
         {
-          "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
-          "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
-          "title_zh": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
           "title_en": null,
-          "title_original": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32814",
+          "url": "https://www.aibase.com/news/32817",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
+          "published_at": "2026-12-10T05:18:01.066940Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1437,17 +1437,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
+      "earliest_at": "2026-12-10T05:18:01.066940Z",
+      "latest_at": "2026-12-10T05:18:01.066940Z",
       "primary_item": {
-        "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
-        "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
-        "title_zh": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+        "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "title_zh": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
         "title_en": null,
-        "title_original": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "title_original": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32814",
+        "url": "https://www.aibase.com/news/32817",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1455,26 +1455,143 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
-      "story_id": "story_be40a355d16a",
-      "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
-      "url": "https://www.aibase.com/news/32815",
-      "primary_url": "https://www.aibase.com/news/32815",
+      "story_id": "story_a7174ed526ac",
+      "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "url": "https://github.com/langbot-app/LangBot",
+      "primary_url": "https://github.com/langbot-app/LangBot",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "1e6991bc725b6c2d50ee1a8e38f4ec9f57ea955e",
+          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "title_en": null,
+          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/langbot-app/LangBot",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4a41cd04e2a30cba5217d019ff768958a75f385c",
+          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "title_en": null,
+          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/langbot-app/LangBot",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending"
+      ],
+      "items": [
+        {
+          "id": "1e6991bc725b6c2d50ee1a8e38f4ec9f57ea955e",
+          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "title_en": null,
+          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/langbot-app/LangBot",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "4a41cd04e2a30cba5217d019ff768958a75f385c",
+          "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "title_en": null,
+          "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/langbot-app/LangBot",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6192,
+      "importance": 0.6192,
+      "importance_score": 0.6192,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5112,
+        "source_tier": 0.54,
+        "ai_relevance": 0.71,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-09T11:17:58.813629Z",
+      "latest_at": "2026-12-10T05:18:01.066940Z",
+      "primary_item": {
+        "id": "1e6991bc725b6c2d50ee1a8e38f4ec9f57ea955e",
+        "title": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "title_zh": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "title_en": null,
+        "title_original": "langbot-app/LangBot — Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/langbot-app/LangBot",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T05:21:50.884660Z"
+      }
+    },
+    {
+      "story_id": "story_5a46f7fcf270",
+      "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+      "url": "https://www.aibase.com/news/32809",
+      "primary_url": "https://www.aibase.com/news/32809",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "79935e04749f94b5f8255dc260213a12b894f621",
-          "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
-          "title_zh": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
+          "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
           "title_en": null,
-          "title_original": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32815",
+          "url": "https://www.aibase.com/news/32809",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1489,14 +1606,14 @@
       ],
       "items": [
         {
-          "id": "79935e04749f94b5f8255dc260213a12b894f621",
-          "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
-          "title_zh": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
+          "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+          "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
           "title_en": null,
-          "title_original": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32815",
+          "url": "https://www.aibase.com/news/32809",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1507,15 +1624,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1526,14 +1643,14 @@
       "earliest_at": "2026-12-10T02:18:02.041548Z",
       "latest_at": "2026-12-10T02:18:02.041548Z",
       "primary_item": {
-        "id": "79935e04749f94b5f8255dc260213a12b894f621",
-        "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
-        "title_zh": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "id": "f53846652a0b142f1816a7c8b6561cd1b9cd2db2",
+        "title": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
+        "title_zh": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
         "title_en": null,
-        "title_original": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "title_original": "Anthropic推出Claude全新探索页面，支持企业内部共享与复用AI作品",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32815",
+        "url": "https://www.aibase.com/news/32809",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1541,7 +1658,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
+      }
+    },
+    {
+      "story_id": "story_045dd64e11d1",
+      "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "primary_url": "https://www.producthunt.com/products/switch-11",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
+          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
+          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "summary": "Your AI agents are now teammates in Slack or Teams",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-09T19:28:51Z",
+          "updated_at": "2026-12-10T05:17:13Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
+          "title": "Switch AI",
+          "title_zh": null,
+          "title_en": "Switch AI",
+          "title_original": "Switch AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-09T14:21:26.872000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
+          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
+          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+          "summary": "Your AI agents are now teammates in Slack or Teams",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-11-09T19:28:51Z",
+          "updated_at": "2026-12-10T05:17:13Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
+          "title": "Switch AI",
+          "title_zh": null,
+          "title_en": "Switch AI",
+          "title_original": "Switch AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/switch-11",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-09T14:21:26.872000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9998,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-09T14:21:26.872000Z",
+      "latest_at": "2026-12-10T05:17:13Z",
+      "primary_item": {
+        "id": "4def5a7e0d039f20a898734cfef035679c53236b",
+        "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
+        "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
+        "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+        "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
+        "summary": "Your AI agents are now teammates in Slack or Teams",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/switch-11",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     },
     {
@@ -1626,15 +1861,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5971,
-      "importance": 0.5971,
-      "importance_score": 0.5971,
+      "score": 0.59,
+      "importance": 0.59,
+      "importance_score": 0.59,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.5,
         "ai_relevance": 0.71,
-        "recency": 0.9263,
+        "recency": 0.887,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1659,211 +1894,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
-      }
-    },
-    {
-      "story_id": "story_045dd64e11d1",
-      "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-      "url": "https://www.producthunt.com/products/switch-11",
-      "primary_url": "https://www.producthunt.com/products/switch-11",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "summary": "Your AI agents are now teammates in Slack or Teams",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-09T19:28:51Z",
-          "updated_at": "2026-12-10T02:21:21Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
-          "title": "Switch AI",
-          "title_zh": null,
-          "title_en": "Switch AI",
-          "title_original": "Switch AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T14:21:26.872000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-          "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-          "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-          "summary": "Your AI agents are now teammates in Slack or Teams",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-11-09T19:28:51Z",
-          "updated_at": "2026-12-10T02:21:21Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "9013ff48a35499a82c346bdcb36c2a207bd594da",
-          "title": "Switch AI",
-          "title_zh": null,
-          "title_en": "Switch AI",
-          "title_original": "Switch AI",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/switch-11",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-09T14:21:26.872000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-09T14:21:26.872000Z",
-      "latest_at": "2026-12-10T02:21:21Z",
-      "primary_item": {
-        "id": "4def5a7e0d039f20a898734cfef035679c53236b",
-        "title": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友 / Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "title_zh": "切换 AI — 您的 AI 代理现在是 Slack 或 Teams 中的队友",
-        "title_en": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "title_original": "Switch AI — Your AI agents are now teammates in Slack or Teams",
-        "summary": "Your AI agents are now teammates in Slack or Teams",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/switch-11",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
-      }
-    },
-    {
-      "story_id": "story_9170080f0352",
-      "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-      "url": "https://www.aibase.com/news/32808",
-      "primary_url": "https://www.aibase.com/news/32808",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8ac3909bcf42039c8a8967c015176c24cb3cc81c",
-          "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_zh": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_en": null,
-          "title_original": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32808",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8ac3909bcf42039c8a8967c015176c24cb3cc81c",
-          "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_zh": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "title_en": null,
-          "title_original": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32808",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-10T02:18:02.041548Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T02:18:02.041548Z",
-      "latest_at": "2026-12-10T02:18:02.041548Z",
-      "primary_item": {
-        "id": "8ac3909bcf42039c8a8967c015176c24cb3cc81c",
-        "title": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-        "title_zh": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-        "title_en": null,
-        "title_original": "回归掌舵后仅领1美元年薪，英伟达重构高管薪酬体系释放什么信号?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32808",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-10T02:22:01.510119Z"
+        "scored_at": "2026-12-10T05:21:50.884660Z"
       }
     }
   ]
