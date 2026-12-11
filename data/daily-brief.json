@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:18:25.625474Z",
+  "generated_at": "2026-12-11T23:18:22.951158Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -85,15 +85,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8816,
-      "importance": 0.8816,
-      "importance_score": 0.8816,
+      "score": 0.8741,
+      "importance": 0.8741,
+      "importance_score": 0.8741,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9813,
+        "recency": 0.9397,
         "story_heat": 0.25
       },
       "category": "official",
@@ -121,7 +121,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -237,15 +237,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8703,
-      "importance": 0.8703,
-      "importance_score": 0.8703,
+      "score": 0.8646,
+      "importance": 0.8646,
+      "importance_score": 0.8646,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.7458,
+        "recency": 0.7142,
         "story_heat": 0.5
       },
       "category": "official",
@@ -273,7 +273,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -325,15 +325,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8307,
-      "importance": 0.8307,
-      "importance_score": 0.8307,
+      "score": 0.8236,
+      "importance": 0.8236,
+      "importance_score": 0.8236,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9261,
+        "recency": 0.8869,
         "story_heat": 0.0
       },
       "category": "official",
@@ -360,7 +360,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -412,15 +412,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8143,
-      "importance": 0.8143,
-      "importance_score": 0.8143,
+      "score": 0.8086,
+      "importance": 0.8086,
+      "importance_score": 0.8086,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7458,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -447,94 +447,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
-      }
-    },
-    {
-      "story_id": "story_18247c4ad2f2",
-      "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "primary_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "title_zh": "2026年5月GitHub安全事件更新",
-          "title_en": "Update on the May 2026 GitHub security incident",
-          "title_original": "Update on the May 2026 GitHub security incident",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T22:01:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-          "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-          "title_zh": "2026年5月GitHub安全事件更新",
-          "title_en": "Update on the May 2026 GitHub security incident",
-          "title_original": "Update on the May 2026 GitHub security incident",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T22:01:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7945,
-      "importance": 0.7945,
-      "importance_score": 0.7945,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7249,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-10T22:01:44Z",
-      "latest_at": "2026-12-10T22:01:44Z",
-      "primary_item": {
-        "id": "798fdeec07cb8df2b64f5ff0de986eefec975dac",
-        "title": "2026年5月GitHub安全事件更新 / Update on the May 2026 GitHub security incident",
-        "title_zh": "2026年5月GitHub安全事件更新",
-        "title_en": "Update on the May 2026 GitHub security incident",
-        "title_original": "Update on the May 2026 GitHub security incident",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -586,15 +499,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8143,
-      "importance": 0.8143,
-      "importance_score": 0.8143,
+      "score": 0.8086,
+      "importance": 0.8086,
+      "importance_score": 0.8086,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7458,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -621,7 +534,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -673,15 +586,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8143,
-      "importance": 0.8143,
-      "importance_score": 0.8143,
+      "score": 0.8086,
+      "importance": 0.8086,
+      "importance_score": 0.8086,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7458,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -708,7 +621,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -760,15 +673,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8783,
+        "recency": 0.841,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -793,7 +706,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -845,15 +758,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7325,
+      "importance": 0.7325,
+      "importance_score": 0.7325,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8408,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -878,7 +791,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -930,15 +843,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7325,
+      "importance": 0.7325,
+      "importance_score": 0.7325,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8408,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -963,7 +876,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -1015,15 +928,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7325,
+      "importance": 0.7325,
+      "importance_score": 0.7325,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8408,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1048,7 +961,223 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
+      }
+    },
+    {
+      "story_id": "story_f6a5484a3978",
+      "title": "大规模进化策略：超越强化学习的 LLM 微调",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "primary_url": "https://arxiv.org/abs/2509.24372",
+      "source": "arxiv.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": null,
+          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：LLM微调超越强化学习",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "21a10037e4b15058a9cfb6eb23e5d2ffb527eb62",
+          "title": "我们可能不再需要反向传播来微调LLM / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_zh": "我们可能不再需要反向传播来微调LLM",
+          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "arxiv.org",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": null,
+          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_zh": "大规模进化策略：LLM微调超越强化学习",
+          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "0834b3488d2ea481a2a6ebbfc4a4580320fce543",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调 / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "21a10037e4b15058a9cfb6eb23e5d2ffb527eb62",
+          "title": "我们可能不再需要反向传播来微调LLM / We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_zh": "我们可能不再需要反向传播来微调LLM",
+          "title_en": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "title_original": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6147,
+      "importance": 0.6147,
+      "importance_score": 0.6147,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9662,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T17:12:56Z",
+      "latest_at": "2026-12-11T20:55:29.693000Z",
+      "primary_item": {
+        "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+        "title": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
+        "title_en": null,
+        "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://arxiv.org/abs/2509.24372",
+        "source": "arxiv.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -1100,15 +1229,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7325,
+      "importance": 0.7325,
+      "importance_score": 0.7325,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8408,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1133,7 +1262,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -1316,15 +1445,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.6039,
-      "importance": 0.6039,
-      "importance_score": 0.6039,
+      "score": 0.5969,
+      "importance": 0.5969,
+      "importance_score": 0.5969,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9059,
+        "recency": 0.8675,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1349,7 +1478,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -1373,7 +1502,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-11T00:59:43Z",
-          "updated_at": "2026-12-11T20:21:15Z",
+          "updated_at": "2026-12-11T23:20:46Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1412,7 +1541,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-11T00:59:43Z",
-          "updated_at": "2026-12-11T20:21:15Z",
+          "updated_at": "2026-12-11T23:20:46Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1450,7 +1579,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-11T19:55:43.848000Z",
-      "latest_at": "2026-12-11T20:21:15Z",
+      "latest_at": "2026-12-11T23:20:46Z",
       "primary_item": {
         "id": "ac2ef80d9b6d084b1648d522274be49a9aa7609e",
         "title": "Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work",
@@ -1467,124 +1596,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
-      }
-    },
-    {
-      "story_id": "story_1259bfc9ff85",
-      "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "primary_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "db3b51e9890ecd73b936e687ca2a25010c727a33",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-10T21:59:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e80760c3e01ab5a7648d0ee06f3162f280fa1964",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:59:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "The Verge"
-      ],
-      "items": [
-        {
-          "id": "db3b51e9890ecd73b936e687ca2a25010c727a33",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-10T21:59:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e80760c3e01ab5a7648d0ee06f3162f280fa1964",
-          "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-          "title_en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "title_original": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:59:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5909,
-      "importance": 0.5909,
-      "importance_score": 0.5909,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5328,
-        "source_tier": 0.58,
-        "ai_relevance": 0.74,
-        "recency": 0.7246,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-10T21:59:56Z",
-      "latest_at": "2026-12-10T21:59:56Z",
-      "primary_item": {
-        "id": "db3b51e9890ecd73b936e687ca2a25010c727a33",
-        "title": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天 / The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "title_zh": "HomeView 的首次重大更新可让您与 ChatGPT 和 Claude 等 AI 助手聊天",
-        "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "title_original": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-        "source": "The Verge",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -1636,15 +1648,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7325,
+      "importance": 0.7325,
+      "importance_score": 0.7325,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8408,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1669,7 +1681,191 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
+      }
+    },
+    {
+      "story_id": "story_add9aae3ddd7",
+      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": null,
+          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T17:43:41.901000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T16:36:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ef2c1f1bfe8e615e56bfb2f2d3429bd747cbd2cc",
+          "title": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_zh": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭",
+          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855390",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T16:36:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T16:36:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": null,
+          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T17:43:41.901000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T16:36:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "ef2c1f1bfe8e615e56bfb2f2d3429bd747cbd2cc",
+          "title": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_zh": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭",
+          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50855390",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T16:36:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T16:36:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5819,
+      "importance": 0.5819,
+      "importance_score": 0.5819,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9226,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-11T16:36:22Z",
+      "latest_at": "2026-12-11T17:43:41.901000Z",
+      "primary_item": {
+        "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+        "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "title_en": null,
+        "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -1820,15 +2016,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.582,
-      "importance": 0.582,
-      "importance_score": 0.582,
+      "score": 0.575,
+      "importance": 0.575,
+      "importance_score": 0.575,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9234,
+        "recency": 0.8843,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1853,62 +2049,62 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
-      "story_id": "story_add9aae3ddd7",
-      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
+      "story_id": "story_c124c3f18c8c",
+      "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "primary_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T21:12:51Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "id": "210c15165b0885c899539b19a5262a441cc1fede",
+          "title": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍 / OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_zh": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍",
+          "title_en": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_original": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-11T16:36:22Z",
+          "published_at": "2026-12-11T21:12:51Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "ef2c1f1bfe8e615e56bfb2f2d3429bd747cbd2cc",
-          "title": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "id": "66b0971d2f870f040e6c164062e18323dc8eff80",
+          "title": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍 / OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_zh": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍",
+          "title_en": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_original": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855390",
+          "url": "https://news.ycombinator.com/item?id=50859326",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-11T16:36:22Z",
+          "published_at": "2026-12-11T21:12:51Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1916,95 +2112,95 @@
       "source_count": 3,
       "source_names": [
         "Hacker News",
-        "hackernews",
-        "twitter.com"
+        "Hacker News · 24h最热",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+          "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+          "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T21:12:51Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "id": "210c15165b0885c899539b19a5262a441cc1fede",
+          "title": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍 / OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_zh": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍",
+          "title_en": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_original": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-11T16:36:22Z",
+          "published_at": "2026-12-11T21:12:51Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "ef2c1f1bfe8e615e56bfb2f2d3429bd747cbd2cc",
-          "title": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭 / Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_zh": "Claude怀疑我正在从 Kindle 图书（我拥有的）中删除 DRM 并自行关闭",
-          "title_en": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "id": "66b0971d2f870f040e6c164062e18323dc8eff80",
+          "title": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍 / OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_zh": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍",
+          "title_en": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "title_original": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855390",
+          "url": "https://news.ycombinator.com/item?id=50859326",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-11T16:36:22Z",
+          "published_at": "2026-12-11T21:12:51Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5642,
-      "importance": 0.5642,
-      "importance_score": 0.5642,
+      "score": 0.5654,
+      "importance": 0.5654,
+      "importance_score": 0.5654,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9634,
+        "recency": 0.9702,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-11T16:36:22Z",
-      "latest_at": "2026-12-11T17:43:41.901000Z",
+      "earliest_at": "2026-12-11T21:12:51Z",
+      "latest_at": "2026-12-11T21:12:51Z",
       "primary_item": {
-        "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-        "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "title_en": null,
-        "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+        "id": "ae7adcbe29a0309009d82513b9ce8ee2b686505e",
+        "title": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+        "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "title_original": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -2028,7 +2224,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-09T20:23:10Z",
-          "updated_at": "2026-12-11T20:20:05Z",
+          "updated_at": "2026-12-11T23:19:06Z",
           "recency_basis": "updated_at"
         },
         {
@@ -2067,7 +2263,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-09T20:23:10Z",
-          "updated_at": "2026-12-11T20:20:05Z",
+          "updated_at": "2026-12-11T23:19:06Z",
           "recency_basis": "updated_at"
         },
         {
@@ -2105,7 +2301,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-11T13:54:42.419000Z",
-      "latest_at": "2026-12-11T20:20:05Z",
+      "latest_at": "2026-12-11T23:19:06Z",
       "primary_item": {
         "id": "3a83bfb4b6c327c0ca885877c9ffd75b4e21ca62",
         "title": "Claude Explore — 查找、重新混合并分享人们与 Claude 一起创作的作品 / Claude Explore — Find, remix, and share what people make with Claude",
@@ -2122,7 +2318,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     },
     {
@@ -2174,15 +2370,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7389,
-      "importance": 0.7389,
-      "importance_score": 0.7389,
+      "score": 0.7325,
+      "importance": 0.7325,
+      "importance_score": 0.7325,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8408,
+        "recency": 0.8052,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2207,7 +2403,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-11T20:22:17.017146Z"
+        "scored_at": "2026-12-11T23:22:10.530645Z"
       }
     }
   ]
