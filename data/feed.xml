@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:18:22 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:18:58 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed.xml"/>
 <item>
 <title>Introducing GPT‑6.3 Astra</title>
@@ -16,12 +16,12 @@
 <pubDate>Fri, 11 Dec 2026 19:19:47 +0000</pubDate>
 </item>
 <item>
-<title>Codex CLI 0.176.1</title>
-<link>https://developers.openai.com/codex/changelog</link>
-<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
-<description>OpenAI Codex Changelog</description>
+<title>GPT-6.3 Astra in GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 00:36:06 +0000</pubDate>
 </item>
 <item>
 <title>Easing power grid congestion</title>
@@ -32,28 +32,12 @@
 <pubDate>Fri, 11 Dec 2026 14:59:34 +0000</pubDate>
 </item>
 <item>
-<title>从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制 / Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
-<link>https://huggingface.co/blog/hf-s3ream</link>
-<guid isPermaLink="true">https://huggingface.co/blog/hf-s3ream</guid>
-<description>Hugging Face Blog</description>
+<title>GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting</title>
+<link>https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga</guid>
+<description>GitHub Changelog</description>
 <category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug / How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
-<link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
-<description>OpenAI News</description>
-<category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>群体、独奏、留言板和 Artifactory：什么时候让群体说话有帮助？ / Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
-<link>https://huggingface.co/blog/training-swarms-part-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/training-swarms-part-2</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 00:11:13 +0000</pubDate>
 </item>
 <item>
 <title>AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖</title>
@@ -88,6 +72,14 @@
 <pubDate>Fri, 11 Dec 2026 08:17:59 +0000</pubDate>
 </item>
 <item>
+<title>GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分</title>
+<link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+<guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
+<description>artificialanalysis.ai</description>
+<category>多源热议</category>
+<pubDate>Fri, 11 Dec 2026 23:19:27 +0000</pubDate>
+</item>
+<item>
 <title>大规模进化策略：超越强化学习的 LLM 微调</title>
 <link>https://arxiv.org/abs/2509.24372</link>
 <guid isPermaLink="true">https://arxiv.org/abs/2509.24372</guid>
@@ -104,20 +96,20 @@
 <pubDate>Fri, 11 Dec 2026 08:17:59 +0000</pubDate>
 </item>
 <item>
+<title>Altertable.ai — 让您的公司数据发挥作用的代理平台 / Altertable.ai — The agentic platform that puts your company data to work</title>
+<link>https://www.producthunt.com/products/altertable</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/altertable</guid>
+<description>The agentic platform that puts your company data to work（Product Hunt）</description>
+<category>值得关注</category>
+<pubDate>Sat, 12 Dec 2026 02:18:50 +0000</pubDate>
+</item>
+<item>
 <title>Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型</title>
 <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
 <guid isPermaLink="true">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
 <description>impidev.substack.com</description>
 <category>多源热议</category>
 <pubDate>Fri, 11 Dec 2026 13:27:41 +0000</pubDate>
-</item>
-<item>
-<title>Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work</title>
-<link>https://www.producthunt.com/products/claude</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Proactive AI agent for work（Product Hunt）</description>
-<category>值得关注</category>
-<pubDate>Fri, 11 Dec 2026 23:20:46 +0000</pubDate>
 </item>
 <item>
 <title>网易有道CEO周枫:AI从对话问答工具变成“生产力AI”</title>
@@ -144,20 +136,12 @@
 <pubDate>Fri, 11 Dec 2026 14:47:30 +0000</pubDate>
 </item>
 <item>
-<title>GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍 / GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
-<link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
-<guid isPermaLink="true">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
-<description>Hacker News · 24h最热</description>
-<category>多源热议</category>
-<pubDate>Fri, 11 Dec 2026 21:12:51 +0000</pubDate>
-</item>
-<item>
-<title>Claude Explore — 查找、重新混合并分享人们与 Claude 一起创作的作品 / Claude Explore — Find, remix, and share what people make with Claude</title>
-<link>https://www.producthunt.com/products/claude-explore</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude-explore</guid>
-<description>Find, remix, and share what people make with Claude（Product Hunt）</description>
+<title>Claude Duet — 主动式 AI 工作代理 / Claude Duet — Proactive AI agent for work</title>
+<link>https://www.producthunt.com/products/claude</link>
+<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
+<description>Proactive AI agent for work（Product Hunt）</description>
 <category>值得关注</category>
-<pubDate>Fri, 11 Dec 2026 23:19:06 +0000</pubDate>
+<pubDate>Sat, 12 Dec 2026 02:21:44 +0000</pubDate>
 </item>
 <item>
 <title>超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御</title>
@@ -166,6 +150,22 @@
 <description>AIbase</description>
 <category>行业动态</category>
 <pubDate>Fri, 11 Dec 2026 08:17:59 +0000</pubDate>
+</item>
+<item>
+<title>Ask HN: 学习 AI 的技术书籍？</title>
+<link>https://news.ycombinator.com/item?id=50854831</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=50854831</guid>
+<description>news.ycombinator.com</description>
+<category>值得关注</category>
+<pubDate>Sat, 12 Dec 2026 00:55:28 +0000</pubDate>
+</item>
+<item>
+<title>OpenFace——开源 AI 模型的永久档案库</title>
+<link>https://openface.co</link>
+<guid isPermaLink="true">https://openface.co</guid>
+<description>openface.co</description>
+<category>多源热议</category>
+<pubDate>Fri, 11 Dec 2026 13:59:47 +0000</pubDate>
 </item>
 </channel>
 </rss>
