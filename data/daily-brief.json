@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:19:08.666581Z",
+  "generated_at": "2026-12-13T14:17:28.789762Z",
   "window_hours": 24,
   "total_items": 9,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8168,
-      "importance": 0.8168,
-      "importance_score": 0.8168,
+      "score": 0.8107,
+      "importance": 0.8107,
+      "importance_score": 0.8107,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8044,
+        "recency": 0.7706,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
@@ -139,21 +139,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7507,
-      "importance": 0.7507,
-      "importance_score": 0.7507,
+      "score": 0.7439,
+      "importance": 0.7439,
+      "importance_score": 0.7439,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9061,
+        "recency": 0.8681,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-13T04:29:36Z",
       "latest_at": "2026-12-13T04:29:36Z",
@@ -173,7 +172,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
@@ -291,15 +290,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6453,
-      "importance": 0.6453,
-      "importance_score": 0.6453,
+      "score": 0.6395,
+      "importance": 0.6395,
+      "importance_score": 0.6395,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.7727,
+        "recency": 0.7403,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -324,7 +323,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
+      }
+    },
+    {
+      "story_id": "story_0a4518227ed1",
+      "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "primary_url": "https://www.producthunt.com/products/gemini-6",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
+          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "summary": "Google's speech-to-text for live calls and long recordings",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-10T17:12:43Z",
+          "updated_at": "2026-12-13T14:15:42Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
+          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
+          "title_zh": "Gemini 转录 1 和直播 1",
+          "title_en": "Gemini Transcribe 1 & Live 1",
+          "title_original": "Gemini Transcribe 1 & Live 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T14:03:27.411000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+          "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
+          "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+          "summary": "Google's speech-to-text for live calls and long recordings",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-10T17:12:43Z",
+          "updated_at": "2026-12-13T14:15:42Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "cab2e8316d104a924a8aac92c0560b8d8c19ea03",
+          "title": "Gemini 转录 1 和直播 1 / Gemini Transcribe 1 & Live 1",
+          "title_zh": "Gemini 转录 1 和直播 1",
+          "title_en": "Gemini Transcribe 1 & Live 1",
+          "title_original": "Gemini Transcribe 1 & Live 1",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/gemini-6",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T14:03:27.411000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5941,
+      "importance": 0.5941,
+      "importance_score": 0.5941,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9996,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T14:03:27.411000Z",
+      "latest_at": "2026-12-13T14:15:42Z",
+      "primary_item": {
+        "id": "a4a0b3f5abfc3aa84b61855874440fd7ae8291ff",
+        "title": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能 / Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "title_zh": "Gemini Transcribe 1 & Live 1 — Google 用于实时通话和长时间录音的语音转文本功能",
+        "title_en": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "title_original": "Gemini Transcribe 1 & Live 1 — Google's speech-to-text for live calls and long recordings",
+        "summary": "Google's speech-to-text for live calls and long recordings",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/gemini-6",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
@@ -409,15 +526,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5866,
+      "importance": 0.5866,
+      "importance_score": 0.5866,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.958,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -442,46 +559,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
-      "story_id": "story_9d3761ec6cef",
-      "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
+      "story_id": "story_4d7e49ca19d1",
+      "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "primary_url": "https://www.producthunt.com/products/free-ai-mastering",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
-          "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-          "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
-          "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-          "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-          "summary": "OpenAI's new flagship that sees, hears and works for hours",
+          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
+          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "summary": "AI mastering that runs in your browser – no upload to master",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-11T21:25:35Z",
-          "updated_at": "2026-12-13T08:00:28Z",
+          "published_at": "2026-12-12T06:51:14Z",
+          "updated_at": "2026-12-13T14:12:11Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
+          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
+          "title": "免费 AI 母带制作 / Free AI Mastering",
+          "title_zh": "免费 AI 母带制作",
+          "title_en": "Free AI Mastering",
+          "title_original": "Free AI Mastering",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T14:00:49.471000Z",
+          "published_at": "2026-12-13T14:03:27.411000Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -493,66 +610,66 @@
       ],
       "items": [
         {
-          "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
-          "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-          "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
-          "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-          "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-          "summary": "OpenAI's new flagship that sees, hears and works for hours",
+          "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+          "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
+          "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+          "summary": "AI mastering that runs in your browser – no upload to master",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-11T21:25:35Z",
-          "updated_at": "2026-12-13T08:00:28Z",
+          "published_at": "2026-12-12T06:51:14Z",
+          "updated_at": "2026-12-13T14:12:11Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "94aa1d4f366d37994f5d82b9657c45ff57d392bd",
-          "title": "GPT-6.3 Astra",
-          "title_zh": null,
-          "title_en": "GPT-6.3 Astra",
-          "title_original": "GPT-6.3 Astra",
+          "id": "cd28846616fb429a4e1b6af040d78609e3f23a97",
+          "title": "免费 AI 母带制作 / Free AI Mastering",
+          "title_zh": "免费 AI 母带制作",
+          "title_en": "Free AI Mastering",
+          "title_original": "Free AI Mastering",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/openai",
+          "url": "https://www.producthunt.com/products/free-ai-mastering",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-12T14:00:49.471000Z",
+          "published_at": "2026-12-13T14:03:27.411000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5858,
-      "importance": 0.5858,
-      "importance_score": 0.5858,
+      "score": 0.594,
+      "importance": 0.594,
+      "importance_score": 0.594,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9533,
+        "recency": 0.9987,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-12T14:00:49.471000Z",
-      "latest_at": "2026-12-13T08:00:28Z",
+      "earliest_at": "2026-12-13T14:03:27.411000Z",
+      "latest_at": "2026-12-13T14:12:11Z",
       "primary_item": {
-        "id": "4f9e3cacb089276ea5a61732200f39259b90ceff",
-        "title": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时 / GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-        "title_zh": "GPT-6.3 Astra — OpenAI 的新旗舰，可观看、聆听和工作数小时",
-        "title_en": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-        "title_original": "GPT-6.3 Astra — OpenAI's new flagship that sees, hears and works for hours",
-        "summary": "OpenAI's new flagship that sees, hears and works for hours",
+        "id": "b35313e3f2b97cf42e1db2fa58334090e8c28b04",
+        "title": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带 / Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "title_zh": "免费 AI 母带处理 — 在浏览器中运行的 AI 母带处理 — 无需上传母带",
+        "title_en": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "title_original": "Free AI Mastering — AI mastering that runs in your browser – no upload to master",
+        "summary": "AI mastering that runs in your browser – no upload to master",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/openai",
+        "url": "https://www.producthunt.com/products/free-ai-mastering",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -560,7 +677,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
@@ -678,15 +795,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5457,
-      "importance": 0.5457,
-      "importance_score": 0.5457,
+      "score": 0.5392,
+      "importance": 0.5392,
+      "importance_score": 0.5392,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8606,
+        "recency": 0.8245,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -711,7 +828,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
@@ -829,15 +946,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5433,
-      "importance": 0.5433,
-      "importance_score": 0.5433,
+      "score": 0.5369,
+      "importance": 0.5369,
+      "importance_score": 0.5369,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8475,
+        "recency": 0.8119,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -862,125 +979,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
-      }
-    },
-    {
-      "story_id": "story_a195aa0d2e2e",
-      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "primary_url": "https://github.com/CopilotKit/OpenBot",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "ab5f3af74ac8b5fa02c6101bc95247722d292b7d",
-          "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "title_zh": null,
-          "title_en": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "title_original": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5d41f9f068f5a70f148e2b0e952ad795544ded88",
-          "title": "CopilotKit /      OpenBot",
-          "title_zh": null,
-          "title_en": "CopilotKit /      OpenBot",
-          "title_original": "CopilotKit /      OpenBot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T13:57:00.366000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "ab5f3af74ac8b5fa02c6101bc95247722d292b7d",
-          "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "title_zh": null,
-          "title_en": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "title_original": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5d41f9f068f5a70f148e2b0e952ad795544ded88",
-          "title": "CopilotKit /      OpenBot",
-          "title_zh": null,
-          "title_en": "CopilotKit /      OpenBot",
-          "title_original": "CopilotKit /      OpenBot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/CopilotKit/OpenBot",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T13:57:00.366000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5471,
-      "importance": 0.5471,
-      "importance_score": 0.5471,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.7382,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T13:57:00.366000Z",
-      "latest_at": "2026-12-12T14:18:06.113715Z",
-      "primary_item": {
-        "id": "ab5f3af74ac8b5fa02c6101bc95247722d292b7d",
-        "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-        "title_zh": null,
-        "title_en": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-        "title_original": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-        "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/CopilotKit/OpenBot",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     },
     {
@@ -1065,15 +1064,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5076,
-      "importance": 0.5076,
-      "importance_score": 0.5076,
+      "score": 0.5016,
+      "importance": 0.5016,
+      "importance_score": 0.5016,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7877,
+        "recency": 0.7546,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1098,7 +1097,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-13T11:22:46.016034Z"
+        "scored_at": "2026-12-13T14:21:17.511894Z"
       }
     }
   ]
