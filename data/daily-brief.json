@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:18:00.329035Z",
+  "generated_at": "2026-12-15T02:19:00.667041Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8887,
-      "importance": 0.8887,
-      "importance_score": 0.8887,
+      "score": 0.8816,
+      "importance": 0.8816,
+      "importance_score": 0.8816,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9263,
+        "recency": 0.8868,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -206,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8562,
-      "importance": 0.8562,
-      "importance_score": 0.8562,
+      "score": 0.8487,
+      "importance": 0.8487,
+      "importance_score": 0.8487,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.979,
+        "recency": 0.9372,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -293,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8361,
-      "importance": 0.8361,
-      "importance_score": 0.8361,
+      "score": 0.8287,
+      "importance": 0.8287,
+      "importance_score": 0.8287,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9559,
+        "recency": 0.9152,
         "story_heat": 0.0
       },
       "category": "official",
@@ -328,94 +328,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
-      }
-    },
-    {
-      "story_id": "story_4682101ef5bf",
-      "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "2b888eba37149995506846392b5fa23e0076d267",
-          "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-          "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-          "title_en": "Skydive in the ChatGPT desktop app for Mac",
-          "title_original": "Skydive in the ChatGPT desktop app for Mac",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8186,
-      "importance": 0.8186,
-      "importance_score": 0.8186,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.7143,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "2b888eba37149995506846392b5fa23e0076d267",
-        "title": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive / Skydive in the ChatGPT desktop app for Mac",
-        "title_zh": "适用于 Mac 的 ChatGPT 桌面应用中的 Skydive",
-        "title_en": "Skydive in the ChatGPT desktop app for Mac",
-        "title_original": "Skydive in the ChatGPT desktop app for Mac",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -467,15 +380,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8436,
-      "importance": 0.8436,
-      "importance_score": 0.8436,
+      "score": 0.8363,
+      "importance": 0.8363,
+      "importance_score": 0.8363,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9535,
+        "recency": 0.9128,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,7 +415,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -554,15 +467,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8317,
-      "importance": 0.8317,
-      "importance_score": 0.8317,
+      "score": 0.8245,
+      "importance": 0.8245,
+      "importance_score": 0.8245,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9315,
+        "recency": 0.8918,
         "story_heat": 0.0
       },
       "category": "official",
@@ -589,94 +502,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
-      }
-    },
-    {
-      "story_id": "story_efc6b6dd5e58",
-      "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-          "title_zh": "聊天和工作现在集中在一处",
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "items": [
-        {
-          "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-          "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-          "title_zh": "聊天和工作现在集中在一处",
-          "title_en": "Chat and Work are now in one place",
-          "title_original": "Chat and Work are now in one place",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8146,
-      "importance": 0.8146,
-      "importance_score": 0.8146,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.7143,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
-      "primary_item": {
-        "id": "61efa2950d855e3bdc7abcce33ae929fbec07c18",
-        "title": "聊天和工作现在集中在一处 / Chat and Work are now in one place",
-        "title_zh": "聊天和工作现在集中在一处",
-        "title_en": "Chat and Work are now in one place",
-        "title_original": "Chat and Work are now in one place",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -728,15 +554,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8387,
-      "importance": 0.8387,
-      "importance_score": 0.8387,
+      "score": 0.8316,
+      "importance": 0.8316,
+      "importance_score": 0.8316,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9263,
+        "recency": 0.8868,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,7 +589,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
+      }
+    },
+    {
+      "story_id": "story_6a64ff5acd1d",
+      "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+      "url": "https://www.aibase.com/news/32893",
+      "primary_url": "https://www.aibase.com/news/32893",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_en": null,
+          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32893",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T02:19:00.667041Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+          "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "title_en": null,
+          "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32893",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T02:19:00.667041Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
+      "primary_item": {
+        "id": "a9639be9bbb58f79a5fc9836766622f3082227fa",
+        "title": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "title_zh": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "title_en": null,
+        "title_original": "Apple 智能15日在华正式上线:接入阿里巴巴千问，覆盖 iPhone、iPad 与 Mac",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32893",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -815,15 +727,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8309,
-      "importance": 0.8309,
-      "importance_score": 0.8309,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9272,
+        "recency": 0.8877,
         "story_heat": 0.0
       },
       "category": "official",
@@ -850,30 +762,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
-      "story_id": "story_2d13bad573f4",
-      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-      "url": "https://www.aibase.com/news/32886",
-      "primary_url": "https://www.aibase.com/news/32886",
+      "story_id": "story_49f1afbe05e1",
+      "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+      "url": "https://www.aibase.com/news/32894",
+      "primary_url": "https://www.aibase.com/news/32894",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32894",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T11:17:59.606447Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -884,50 +796,51 @@
       ],
       "items": [
         {
-          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-          "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "id": "6570f808726fbff00cf123548e4378a837c075d0",
+          "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+          "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
           "title_en": null,
-          "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32886",
+          "url": "https://www.aibase.com/news/32894",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T11:17:59.606447Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8409,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T11:17:59.606447Z",
-      "latest_at": "2026-12-14T11:17:59.606447Z",
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
       "primary_item": {
-        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
-        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
-        "title_zh": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "id": "6570f808726fbff00cf123548e4378a837c075d0",
+        "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
+        "title_zh": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
         "title_en": null,
-        "title_original": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "title_original": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32886",
+        "url": "https://www.aibase.com/news/32894",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -935,7 +848,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -987,15 +900,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8249,
-      "importance": 0.8249,
-      "importance_score": 0.8249,
+      "score": 0.8184,
+      "importance": 0.8184,
+      "importance_score": 0.8184,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8494,
+        "recency": 0.8132,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1022,30 +935,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
-      "story_id": "story_90e3aaac201d",
-      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-      "url": "https://www.aibase.com/news/32885",
-      "primary_url": "https://www.aibase.com/news/32885",
+      "story_id": "story_37a6e75a78dc",
+      "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+      "url": "https://www.aibase.com/news/32897",
+      "primary_url": "https://www.aibase.com/news/32897",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
+          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32897",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T11:17:59.606447Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1056,168 +969,82 @@
       ],
       "items": [
         {
-          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-          "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
+          "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+          "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
           "title_en": null,
-          "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32885",
+          "url": "https://www.aibase.com/news/32897",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T11:17:59.606447Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8409,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T11:17:59.606447Z",
-      "latest_at": "2026-12-14T11:17:59.606447Z",
-      "primary_item": {
-        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
-        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_zh": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "title_en": null,
-        "title_original": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32885",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
-      }
-    },
-    {
-      "story_id": "story_d97581ab6fb3",
-      "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "primary_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "62a24274a19a59b6e443880c17d053146c69123f",
-          "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-          "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-14T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8086,
-      "importance": 0.8086,
-      "importance_score": 0.8086,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7143,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-14T00:00:00Z",
-      "latest_at": "2026-12-14T00:00:00Z",
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
       "primary_item": {
-        "id": "62a24274a19a59b6e443880c17d053146c69123f",
-        "title": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件 / At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_zh": "在 CodeRabbit，设计师利用 Codex 将想法转化为软件",
-        "title_en": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "title_original": "At CodeRabbit, a designer turns ideas into software with Codex",
+        "id": "a5e9ef86c34d7156feed18575a4d160db31f6210",
+        "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+        "title_zh": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+        "title_en": null,
+        "title_original": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
+        "url": "https://www.aibase.com/news/32897",
+        "source": "AIbase",
+        "source_name": "AIbase"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
-      "story_id": "story_ac3dfe6657f3",
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
-      "primary_url": "https://www.aibase.com/news/32881",
+      "story_id": "story_4b8243f9607c",
+      "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+      "url": "https://www.aibase.com/news/32889",
+      "primary_url": "https://www.aibase.com/news/32889",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+          "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "title_en": null,
-          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32881",
+          "url": "https://www.aibase.com/news/32889",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1228,50 +1055,51 @@
       ],
       "items": [
         {
-          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-          "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+          "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+          "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "title_en": null,
-          "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32881",
+          "url": "https://www.aibase.com/news/32889",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7325,
-      "importance": 0.7325,
-      "importance_score": 0.7325,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8052,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T08:17:58.825332Z",
-      "latest_at": "2026-12-14T08:17:58.825332Z",
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
       "primary_item": {
-        "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
-        "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-        "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "id": "2af57835f70a23cfcb6efb0a040410fc92977eb5",
+        "title": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
+        "title_zh": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
         "title_en": null,
-        "title_original": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "title_original": "Epic 高管称 AI 数月可做媲美《GTA 6》游戏，行业质疑声四起",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32881",
+        "url": "https://www.aibase.com/news/32889",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1279,30 +1107,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
-      "story_id": "story_0892fe5d1bf0",
-      "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-      "url": "https://www.aibase.com/news/32878",
-      "primary_url": "https://www.aibase.com/news/32878",
+      "story_id": "story_86f25b3d10a3",
+      "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+      "url": "https://www.aibase.com/news/32890",
+      "primary_url": "https://www.aibase.com/news/32890",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "title_en": null,
-          "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32878",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1313,50 +1141,51 @@
       ],
       "items": [
         {
-          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-          "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "id": "c9f885c60702421cf273281098f593489d0e1524",
+          "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+          "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "title_en": null,
-          "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32878",
+          "url": "https://www.aibase.com/news/32890",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7325,
-      "importance": 0.7325,
-      "importance_score": 0.7325,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8052,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T08:17:58.825332Z",
-      "latest_at": "2026-12-14T08:17:58.825332Z",
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
       "primary_item": {
-        "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
-        "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-        "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+        "id": "c9f885c60702421cf273281098f593489d0e1524",
+        "title": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
+        "title_zh": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
         "title_en": null,
-        "title_original": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+        "title_original": "OpenAI发布桌面端语音控电脑功能Skydive，交互速度提升17倍",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32878",
+        "url": "https://www.aibase.com/news/32890",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1364,30 +1193,148 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
-      "story_id": "story_dac9ec2382c7",
-      "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-      "url": "https://www.aibase.com/news/32876",
-      "primary_url": "https://www.aibase.com/news/32876",
+      "story_id": "story_5baa2d362ee9",
+      "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "primary_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "ebeabad20512678fa3131b56efdf31b6bfd96747",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "8ab9bbf1b4384f018df6bea62db27b0aa26ce5fc",
+          "title": "甲骨文对人工智能空头嗤之以鼻，表示到 2030 年其人工智能建设“资金充足” / Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_zh": "甲骨文对人工智能空头嗤之以鼻，表示到 2030 年其人工智能建设“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_original": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "TechCrunch",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "ebeabad20512678fa3131b56efdf31b6bfd96747",
+          "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "8ab9bbf1b4384f018df6bea62db27b0aa26ce5fc",
+          "title": "甲骨文对人工智能空头嗤之以鼻，表示到 2030 年其人工智能建设“资金充足” / Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_zh": "甲骨文对人工智能空头嗤之以鼻，表示到 2030 年其人工智能建设“资金充足”",
+          "title_en": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "title_original": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+          "source": "TechCrunch",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-15T00:46:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6448,
+      "importance": 0.6448,
+      "importance_score": 0.6448,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5472,
+        "source_tier": 0.58,
+        "ai_relevance": 0.76,
+        "recency": 0.978,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-15T00:46:47Z",
+      "latest_at": "2026-12-15T00:46:47Z",
+      "primary_item": {
+        "id": "ebeabad20512678fa3131b56efdf31b6bfd96747",
+        "title": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足” / Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+        "title_zh": "甲骨文对人工智能熊嗤之以鼻，表示到 2030 年其人工智能建设的“资金充足”",
+        "title_en": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+        "title_original": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T02:22:51.163208Z"
+      }
+    },
+    {
+      "story_id": "story_d17f642ae2d4",
+      "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+      "url": "https://www.aibase.com/news/32898",
+      "primary_url": "https://www.aibase.com/news/32898",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
-          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-          "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "id": "6559e53cecc4630d32553067e548846dd441a710",
+          "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+          "title_zh": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
           "title_en": null,
-          "title_original": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "title_original": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32876",
+          "url": "https://www.aibase.com/news/32898",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1398,50 +1345,51 @@
       ],
       "items": [
         {
-          "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
-          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-          "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "id": "6559e53cecc4630d32553067e548846dd441a710",
+          "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+          "title_zh": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
           "title_en": null,
-          "title_original": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "title_original": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32876",
+          "url": "https://www.aibase.com/news/32898",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
+          "published_at": "2026-12-15T02:19:00.667041Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7325,
-      "importance": 0.7325,
-      "importance_score": 0.7325,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8052,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-14T08:17:58.825332Z",
-      "latest_at": "2026-12-14T08:17:58.825332Z",
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
       "primary_item": {
-        "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
-        "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-        "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+        "id": "6559e53cecc4630d32553067e548846dd441a710",
+        "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+        "title_zh": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
         "title_en": null,
-        "title_original": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+        "title_original": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32876",
+        "url": "https://www.aibase.com/news/32898",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1449,7 +1397,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
+      }
+    },
+    {
+      "story_id": "story_4ef1369cf5ff",
+      "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+      "url": "https://www.aibase.com/news/32891",
+      "primary_url": "https://www.aibase.com/news/32891",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_en": null,
+          "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32891",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T02:19:00.667041Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+          "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "title_en": null,
+          "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32891",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T02:19:00.667041Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
+      "primary_item": {
+        "id": "c8f573698817da30c3a8cb1e64499293775d06ef",
+        "title": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "title_zh": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "title_en": null,
+        "title_original": "劲酒母公司宣布不因 AI 裁员降薪：1.7 万员工拟缩短工时、多旅游",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32891",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -1534,15 +1568,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9575,
+        "recency": 0.9167,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1567,92 +1601,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
-      }
-    },
-    {
-      "story_id": "story_bf5088d7c50b",
-      "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-      "url": "https://www.aibase.com/news/32877",
-      "primary_url": "https://www.aibase.com/news/32877",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
-          "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "title_en": null,
-          "title_original": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32877",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
-          "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "title_en": null,
-          "title_original": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32877",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-14T08:17:58.825332Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7325,
-      "importance": 0.7325,
-      "importance_score": 0.7325,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8052,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-14T08:17:58.825332Z",
-      "latest_at": "2026-12-14T08:17:58.825332Z",
-      "primary_item": {
-        "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
-        "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-        "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-        "title_en": null,
-        "title_original": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32877",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -1737,15 +1686,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5656,
-      "importance": 0.5656,
-      "importance_score": 0.5656,
+      "score": 0.5591,
+      "importance": 0.5591,
+      "importance_score": 0.5591,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8409,
+        "recency": 0.805,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1770,7 +1719,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
+      }
+    },
+    {
+      "story_id": "story_54c903539139",
+      "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+      "url": "https://www.aibase.com/news/32895",
+      "primary_url": "https://www.aibase.com/news/32895",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9baa347a8f5fbf764708b06e94b7dd873e763ecb",
+          "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+          "title_zh": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+          "title_en": null,
+          "title_original": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32895",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T02:19:00.667041Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9baa347a8f5fbf764708b06e94b7dd873e763ecb",
+          "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+          "title_zh": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+          "title_en": null,
+          "title_original": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/32895",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-15T02:19:00.667041Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T02:19:00.667041Z",
+      "latest_at": "2026-12-15T02:19:00.667041Z",
+      "primary_item": {
+        "id": "9baa347a8f5fbf764708b06e94b7dd873e763ecb",
+        "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+        "title_zh": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+        "title_en": null,
+        "title_original": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/32895",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     },
     {
@@ -1888,15 +1923,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5601,
-      "importance": 0.5601,
-      "importance_score": 0.5601,
+      "score": 0.5529,
+      "importance": 0.5529,
+      "importance_score": 0.5529,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9404,
+        "recency": 0.9003,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1921,7 +1956,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-14T23:21:52.501717Z"
+        "scored_at": "2026-12-15T02:22:51.163208Z"
       }
     }
   ]
