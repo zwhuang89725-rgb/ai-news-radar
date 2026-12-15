@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:17:47.909291Z",
+  "generated_at": "2026-12-15T23:17:59.211893Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8642,
-      "importance": 0.8642,
-      "importance_score": 0.8642,
+      "score": 0.8568,
+      "importance": 0.8568,
+      "importance_score": 0.8568,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.9676,
+        "recency": 0.9265,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,30 +87,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
-      "story_id": "story_bce849a1bf4e",
-      "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "story_id": "story_05328842237c",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+          "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+          "title_en": "GitHub Copilot models deprecated on December 14, 2026",
+          "title_original": "GitHub Copilot models deprecated on December 14, 2026",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-15T21:59:30Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -121,33 +121,33 @@
       ],
       "items": [
         {
-          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+          "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
+          "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+          "title_en": "GitHub Copilot models deprecated on December 14, 2026",
+          "title_original": "GitHub Copilot models deprecated on December 14, 2026",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-15T21:59:30Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8465,
-      "importance": 0.8465,
-      "importance_score": 0.8465,
+      "score": 0.8486,
+      "importance": 0.8486,
+      "importance_score": 0.8486,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9359,
+        "ai_relevance": 0.91,
+        "recency": 0.9813,
         "story_heat": 0.0
       },
       "category": "official",
@@ -156,17 +156,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
+      "earliest_at": "2026-12-15T21:59:30Z",
+      "latest_at": "2026-12-15T21:59:30Z",
       "primary_item": {
-        "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
-        "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
-        "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
-        "title_en": "GitHub Copilot now supports computer use in cloud sessions",
-        "title_original": "GitHub Copilot now supports computer use in cloud sessions",
+        "id": "06e1ea64ef40c61c889f4cbe50559312607ca0e6",
+        "title": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用 / GitHub Copilot models deprecated on December 14, 2026",
+        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 14 日弃用",
+        "title_en": "GitHub Copilot models deprecated on December 14, 2026",
+        "title_original": "GitHub Copilot models deprecated on December 14, 2026",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8461,
-      "importance": 0.8461,
-      "importance_score": 0.8461,
+      "score": 0.8387,
+      "importance": 0.8387,
+      "importance_score": 0.8387,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9674,
+        "recency": 0.9263,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -313,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8449,
-      "importance": 0.8449,
-      "importance_score": 0.8449,
+      "score": 0.8375,
+      "importance": 0.8375,
+      "importance_score": 0.8375,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9604,
+        "recency": 0.9197,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -400,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8412,
-      "importance": 0.8412,
-      "importance_score": 0.8412,
+      "score": 0.834,
+      "importance": 0.834,
+      "importance_score": 0.834,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9398,
+        "recency": 0.9,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -487,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8382,
-      "importance": 0.8382,
-      "importance_score": 0.8382,
+      "score": 0.8308,
+      "importance": 0.8308,
+      "importance_score": 0.8308,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9677,
+        "recency": 0.9267,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,7 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -574,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8547,
-      "importance": 0.8547,
-      "importance_score": 0.8547,
+      "score": 0.8475,
+      "importance": 0.8475,
+      "importance_score": 0.8475,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.9371,
+        "recency": 0.8973,
         "story_heat": 0.0
       },
       "category": "official",
@@ -609,30 +609,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
-      "story_id": "story_3d4cd21549ed",
-      "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+      "story_id": "story_24a38e79f418",
+      "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-          "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-          "title_zh": "在云中使用 Copilot 进行构建和测试的新方法",
-          "title_en": "New ways to build and test with Copilot in the cloud",
-          "title_original": "New ways to build and test with Copilot in the cloud",
+          "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
+          "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
+          "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-15T21:31:11Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -643,33 +643,33 @@
       ],
       "items": [
         {
-          "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-          "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-          "title_zh": "在云中使用 Copilot 进行构建和测试的新方法",
-          "title_en": "New ways to build and test with Copilot in the cloud",
-          "title_original": "New ways to build and test with Copilot in the cloud",
+          "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
+          "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
+          "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
+          "published_at": "2026-12-15T21:31:11Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8465,
-      "importance": 0.8465,
-      "importance_score": 0.8465,
+      "score": 0.8474,
+      "importance": 0.8474,
+      "importance_score": 0.8474,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9359,
+        "ai_relevance": 0.91,
+        "recency": 0.9746,
         "story_heat": 0.0
       },
       "category": "official",
@@ -678,17 +678,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
+      "earliest_at": "2026-12-15T21:31:11Z",
+      "latest_at": "2026-12-15T21:31:11Z",
       "primary_item": {
-        "id": "4875c3b70cbe69c61fda3364275e3e59ec40bbb6",
-        "title": "在云中使用 Copilot 进行构建和测试的新方法 / New ways to build and test with Copilot in the cloud",
-        "title_zh": "在云中使用 Copilot 进行构建和测试的新方法",
-        "title_en": "New ways to build and test with Copilot in the cloud",
-        "title_original": "New ways to build and test with Copilot in the cloud",
+        "id": "8512c4add8ac78c46b5e92de43b1b3225175f4a3",
+        "title": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供 / Kimi K3.1 Pro is now available in GitHub Copilot",
+        "title_zh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中提供",
+        "title_en": "Kimi K3.1 Pro is now available in GitHub Copilot",
+        "title_original": "Kimi K3.1 Pro is now available in GitHub Copilot",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+        "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -696,7 +696,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
+      }
+    },
+    {
+      "story_id": "story_a6bd9ea1cf73",
+      "title": "Codex CLI 0.178.0",
+      "url": "https://developers.openai.com/codex/changelog",
+      "primary_url": "https://developers.openai.com/codex/changelog",
+      "source": "OpenAI Codex Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "176a9f3c9e814e62a983b6d1941ea6ec37b3f487",
+          "title": "Codex CLI 0.178.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.178.0",
+          "title_original": "Codex CLI 0.178.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Codex Changelog"
+      ],
+      "items": [
+        {
+          "id": "176a9f3c9e814e62a983b6d1941ea6ec37b3f487",
+          "title": "Codex CLI 0.178.0",
+          "title_zh": null,
+          "title_en": "Codex CLI 0.178.0",
+          "title_original": "Codex CLI 0.178.0",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://developers.openai.com/codex/changelog",
+          "source": "OpenAI Codex Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8146,
+      "importance": 0.8146,
+      "importance_score": 0.8146,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.7143,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T00:00:00Z",
+      "latest_at": "2026-12-15T00:00:00Z",
+      "primary_item": {
+        "id": "176a9f3c9e814e62a983b6d1941ea6ec37b3f487",
+        "title": "Codex CLI 0.178.0",
+        "title_zh": null,
+        "title_en": "Codex CLI 0.178.0",
+        "title_original": "Codex CLI 0.178.0",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://developers.openai.com/codex/changelog",
+        "source": "OpenAI Codex Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -748,15 +835,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8461,
-      "importance": 0.8461,
-      "importance_score": 0.8461,
+      "score": 0.8387,
+      "importance": 0.8387,
+      "importance_score": 0.8387,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9674,
+        "recency": 0.9263,
         "story_heat": 0.0
       },
       "category": "official",
@@ -783,7 +870,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -835,15 +922,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8381,
-      "importance": 0.8381,
-      "importance_score": 0.8381,
+      "score": 0.8307,
+      "importance": 0.8307,
+      "importance_score": 0.8307,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9674,
+        "recency": 0.9263,
         "story_heat": 0.0
       },
       "category": "official",
@@ -870,7 +957,181 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
+      }
+    },
+    {
+      "story_id": "story_364d63b2112b",
+      "title": "Gemini 决策 2：前沿决策模型 / Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "primary_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
+          "title": "Gemini 决策 2：前沿决策模型 / Gemini Decision 2: A frontier decision model",
+          "title_zh": "Gemini 决策 2：前沿决策模型",
+          "title_en": "Gemini Decision 2: A frontier decision model",
+          "title_original": "Gemini Decision 2: A frontier decision model",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T09:55:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
+          "title": "Gemini 决策 2：前沿决策模型 / Gemini Decision 2: A frontier decision model",
+          "title_zh": "Gemini 决策 2：前沿决策模型",
+          "title_en": "Gemini Decision 2: A frontier decision model",
+          "title_original": "Gemini Decision 2: A frontier decision model",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T09:55:26Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8204,
+      "importance": 0.8204,
+      "importance_score": 0.8204,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8244,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T09:55:26Z",
+      "latest_at": "2026-12-15T09:55:26Z",
+      "primary_item": {
+        "id": "ce8ce3019c822fc7ec442a316bfbbb6b1d8b9e89",
+        "title": "Gemini 决策 2：前沿决策模型 / Gemini Decision 2: A frontier decision model",
+        "title_zh": "Gemini 决策 2：前沿决策模型",
+        "title_en": "Gemini Decision 2: A frontier decision model",
+        "title_original": "Gemini Decision 2: A frontier decision model",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T23:22:06.808980Z"
+      }
+    },
+    {
+      "story_id": "story_880fa6d66edb",
+      "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T21:10:27Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+          "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+          "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-15T21:10:27Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8446,
+      "importance": 0.8446,
+      "importance_score": 0.8446,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.9,
+        "recency": 0.9698,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-15T21:10:27Z",
+      "latest_at": "2026-12-15T21:10:27Z",
+      "primary_item": {
+        "id": "96b3f3308ddc0072942f72ab56ca14d8b14fe280",
+        "title": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出 / GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "title_zh": "数据驻留在印度和巴西的 GitHub Enterprise Cloud 已正式推出",
+        "title_en": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "title_original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -922,15 +1183,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8473,
-      "importance": 0.8473,
-      "importance_score": 0.8473,
+      "score": 0.8402,
+      "importance": 0.8402,
+      "importance_score": 0.8402,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9293,
+        "recency": 0.8899,
         "story_heat": 0.0
       },
       "category": "official",
@@ -957,94 +1218,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
-      }
-    },
-    {
-      "story_id": "story_d9c767e42a07",
-      "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0bf5bf37a52dcc523df719f4b710893d2f5b2ea9",
-          "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_zh": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣",
-          "title_en": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "0bf5bf37a52dcc523df719f4b710893d2f5b2ea9",
-          "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_zh": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣",
-          "title_en": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8405,
-      "importance": 0.8405,
-      "importance_score": 0.8405,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9359,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
-      "primary_item": {
-        "id": "0bf5bf37a52dcc523df719f4b710893d2f5b2ea9",
-        "title": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣 / Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-        "title_zh": "Copilot 代码审查：Max、Adaptive、安全扫描全面可用，新增 30% 折扣",
-        "title_en": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-        "title_original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -1096,15 +1270,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8307,
-      "importance": 0.8307,
-      "importance_score": 0.8307,
+      "score": 0.8237,
+      "importance": 0.8237,
+      "importance_score": 0.8237,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9264,
+        "recency": 0.8871,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1131,7 +1305,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -1183,15 +1357,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8227,
-      "importance": 0.8227,
-      "importance_score": 0.8227,
+      "score": 0.8163,
+      "importance": 0.8163,
+      "importance_score": 0.8163,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8373,
+        "recency": 0.8018,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1218,26 +1392,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
-      "story_id": "story_64ad80fc3e99",
-      "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "story_id": "story_bce849a1bf4e",
+      "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "primary_url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "b1af5125674daec52618314a0fd92cfe6232b897",
-          "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-          "title_zh": "Copilot 自动化：更轻松的共享和新工具",
-          "title_en": "Copilot Automations: easier sharing and new tools",
-          "title_original": "Copilot Automations: easier sharing and new tools",
+          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
+          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
+          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
+          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
+          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1252,14 +1426,14 @@
       ],
       "items": [
         {
-          "id": "b1af5125674daec52618314a0fd92cfe6232b897",
-          "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-          "title_zh": "Copilot 自动化：更轻松的共享和新工具",
-          "title_en": "Copilot Automations: easier sharing and new tools",
-          "title_original": "Copilot Automations: easier sharing and new tools",
+          "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
+          "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
+          "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
+          "title_en": "GitHub Copilot now supports computer use in cloud sessions",
+          "title_original": "GitHub Copilot now supports computer use in cloud sessions",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1270,15 +1444,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8405,
-      "importance": 0.8405,
-      "importance_score": 0.8405,
+      "score": 0.8393,
+      "importance": 0.8393,
+      "importance_score": 0.8393,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9359,
+        "ai_relevance": 0.94,
+        "recency": 0.8962,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1290,14 +1464,14 @@
       "earliest_at": "2026-12-15T15:42:40Z",
       "latest_at": "2026-12-15T15:42:40Z",
       "primary_item": {
-        "id": "b1af5125674daec52618314a0fd92cfe6232b897",
-        "title": "Copilot 自动化：更轻松的共享和新工具 / Copilot Automations: easier sharing and new tools",
-        "title_zh": "Copilot 自动化：更轻松的共享和新工具",
-        "title_en": "Copilot Automations: easier sharing and new tools",
-        "title_original": "Copilot Automations: easier sharing and new tools",
+        "id": "b59570fc0c0fe878317eb8fedbbb706b03b546f5",
+        "title": "GitHub Copilot 现在支持在云会话中使用计算机 / GitHub Copilot now supports computer use in cloud sessions",
+        "title_zh": "GitHub Copilot 现在支持在云会话中使用计算机",
+        "title_en": "GitHub Copilot now supports computer use in cloud sessions",
+        "title_original": "GitHub Copilot now supports computer use in cloud sessions",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+        "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -1305,7 +1479,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -1357,15 +1531,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8784,
+        "recency": 0.8411,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1390,7 +1564,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -1442,15 +1616,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8284,
-      "importance": 0.8284,
-      "importance_score": 0.8284,
+      "score": 0.8214,
+      "importance": 0.8214,
+      "importance_score": 0.8214,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9131,
+        "recency": 0.8743,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1477,7 +1651,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     },
     {
@@ -1529,15 +1703,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
+      "score": 0.8122,
+      "importance": 0.8122,
+      "importance_score": 0.8122,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8135,
+        "recency": 0.7789,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1564,181 +1738,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
-      }
-    },
-    {
-      "story_id": "story_474825058a06",
-      "title": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB / Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "primary_url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "563dc735ec746c7708e4a02b9fe9374fdd838a2b",
-          "title": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB / Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "title_zh": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB",
-          "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/phonon-small",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "563dc735ec746c7708e4a02b9fe9374fdd838a2b",
-          "title": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB / Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "title_zh": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB",
-          "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/phonon-small",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8143,
-      "importance": 0.8143,
-      "importance_score": 0.8143,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.746,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T00:00:00Z",
-      "latest_at": "2026-12-15T00:00:00Z",
-      "primary_item": {
-        "id": "563dc735ec746c7708e4a02b9fe9374fdd838a2b",
-        "title": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB / Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-        "title_zh": "Phonon 变得更小：开源三个文本转语音模型，从 12 MB 到 22 MB",
-        "title_en": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-        "title_original": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/phonon-small",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
-      }
-    },
-    {
-      "story_id": "story_94d350600ea0",
-      "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "primary_url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7e9d962735364fecdada945f260c98757819a7f0",
-          "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_zh": "云中的代理合并增加了审查修复并更轻松地推出",
-          "title_en": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7e9d962735364fecdada945f260c98757819a7f0",
-          "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_zh": "云中的代理合并增加了审查修复并更轻松地推出",
-          "title_en": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-15T15:42:40Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8385,
-      "importance": 0.8385,
-      "importance_score": 0.8385,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.9,
-        "recency": 0.9359,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-15T15:42:40Z",
-      "latest_at": "2026-12-15T15:42:40Z",
-      "primary_item": {
-        "id": "7e9d962735364fecdada945f260c98757819a7f0",
-        "title": "云中的代理合并增加了审查修复并更轻松地推出 / Agent Merge in the cloud adds review fixes and easier rollout",
-        "title_zh": "云中的代理合并增加了审查修复并更轻松地推出",
-        "title_en": "Agent Merge in the cloud adds review fixes and easier rollout",
-        "title_original": "Agent Merge in the cloud adds review fixes and easier rollout",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-15T20:22:59.924937Z"
+        "scored_at": "2026-12-15T23:22:06.808980Z"
       }
     }
   ]
