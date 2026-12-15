@@ -5,8 +5,24 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:18:55 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:18:14 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
+<item>
+<title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+<description>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
+</item>
+<item>
+<title>GitHub Copilot now supports computer use in cloud sessions</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option</guid>
+<description>GitHub Copilot now supports computer use in cloud sessions (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
 <item>
 <title>Meet Skydive</title>
 <link>https://openai.com/index/meet-skydive</link>
@@ -14,6 +30,38 @@
 <description>Meet Skydive (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Mon, 14 Dec 2026 19:34:36 +0000</pubDate>
+</item>
+<item>
+<title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</guid>
+<description>How GitHub Copilot Fusion can save energy on coding agent tasks (GitHub AI &amp; ML)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+</item>
+<item>
+<title>How scientists really use AI, according to new data</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026</guid>
+<description>How scientists really use AI, according to new data (Google AI Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
+<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
+<description>Building Robust and Domain-Adapted Tabular Foundation Models (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
+</item>
+<item>
+<title>New ways to build and test with Copilot in the cloud</title>
+<link>https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud</guid>
+<description>New ways to build and test with Copilot in the cloud (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
 <title>3 things we learned from 60 million AI interactions</title>
@@ -24,20 +72,44 @@
 <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
-<link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
-<description>Programmatic Inference: Compiling Requests into Self-Verifying Programs (Hugging Face Blog)</description>
+<title>AI use is accelerating. So is the gap between companies.</title>
+<link>https://openai.com/index/enterprise-ai-in-2027</link>
+<guid isPermaLink="true">https://openai.com/index/enterprise-ai-in-2027</guid>
+<description>AI use is accelerating. So is the gap between companies. (OpenAI News)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
 </item>
 <item>
-<title>npm to end direct publishing with bypass-2FA tokens</title>
-<link>https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga</guid>
-<description>npm to end direct publishing with bypass-2FA tokens (GitHub Changelog)</description>
+<title>Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount</title>
+<link>https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount</guid>
+<description>Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 20:10:38 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
+<item>
+<title>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</title>
+<link>https://huggingface.co/blog/phonon-small</link>
+<guid isPermaLink="true">https://huggingface.co/blog/phonon-small</guid>
+<description>Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Copilot Automations: easier sharing and new tools</title>
+<link>https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools</guid>
+<description>Copilot Automations: easier sharing and new tools (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
+</item>
+<item>
+<title>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%</title>
+<link>https://www.aibase.com/news/32910</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32910</guid>
+<description>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60% (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Tue, 15 Dec 2026 11:19:00 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
@@ -48,18 +120,26 @@
 <pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Package firewall now supports Python packages</title>
-<link>https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages</guid>
-<description>Package firewall now supports Python packages (GitHub Changelog)</description>
+<title>Agent Merge in the cloud adds review fixes and easier rollout</title>
+<link>https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale</guid>
+<description>Agent Merge in the cloud adds review fixes and easier rollout (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 18:23:16 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
-<title>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%</title>
-<link>https://www.aibase.com/news/32910</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32910</guid>
-<description>腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60% (AIbase)</description>
+<title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
+<link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+<description>Programmatic Inference: Compiling Requests into Self-Verifying Programs (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Mon, 14 Dec 2026 21:49:44 +0000</pubDate>
+</item>
+<item>
+<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
+<link>https://www.aibase.com/news/32912</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
+<description>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 11:19:00 +0000</pubDate>
 </item>
@@ -72,20 +152,12 @@
 <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Code scanning webhook for completed SARIF uploads</title>
-<link>https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion</guid>
-<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<title>GitHub Noodles is in technical preview</title>
+<link>https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview</guid>
+<description>GitHub Noodles is in technical preview (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Mon, 14 Dec 2026 18:03:52 +0000</pubDate>
-</item>
-<item>
-<title>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒</title>
-<link>https://www.aibase.com/news/32912</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32912</guid>
-<description>阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 11:19:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 15:42:40 +0000</pubDate>
 </item>
 <item>
 <title>OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍</title>
@@ -94,78 +166,6 @@
 <description>OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Tue, 15 Dec 2026 08:18:57 +0000</pubDate>
-</item>
-<item>
-<title>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作</title>
-<link>https://www.aibase.com/news/32907</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32907</guid>
-<description>即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:18:57 +0000</pubDate>
-</item>
-<item>
-<title>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修</title>
-<link>https://www.aibase.com/news/32908</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32908</guid>
-<description>字节跳动发布Seed3D3.0:新增多视图参考和部件级精修 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:18:57 +0000</pubDate>
-</item>
-<item>
-<title>Jason AI 2.0 — A GTM team of nine specialists inside your AI agent</title>
-<link>https://www.producthunt.com/products/reply-io</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/reply-io</guid>
-<description>A GTM team of nine specialists inside your AI agent (Product Hunt)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 14:12:24 +0000</pubDate>
-</item>
-<item>
-<title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out</title>
-<link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</link>
-<guid isPermaLink="true">https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out</guid>
-<description>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out (TechCrunch AI)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 00:46:47 +0000</pubDate>
-</item>
-<item>
-<title>美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成</title>
-<link>https://www.aibase.com/news/32909</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32909</guid>
-<description>美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:18:57 +0000</pubDate>
-</item>
-<item>
-<title>openai/plugins — OpenAI Plugins</title>
-<link>https://github.com/openai/plugins</link>
-<guid isPermaLink="true">https://github.com/openai/plugins</guid>
-<description>OpenAI Plugins (GitHub Trending)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 11:19:00 +0000</pubDate>
-</item>
-<item>
-<title>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通</title>
-<link>https://www.aibase.com/news/32905</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32905</guid>
-<description>近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Tue, 15 Dec 2026 08:18:57 +0000</pubDate>
-</item>
-<item>
-<title>巴西的 Nubank 将为 AI 智能体提供 MCP 服务器</title>
-<link>https://nu-mcp.nubank.com.br/?lang=en</link>
-<guid isPermaLink="true">https://nu-mcp.nubank.com.br/?lang=en</guid>
-<description>巴西的 Nubank 将为 AI 智能体提供 MCP 服务器 (nu-mcp.nubank.com.br)</description>
-<category>Multi-source buzz</category>
-<pubDate>Tue, 15 Dec 2026 13:39:33 +0000</pubDate>
-</item>
-<item>
-<title>Claude Widgets — Ask Claude for a custom Home Screen widget on your phone</title>
-<link>https://www.producthunt.com/products/claude</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/claude</guid>
-<description>Ask Claude for a custom Home Screen widget on your phone (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Tue, 15 Dec 2026 14:22:54 +0000</pubDate>
 </item>
 </channel>
 </rss>
