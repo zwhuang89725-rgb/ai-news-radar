@@ -5,23 +5,23 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 20:17:27 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:19:05 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
-<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
-<description>Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog)</description>
+<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<description>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
 </item>
 <item>
-<title>Customize GitHub Copilot in the cloud with dotfiles</title>
-<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
-<description>Customize GitHub Copilot in the cloud with dotfiles (GitHub Changelog)</description>
+<title>List GitHub Code Quality findings with the GitHub MCP server</title>
+<link>https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server</guid>
+<description>List GitHub Code Quality findings with the GitHub MCP server (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
 <title>Global post-election report</title>
@@ -40,20 +40,28 @@
 <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-<description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
+<title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+<link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+<description>Adding segmentation and text-free pointing to vLLM for Molmo 3 (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
 </item>
 <item>
-<title>Secret risk assessments now show enterprise public leaks</title>
-<link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
-<description>Secret risk assessments now show enterprise public leaks (GitHub Changelog)</description>
+<title>Codex CLI 0.179.0</title>
+<link>https://developers.openai.com/codex/changelog</link>
+<guid isPermaLink="true">https://developers.openai.com/codex/changelog</guid>
+<description>Codex CLI 0.179.0 (OpenAI Codex Changelog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
+<title>Customize GitHub Copilot in the cloud with dotfiles</title>
+<link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
+<description>Customize GitHub Copilot in the cloud with dotfiles (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 <item>
 <title>What artists taught us about creative tools in 2026</title>
@@ -64,26 +72,26 @@
 <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
 </item>
 <item>
+<title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+<description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
+</item>
+<item>
+<title>Rerun checks and manage reviews from pull request Overview</title>
+<link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview</guid>
+<description>Rerun checks and manage reviews from pull request Overview (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
+</item>
+<item>
 <title>PerfectTed is making AI everyone’s advantage</title>
 <link>https://openai.com/business/customer-stories/perfectted</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/perfectted</guid>
 <description>PerfectTed is making AI everyone’s advantage (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-<item>
-<title>GitHub Code Quality checks billing before you enable it</title>
-<link>https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</guid>
-<description>GitHub Code Quality checks billing before you enable it (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
-</item>
-<item>
-<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
-<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
-<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
-<description>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -96,20 +104,28 @@
 <pubDate>Thu, 17 Dec 2026 11:18:03 +0000</pubDate>
 </item>
 <item>
-<title>SmolSwarm: learning to collaborate through self-distillation</title>
-<link>https://huggingface.co/blog/smolswarm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
-<description>SmolSwarm: learning to collaborate through self-distillation (Hugging Face Blog)</description>
+<title>Secret risk assessments now show enterprise public leaks</title>
+<link>https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks</guid>
+<description>Secret risk assessments now show enterprise public leaks (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
+</item>
+<item>
+<title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</title>
+<link>https://huggingface.co/blog/mapping-evaluation-ecosystem</link>
+<guid isPermaLink="true">https://huggingface.co/blog/mapping-evaluation-ecosystem</guid>
+<description>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>GitHub Copilot is now generally available in Xcode</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
-<description>GitHub Copilot is now generally available in Xcode (GitHub Changelog)</description>
+<title>GitHub Code Quality checks billing before you enable it</title>
+<link>https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga</guid>
+<description>GitHub Code Quality checks billing before you enable it (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
 </item>
 <item>
 <title>Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件</title>
@@ -120,6 +136,14 @@
 <pubDate>Thu, 17 Dec 2026 08:18:01 +0000</pubDate>
 </item>
 <item>
+<title>SmolSwarm: learning to collaborate through self-distillation</title>
+<link>https://huggingface.co/blog/smolswarm</link>
+<guid isPermaLink="true">https://huggingface.co/blog/smolswarm</guid>
+<description>SmolSwarm: learning to collaborate through self-distillation (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+<item>
 <title>HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深</title>
 <link>https://www.aibase.com/news/32958</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32958</guid>
@@ -128,12 +152,12 @@
 <pubDate>Thu, 17 Dec 2026 08:18:01 +0000</pubDate>
 </item>
 <item>
-<title>GitHub CLI: Expiring tokens by default for new sign-ins</title>
-<link>https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga</guid>
-<description>GitHub CLI: Expiring tokens by default for new sign-ins (GitHub Changelog)</description>
+<title>GitHub Copilot is now generally available in Xcode</title>
+<link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga</guid>
+<description>GitHub Copilot is now generally available in Xcode (GitHub Changelog)</description>
 <category>Official update</category>
-<pubDate>Wed, 16 Dec 2026 21:58:26 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 01:09:56 +0000</pubDate>
 </item>
 <item>
 <title>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶</title>
@@ -142,30 +166,6 @@
 <description>Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Thu, 17 Dec 2026 08:18:01 +0000</pubDate>
-</item>
-<item>
-<title>Enterprise teams now support up to 15,000 members</title>
-<link>https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members</guid>
-<description>Enterprise teams now support up to 15,000 members (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Wed, 16 Dec 2026 21:24:56 +0000</pubDate>
-</item>
-<item>
-<title>Replit 收购开源 AI 编程智能体 Cline：约 1.1 亿美元买下 17 人团队</title>
-<link>https://www.aibase.com/news/32956</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32956</guid>
-<description>Replit 收购开源 AI 编程智能体 Cline：约 1.1 亿美元买下 17 人团队 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Thu, 17 Dec 2026 08:18:01 +0000</pubDate>
-</item>
-<item>
-<title>Clueso AI — Edit any video by chatting</title>
-<link>https://www.producthunt.com/products/clueso</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/clueso</guid>
-<description>Edit any video by chatting (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Thu, 17 Dec 2026 20:14:17 +0000</pubDate>
 </item>
 </channel>
 </rss>
