@@ -5,15 +5,15 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 02:18:03 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:19:03 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
-<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-<description>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents (Hugging Face Blog)</description>
+<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+<description>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>Corrected VS Code agent counts in Copilot usage metrics</title>
@@ -64,6 +64,14 @@
 <pubDate>Fri, 18 Dec 2026 00:46:43 +0000</pubDate>
 </item>
 <item>
+<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
+<description>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
+</item>
+<item>
 <title>What artists taught us about creative tools in 2026</title>
 <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026</guid>
@@ -80,20 +88,20 @@
 <pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
+<title>B站网页内容发布平台Toy开放公测：一键把网页变小游戏</title>
+<link>https://www.aibase.com/news/32977</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32977</guid>
+<description>B站网页内容发布平台Toy开放公测：一键把网页变小游戏 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 18 Dec 2026 05:19:03 +0000</pubDate>
+</item>
+<item>
 <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
 <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
 <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
 <description>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch (Hugging Face Blog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
-<link>https://www.aibase.com/news/32970</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
-<description>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 02:18:03 +0000</pubDate>
 </item>
 <item>
 <title>Customize GitHub Copilot in the cloud with dotfiles</title>
@@ -104,12 +112,20 @@
 <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
 </item>
 <item>
-<title>GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素</title>
-<link>https://www.aibase.com/news/32971</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32971</guid>
-<description>GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素 (AIbase)</description>
+<title>Meta发布Muse Realtime Voice，开放实时语音模型API</title>
+<link>https://www.aibase.com/news/32976</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32976</guid>
+<description>Meta发布Muse Realtime Voice，开放实时语音模型API (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 02:18:03 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:19:03 +0000</pubDate>
+</item>
+<item>
+<title>OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口</title>
+<link>https://www.aibase.com/news/32978</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32978</guid>
+<description>OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 18 Dec 2026 05:19:03 +0000</pubDate>
 </item>
 <item>
 <title>Rerun checks and manage reviews from pull request Overview</title>
@@ -120,20 +136,12 @@
 <pubDate>Thu, 17 Dec 2026 20:17:50 +0000</pubDate>
 </item>
 <item>
-<title>Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash</title>
-<link>https://www.aibase.com/news/32969</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32969</guid>
-<description>Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash (AIbase)</description>
+<title>美国男子全程用 AI 上大学：16 个月修完 22 门课拿到毕业证，一次书没看</title>
+<link>https://www.aibase.com/news/32979</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32979</guid>
+<description>美国男子全程用 AI 上大学：16 个月修完 22 门课拿到毕业证，一次书没看 (AIbase)</description>
 <category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 02:18:03 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户</title>
-<link>https://www.aibase.com/news/32967</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32967</guid>
-<description>OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 02:18:03 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 05:19:03 +0000</pubDate>
 </item>
 <item>
 <title>Secret risk assessments now show enterprise public leaks</title>
@@ -144,10 +152,10 @@
 <pubDate>Thu, 17 Dec 2026 16:46:51 +0000</pubDate>
 </item>
 <item>
-<title>Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端</title>
-<link>https://www.aibase.com/news/32968</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32968</guid>
-<description>Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端 (AIbase)</description>
+<title>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别</title>
+<link>https://www.aibase.com/news/32970</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32970</guid>
+<description>Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别 (AIbase)</description>
 <category>Industry news</category>
 <pubDate>Fri, 18 Dec 2026 02:18:03 +0000</pubDate>
 </item>
@@ -158,14 +166,6 @@
 <description>GitHub Code Quality checks billing before you enable it (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 16:20:31 +0000</pubDate>
-</item>
-<item>
-<title>三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面</title>
-<link>https://www.aibase.com/news/32966</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32966</guid>
-<description>三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 02:18:03 +0000</pubDate>
 </item>
 </channel>
 </rss>
