@@ -5,8 +5,16 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 14:17:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 17:18:03 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
+<item>
+<title>Introducing GPT-Live-1.2 with full-duplex video</title>
+<link>https://openai.com/index/introducing-gpt-live-1-2</link>
+<guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+<description>Introducing GPT-Live-1.2 with full-duplex video (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Fri, 18 Dec 2026 16:47:51 +0000</pubDate>
+</item>
 <item>
 <title>Separate policy for Copilot in GitHub Mobile</title>
 <link>https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga</link>
@@ -14,6 +22,14 @@
 <description>Separate policy for Copilot in GitHub Mobile (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
+</item>
+<item>
+<title>Adding custom CodeQL queries to Code Scanning</title>
+<link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
+<guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
+<description>Adding custom CodeQL queries to Code Scanning (GitHub AI &amp; ML)</description>
+<category>Official update</category>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
 <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
@@ -24,28 +40,12 @@
 <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
-<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
-<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
-<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
-<description>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day (GitHub AI &amp; ML)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
-</item>
-<item>
 <title>AI Scan adds alerts for weak and classical cryptography</title>
 <link>https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ</guid>
 <description>AI Scan adds alerts for weak and classical cryptography (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 13:37:18 +0000</pubDate>
-</item>
-<item>
-<title>Global post-election report</title>
-<link>https://openai.com/index/global-post-election-report</link>
-<guid isPermaLink="true">https://openai.com/index/global-post-election-report</guid>
-<description>Global post-election report (OpenAI News)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
 </item>
 <item>
 <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
@@ -56,12 +56,12 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-<link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app</guid>
-<description>Try the new Google Finance app on iOS for real-time market data and instant insights. (Google AI Blog)</description>
+<title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+<link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</link>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day</guid>
+<description>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day (GitHub AI &amp; ML)</description>
 <category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+<pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
 <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
@@ -136,20 +136,20 @@
 <pubDate>Thu, 17 Dec 2026 21:38:38 +0000</pubDate>
 </item>
 <item>
-<title>ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用</title>
-<link>https://www.aibase.com/news/32984</link>
-<guid isPermaLink="true">https://www.aibase.com/news/32984</guid>
-<description>ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Fri, 18 Dec 2026 08:19:06 +0000</pubDate>
-</item>
-<item>
 <title>Customize GitHub Copilot in the cloud with dotfiles</title>
 <link>https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</link>
 <guid isPermaLink="true">https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles</guid>
 <description>Customize GitHub Copilot in the cloud with dotfiles (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Thu, 17 Dec 2026 17:45:23 +0000</pubDate>
+</item>
+<item>
+<title>ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用</title>
+<link>https://www.aibase.com/news/32984</link>
+<guid isPermaLink="true">https://www.aibase.com/news/32984</guid>
+<description>ChatGPT 智能体 Dots 登陆 Apple Watch：抬腕即可查看、语音聊天，接入四款苹果原生应用 (AIbase)</description>
+<category>Industry news</category>
+<pubDate>Fri, 18 Dec 2026 08:19:06 +0000</pubDate>
 </item>
 <item>
 <title>OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍</title>
