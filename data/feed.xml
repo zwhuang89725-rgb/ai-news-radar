@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:18:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:18:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed.xml"/>
 <item>
 <title>支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -24,6 +24,14 @@
 <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
 </item>
 <item>
+<title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+<description>Hugging Face Blog</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+</item>
+<item>
 <title>将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning</title>
 <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
 <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
@@ -38,14 +46,6 @@
 <description>Google AI Blog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026</title>
@@ -96,14 +96,6 @@
 <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
 </item>
 <item>
-<title>微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-<description>Hugging Face Blog</description>
-<category>官方更新</category>
-<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
 <link>https://www.aibase.com/news/32989</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
@@ -120,9 +112,9 @@
 <pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
 </item>
 <item>
-<title>市场超出你的能力 / Market beyond your means</title>
-<link>https://openai.com/index/market-beyond-your-means</link>
-<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+<title>使用 Etched 从更好的模型到更快的推理 / From better models to faster inference with Etched</title>
+<link>https://openai.com/index/faster-inference-with-etched</link>
+<guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
 <description>OpenAI News</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
@@ -142,6 +134,14 @@
 <description>GitHub Changelog</description>
 <category>官方更新</category>
 <pubDate>Fri, 18 Dec 2026 13:37:18 +0000</pubDate>
+</item>
+<item>
+<title>市场超出你的能力 / Market beyond your means</title>
+<link>https://openai.com/index/market-beyond-your-means</link>
+<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+<description>OpenAI News</description>
+<category>官方更新</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话</title>

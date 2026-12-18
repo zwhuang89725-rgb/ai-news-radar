@@ -1,30 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:18:34.742344Z",
+  "generated_at": "2026-12-18T23:18:19.450272Z",
   "ok": true,
-  "active_count": 1,
+  "active_count": 0,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 1
+      "active_count": 0
     }
   ],
-  "incidents": [
-    {
-      "id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
-      "provider": "OpenAI",
-      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-      "title_zh": "Codex reviews, ChatGPT Automations, and API webhooks 出现问题",
-      "status": "investigating",
-      "impact": "minor",
-      "started_at": "2026-12-18T19:57:15Z",
-      "updated_at": "2026-12-18T20:09:31Z",
-      "message": "We’re continuing to investigate issues affecting Codex pull request reviews on GitHub, event-triggered ChatGPT Automations, and API webhooks for Responses, Batch, and agent sessions. Calls to Dots may fail to connect, and incoming email to Dots and some notifications may be delayed. Mobile subscription changes, including plan changes and cancellations, may take longer to appear in ChatGPT. Enterprise customers may experience delays before recent activity appears in the Compliance API.",
-      "affected_components": [],
-      "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
-    }
-  ]
+  "incidents": []
 }

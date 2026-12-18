@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:18:34.742344Z",
+  "generated_at": "2026-12-18T23:18:19.450272Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8807,
-      "importance": 0.8807,
-      "importance_score": 0.8807,
+      "score": 0.8743,
+      "importance": 0.8743,
+      "importance_score": 0.8743,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8371,
+        "recency": 0.8017,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -206,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8566,
-      "importance": 0.8566,
-      "importance_score": 0.8566,
+      "score": 0.8491,
+      "importance": 0.8491,
+      "importance_score": 0.8491,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.981,
+        "recency": 0.9394,
         "story_heat": 0.0
       },
       "category": "official",
@@ -241,181 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
-      }
-    },
-    {
-      "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8331,
-      "importance": 0.8331,
-      "importance_score": 0.8331,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9397,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-        "title_en": "Adding custom CodeQL queries to Code Scanning",
-        "title_original": "Adding custom CodeQL queries to Code Scanning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
-      }
-    },
-    {
-      "story_id": "story_46db83d6d02e",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8331,
-      "importance": 0.8331,
-      "importance_score": 0.8331,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9397,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -467,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8323,
-      "importance": 0.8323,
-      "importance_score": 0.8323,
+      "score": 0.8262,
+      "importance": 0.8262,
+      "importance_score": 0.8262,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.8017,
+        "recency": 0.7678,
         "story_heat": 0.0
       },
       "category": "official",
@@ -502,7 +328,181 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
+      }
+    },
+    {
+      "story_id": "story_6d479058974b",
+      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title_en": "Adding custom CodeQL queries to Code Scanning",
+          "title_original": "Adding custom CodeQL queries to Code Scanning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+          "title_en": "Adding custom CodeQL queries to Code Scanning",
+          "title_original": "Adding custom CodeQL queries to Code Scanning",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.826,
+      "importance": 0.826,
+      "importance_score": 0.826,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8999,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
+        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
+        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
+        "title_en": "Adding custom CodeQL queries to Code Scanning",
+        "title_original": "Adding custom CodeQL queries to Code Scanning",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T23:22:05.419909Z"
+      }
+    },
+    {
+      "story_id": "story_46db83d6d02e",
+      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.826,
+      "importance": 0.826,
+      "importance_score": 0.826,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8999,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T16:00:00Z",
+      "latest_at": "2026-12-18T16:00:00Z",
+      "primary_item": {
+        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
+        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
+        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -554,15 +554,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8494,
-      "importance": 0.8494,
-      "importance_score": 0.8494,
+      "score": 0.8419,
+      "importance": 0.8419,
+      "importance_score": 0.8419,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9855,
+        "recency": 0.9438,
         "story_heat": 0.0
       },
       "category": "official",
@@ -589,7 +589,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -641,15 +641,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8307,
-      "importance": 0.8307,
-      "importance_score": 0.8307,
+      "score": 0.8243,
+      "importance": 0.8243,
+      "importance_score": 0.8243,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8371,
+        "recency": 0.8017,
         "story_heat": 0.0
       },
       "category": "official",
@@ -676,7 +676,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -728,15 +728,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8142,
-      "importance": 0.8142,
-      "importance_score": 0.8142,
+      "score": 0.8086,
+      "importance": 0.8086,
+      "importance_score": 0.8086,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7458,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -763,7 +763,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -815,15 +815,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8412,
-      "importance": 0.8412,
-      "importance_score": 0.8412,
+      "score": 0.8337,
+      "importance": 0.8337,
+      "importance_score": 0.8337,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9843,
+        "recency": 0.9427,
         "story_heat": 0.0
       },
       "category": "official",
@@ -850,7 +850,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -902,15 +902,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8054,
-      "importance": 0.8054,
-      "importance_score": 0.8054,
+      "score": 0.7998,
+      "importance": 0.7998,
+      "importance_score": 0.7998,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7412,
+        "recency": 0.7098,
         "story_heat": 0.0
       },
       "category": "official",
@@ -937,7 +937,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -989,15 +989,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8305,
-      "importance": 0.8305,
-      "importance_score": 0.8305,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8805,
+        "recency": 0.8433,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1024,94 +1024,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
-      }
-    },
-    {
-      "story_id": "story_397d1b11bc2b",
-      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7335,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T22:51:03Z",
-      "latest_at": "2026-12-17T22:51:03Z",
-      "primary_item": {
-        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-        "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_zh": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
-        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1163,15 +1076,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1196,7 +1109,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1248,15 +1161,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8352,
-      "importance": 0.8352,
-      "importance_score": 0.8352,
+      "score": 0.8283,
+      "importance": 0.8283,
+      "importance_score": 0.8283,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9069,
+        "recency": 0.8685,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1283,26 +1196,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
-      "story_id": "story_6337695e01f5",
-      "title": "市场超出你的能力 / Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "primary_url": "https://openai.com/index/market-beyond-your-means",
+      "story_id": "story_a15eb0a86055",
+      "title": "使用 Etched 从更好的模型到更快的推理 / From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "primary_url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "市场超出你的能力 / Market beyond your means",
-          "title_zh": "市场超出你的能力",
-          "title_en": "Market beyond your means",
-          "title_original": "Market beyond your means",
+          "id": "7fac849a7408356076e72c9b59cd8b37514a944d",
+          "title": "使用 Etched 从更好的模型到更快的推理 / From better models to faster inference with Etched",
+          "title_zh": "使用 Etched 从更好的模型到更快的推理",
+          "title_en": "From better models to faster inference with Etched",
+          "title_original": "From better models to faster inference with Etched",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/market-beyond-your-means",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1317,14 +1230,14 @@
       ],
       "items": [
         {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "市场超出你的能力 / Market beyond your means",
-          "title_zh": "市场超出你的能力",
-          "title_en": "Market beyond your means",
-          "title_original": "Market beyond your means",
+          "id": "7fac849a7408356076e72c9b59cd8b37514a944d",
+          "title": "使用 Etched 从更好的模型到更快的推理 / From better models to faster inference with Etched",
+          "title_zh": "使用 Etched 从更好的模型到更快的推理",
+          "title_en": "From better models to faster inference with Etched",
+          "title_original": "From better models to faster inference with Etched",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/market-beyond-your-means",
+          "url": "https://openai.com/index/faster-inference-with-etched",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
@@ -1335,15 +1248,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8062,
-      "importance": 0.8062,
-      "importance_score": 0.8062,
+      "score": 0.8006,
+      "importance": 0.8006,
+      "importance_score": 0.8006,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7458,
+        "recency": 0.7142,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1355,14 +1268,14 @@
       "earliest_at": "2026-12-18T00:00:00Z",
       "latest_at": "2026-12-18T00:00:00Z",
       "primary_item": {
-        "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-        "title": "市场超出你的能力 / Market beyond your means",
-        "title_zh": "市场超出你的能力",
-        "title_en": "Market beyond your means",
-        "title_original": "Market beyond your means",
+        "id": "7fac849a7408356076e72c9b59cd8b37514a944d",
+        "title": "使用 Etched 从更好的模型到更快的推理 / From better models to faster inference with Etched",
+        "title_zh": "使用 Etched 从更好的模型到更快的推理",
+        "title_en": "From better models to faster inference with Etched",
+        "title_original": "From better models to faster inference with Etched",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/market-beyond-your-means",
+        "url": "https://openai.com/index/faster-inference-with-etched",
         "source": "OpenAI News",
         "source_name": "Official AI Updates"
       },
@@ -1370,7 +1283,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1422,15 +1335,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1455,7 +1368,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1507,15 +1420,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8274,
-      "importance": 0.8274,
-      "importance_score": 0.8274,
+      "score": 0.8205,
+      "importance": 0.8205,
+      "importance_score": 0.8205,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9079,
+        "recency": 0.8695,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1542,7 +1455,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
+      }
+    },
+    {
+      "story_id": "story_6337695e01f5",
+      "title": "市场超出你的能力 / Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "primary_url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
+          "title": "市场超出你的能力 / Market beyond your means",
+          "title_zh": "市场超出你的能力",
+          "title_en": "Market beyond your means",
+          "title_original": "Market beyond your means",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
+          "title": "市场超出你的能力 / Market beyond your means",
+          "title_zh": "市场超出你的能力",
+          "title_en": "Market beyond your means",
+          "title_original": "Market beyond your means",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8006,
+      "importance": 0.8006,
+      "importance_score": 0.8006,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7142,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:00:00Z",
+      "latest_at": "2026-12-18T00:00:00Z",
+      "primary_item": {
+        "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
+        "title": "市场超出你的能力 / Market beyond your means",
+        "title_zh": "市场超出你的能力",
+        "title_en": "Market beyond your means",
+        "title_original": "Market beyond your means",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1594,15 +1594,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1627,7 +1627,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1679,15 +1679,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8082,
-      "importance": 0.8082,
-      "importance_score": 0.8082,
+      "score": 0.8024,
+      "importance": 0.8024,
+      "importance_score": 0.8024,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7564,
+        "recency": 0.7244,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1714,7 +1714,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     },
     {
@@ -1766,15 +1766,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7326,
+      "importance": 0.7326,
+      "importance_score": 0.7326,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.841,
+        "recency": 0.8054,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1799,7 +1799,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-18T20:22:25.962886Z"
+        "scored_at": "2026-12-18T23:22:05.419909Z"
       }
     }
   ]

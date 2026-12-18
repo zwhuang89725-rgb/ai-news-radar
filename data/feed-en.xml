@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:18:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:18:19 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
 <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -24,6 +24,14 @@
 <pubDate>Fri, 18 Dec 2026 18:58:43 +0000</pubDate>
 </item>
 <item>
+<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+<description>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face Blog)</description>
+<category>Official update</category>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+</item>
+<item>
 <title>Adding custom CodeQL queries to Code Scanning</title>
 <link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</link>
 <guid isPermaLink="true">https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning</guid>
@@ -38,14 +46,6 @@
 <description>Google’s 2026 year in review: Research breakthroughs for the agentic era (Google AI Blog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
-<description>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 </item>
 <item>
 <title>GitHub Copilot models deprecated on December 18, 2026</title>
@@ -96,14 +96,6 @@
 <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
 </item>
 <item>
-<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-<description>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents (Hugging Face Blog)</description>
-<category>Official update</category>
-<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证</title>
 <link>https://www.aibase.com/news/32989</link>
 <guid isPermaLink="true">https://www.aibase.com/news/32989</guid>
@@ -120,10 +112,10 @@
 <pubDate>Fri, 18 Dec 2026 13:32:36 +0000</pubDate>
 </item>
 <item>
-<title>Market beyond your means</title>
-<link>https://openai.com/index/market-beyond-your-means</link>
-<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-<description>Market beyond your means (OpenAI News)</description>
+<title>From better models to faster inference with Etched</title>
+<link>https://openai.com/index/faster-inference-with-etched</link>
+<guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
+<description>From better models to faster inference with Etched (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
@@ -142,6 +134,14 @@
 <description>AI Scan adds alerts for weak and classical cryptography (GitHub Changelog)</description>
 <category>Official update</category>
 <pubDate>Fri, 18 Dec 2026 13:37:18 +0000</pubDate>
+</item>
+<item>
+<title>Market beyond your means</title>
+<link>https://openai.com/index/market-beyond-your-means</link>
+<guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+<description>Market beyond your means (OpenAI News)</description>
+<category>Official update</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 <item>
 <title>DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话</title>
