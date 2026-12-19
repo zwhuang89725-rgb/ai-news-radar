@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T14:17:34.048792Z",
+  "generated_at": "2026-12-19T17:19:03.643813Z",
   "window_hours": 24,
-  "total_items": 19,
+  "total_items": 15,
   "items": [
     {
       "story_id": "story_46361161c9bc",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8162,
-      "importance": 0.8162,
-      "importance_score": 0.8162,
+      "score": 0.8104,
+      "importance": 0.8104,
+      "importance_score": 0.8104,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7566,
+        "recency": 0.7243,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,181 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
-      }
-    },
-    {
-      "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7945,
-      "importance": 0.7945,
-      "importance_score": 0.7945,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7248,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-        "title_en": "Adding custom CodeQL queries to Code Scanning",
-        "title_original": "Adding custom CodeQL queries to Code Scanning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
-      }
-    },
-    {
-      "story_id": "story_46db83d6d02e",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7945,
-      "importance": 0.7945,
-      "importance_score": 0.7945,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7248,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -313,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8088,
-      "importance": 0.8088,
-      "importance_score": 0.8088,
+      "score": 0.803,
+      "importance": 0.803,
+      "importance_score": 0.803,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7601,
+        "recency": 0.7276,
         "story_heat": 0.0
       },
       "category": "official",
@@ -348,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -400,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8007,
-      "importance": 0.8007,
-      "importance_score": 0.8007,
+      "score": 0.7948,
+      "importance": 0.7948,
+      "importance_score": 0.7948,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7592,
+        "recency": 0.7268,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -520,15 +346,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6199,
-      "importance": 0.6199,
-      "importance_score": 0.6199,
+      "score": 0.6125,
+      "importance": 0.6125,
+      "importance_score": 0.6125,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.54,
         "ai_relevance": 0.73,
-        "recency": 0.9578,
+        "recency": 0.9168,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -553,11 +379,11 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
-      "story_id": "story_2dc6e737eac5",
+      "story_id": "story_3414631f57bb",
       "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
       "url": "https://www.producthunt.com/products/deepseek",
       "primary_url": "https://www.producthunt.com/products/deepseek",
@@ -577,7 +403,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-19T14:20:03Z",
+          "updated_at": "2026-12-19T17:17:23Z",
           "recency_basis": "updated_at"
         },
         {
@@ -616,7 +442,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-19T14:20:03Z",
+          "updated_at": "2026-12-19T17:17:23Z",
           "recency_basis": "updated_at"
         },
         {
@@ -638,23 +464,23 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5941,
+      "importance": 0.5941,
+      "importance_score": 0.5941,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9996,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T14:20:03Z",
-      "latest_at": "2026-12-19T14:21:05.718000Z",
+      "earliest_at": "2026-12-19T14:21:05.718000Z",
+      "latest_at": "2026-12-19T17:17:23Z",
       "primary_item": {
         "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
         "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
@@ -671,125 +497,460 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
-      "story_id": "story_c46bb8900659",
-      "title": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出 / Inflow AI — Bring AI to every text field for context aware output",
-      "url": "https://www.producthunt.com/products/meridian-16",
-      "primary_url": "https://www.producthunt.com/products/meridian-16",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
+      "story_id": "story_82abf4da89ff",
+      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+      "url": "https://github.com/the-shop/mitnc",
+      "primary_url": "https://github.com/the-shop/mitnc",
+      "source": "github.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
-          "title": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出 / Inflow AI — Bring AI to every text field for context aware output",
-          "title_zh": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出",
-          "title_en": "Inflow AI — Bring AI to every text field for context aware output",
-          "title_original": "Inflow AI — Bring AI to every text field for context aware output",
-          "summary": "Bring AI to every text field for context aware output",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/meridian-16",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-17T13:48:13Z",
-          "updated_at": "2026-12-19T14:02:32Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "5917678ca3f21cbe3a98754debd38d1b9f10b2e8",
-          "title": "Inflow AI",
-          "title_zh": null,
-          "title_en": "Inflow AI",
-          "title_original": "Inflow AI",
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": null,
+          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/meridian-16",
-          "source": "producthunt",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
+          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-18T14:20:59.960000Z",
+          "published_at": "2026-12-19T16:14:51Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
-        "Product Hunt",
-        "producthunt"
+        "Hacker News",
+        "github.com",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
-          "title": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出 / Inflow AI — Bring AI to every text field for context aware output",
-          "title_zh": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出",
-          "title_en": "Inflow AI — Bring AI to every text field for context aware output",
-          "title_original": "Inflow AI — Bring AI to every text field for context aware output",
-          "summary": "Bring AI to every text field for context aware output",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/meridian-16",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-17T13:48:13Z",
-          "updated_at": "2026-12-19T14:02:32Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "5917678ca3f21cbe3a98754debd38d1b9f10b2e8",
-          "title": "Inflow AI",
-          "title_zh": null,
-          "title_en": "Inflow AI",
-          "title_original": "Inflow AI",
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": null,
+          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/meridian-16",
-          "source": "producthunt",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
+          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-18T14:20:59.960000Z",
+          "published_at": "2026-12-19T16:14:51Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5935,
-      "importance": 0.5935,
-      "importance_score": 0.5935,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5694,
+      "importance": 0.5694,
+      "importance_score": 0.5694,
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9964,
-        "story_heat": 0.25
+        "recency": 0.9924,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-18T14:20:59.960000Z",
-      "latest_at": "2026-12-19T14:02:32Z",
+      "earliest_at": "2026-12-19T16:14:51Z",
+      "latest_at": "2026-12-19T16:47:33.519000Z",
       "primary_item": {
-        "id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
-        "title": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出 / Inflow AI — Bring AI to every text field for context aware output",
-        "title_zh": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出",
-        "title_en": "Inflow AI — Bring AI to every text field for context aware output",
-        "title_original": "Inflow AI — Bring AI to every text field for context aware output",
-        "summary": "Bring AI to every text field for context aware output",
+        "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+        "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "title_en": null,
+        "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/meridian-16",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
+        "url": "https://github.com/the-shop/mitnc",
+        "source": "github.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
+      }
+    },
+    {
+      "story_id": "story_0d3dc98e2373",
+      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "www.npr.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "02d35d4282de6749748c29fba799131a89d806e6",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_en": null,
+          "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:15:41.154000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b5200fe398b888d837319b347b0996134cb14329",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "hackernews",
+        "www.npr.org"
+      ],
+      "items": [
+        {
+          "id": "02d35d4282de6749748c29fba799131a89d806e6",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_en": null,
+          "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:15:41.154000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b5200fe398b888d837319b347b0996134cb14329",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5681,
+      "importance": 0.5681,
+      "importance_score": 0.5681,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9849,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T13:39:22Z",
+      "latest_at": "2026-12-19T16:15:41.154000Z",
+      "primary_item": {
+        "id": "02d35d4282de6749748c29fba799131a89d806e6",
+        "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+        "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+        "title_en": null,
+        "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "source": "www.npr.org",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T17:23:08.415632Z"
+      }
+    },
+    {
+      "story_id": "story_4b2ff71455f3",
+      "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "primary_url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": null,
+          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T15:27:40.656000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5198c3de8e7fd36a95b6d2d584172226591eb1eb",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T14:06:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
+          "title": "Anthropic正在成为科学自由的最大威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic正在成为科学自由的最大威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50965083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:06:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": null,
+          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T15:27:40.656000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5198c3de8e7fd36a95b6d2d584172226591eb1eb",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T14:06:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
+          "title": "Anthropic正在成为科学自由的最大威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic正在成为科学自由的最大威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50965083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:06:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.566,
+      "importance": 0.566,
+      "importance_score": 0.566,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9735,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T14:06:24Z",
+      "latest_at": "2026-12-19T15:27:40.656000Z",
+      "primary_item": {
+        "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
+        "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+        "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+        "title_en": null,
+        "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/mark_k/status/2134189805395120497",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -874,15 +1035,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9578,
+        "recency": 0.9168,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -907,7 +1068,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -1025,15 +1186,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5459,
-      "importance": 0.5459,
-      "importance_score": 0.5459,
+      "score": 0.5393,
+      "importance": 0.5393,
+      "importance_score": 0.5393,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8618,
+        "recency": 0.825,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1058,125 +1219,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
-      }
-    },
-    {
-      "story_id": "story_0d3dc98e2373",
-      "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
-      "sources": [
-        {
-          "id": "b5200fe398b888d837319b347b0996134cb14329",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50964854",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "b5200fe398b888d837319b347b0996134cb14329",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50964854",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T13:39:22Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5442,
-      "importance": 0.5442,
-      "importance_score": 0.5442,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9908,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T13:39:22Z",
-      "latest_at": "2026-12-19T13:39:22Z",
-      "primary_item": {
-        "id": "b5200fe398b888d837319b347b0996134cb14329",
-        "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-        "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "source": "HN Algolia · AI 24h",
-        "source_name": "Hacker News"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -1294,15 +1337,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5384,
-      "importance": 0.5384,
-      "importance_score": 0.5384,
+      "score": 0.532,
+      "importance": 0.532,
+      "importance_score": 0.532,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8198,
+        "recency": 0.7847,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1327,7 +1370,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -1445,15 +1488,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5372,
-      "importance": 0.5372,
-      "importance_score": 0.5372,
+      "score": 0.531,
+      "importance": 0.531,
+      "importance_score": 0.531,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8134,
+        "recency": 0.7787,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1478,158 +1521,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
-      }
-    },
-    {
-      "story_id": "story_9081cc1821e9",
-      "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "primary_url": "https://news.ycombinator.com/item?id=50954030",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_en": null,
-          "title_original": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T22:07:41.050000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3a23bc6d8a5226c864106b9bf54f44185b6d1032",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
-          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_en": "Ask HN: What is the point of LICENCE in AI age?",
-          "title_original": "Ask HN: What is the point of LICENCE in AI age?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-18T16:59:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
-          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_en": "Ask HN: What is the point of LICENCE in the AI age?",
-          "title_original": "Ask HN: What is the point of LICENCE in the AI age?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:59:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_en": null,
-          "title_original": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T22:07:41.050000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3a23bc6d8a5226c864106b9bf54f44185b6d1032",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
-          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_en": "Ask HN: What is the point of LICENCE in AI age?",
-          "title_original": "Ask HN: What is the point of LICENCE in AI age?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-18T16:59:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
-          "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "title_en": "Ask HN: What is the point of LICENCE in the AI age?",
-          "title_original": "Ask HN: What is the point of LICENCE in the AI age?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:59:32Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5333,
-      "importance": 0.5333,
-      "importance_score": 0.5333,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7918,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T16:59:32Z",
-      "latest_at": "2026-12-18T22:07:41.050000Z",
-      "primary_item": {
-        "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
-        "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-        "title_zh": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-        "title_en": null,
-        "title_original": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=50954030",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -1714,15 +1606,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5288,
-      "importance": 0.5288,
-      "importance_score": 0.5288,
+      "score": 0.5218,
+      "importance": 0.5218,
+      "importance_score": 0.5218,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9056,
+        "recency": 0.8669,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1747,158 +1639,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
-      }
-    },
-    {
-      "story_id": "story_5237631ce446",
-      "title": "支持全双工视频的 GPT‑Live‑1.2",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "openai.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": null,
-          "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:04:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "653591bf4be25eea80c8ed14df7cd6c0c6bcb340",
-          "title": "带全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "带全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50953208",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:04:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": null,
-          "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:04:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "653591bf4be25eea80c8ed14df7cd6c0c6bcb340",
-          "title": "带全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "带全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50953208",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:04:39Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5228,
-      "importance": 0.5228,
-      "importance_score": 0.5228,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7332,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T16:04:39Z",
-      "latest_at": "2026-12-18T16:47:51.955000Z",
-      "primary_item": {
-        "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-        "title": "支持全双工视频的 GPT‑Live‑1.2",
-        "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-        "title_en": null,
-        "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "openai.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -1983,15 +1724,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.51,
-      "importance": 0.51,
-      "importance_score": 0.51,
+      "score": 0.5038,
+      "importance": 0.5038,
+      "importance_score": 0.5038,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.801,
+        "recency": 0.7667,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2016,7 +1757,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     },
     {
@@ -2101,15 +1842,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5067,
-      "importance": 0.5067,
-      "importance_score": 0.5067,
+      "score": 0.5007,
+      "importance": 0.5007,
+      "importance_score": 0.5007,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7827,
+        "recency": 0.7493,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2134,125 +1875,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
-      }
-    },
-    {
-      "story_id": "story_72733d8622e7",
-      "title": "Anthropic 的 Rattle 语言",
-      "url": "https://github.com/anthropics/rattle",
-      "primary_url": "https://github.com/anthropics/rattle",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
-          "title": "Anthropic 的 Rattle 语言",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": null,
-          "title_original": "Anthropic 的 Rattle 语言",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T17:03:48.854000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "cab85f71f0fff258bf5364f9f6fab77de5f04b3b",
-          "title": "Anthropic 的 Rattle 语言 / Anthropic's Rattle Language",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": "Anthropic's Rattle Language",
-          "title_original": "Anthropic's Rattle Language",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:15:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
-          "title": "Anthropic 的 Rattle 语言",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": null,
-          "title_original": "Anthropic 的 Rattle 语言",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T17:03:48.854000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "cab85f71f0fff258bf5364f9f6fab77de5f04b3b",
-          "title": "Anthropic 的 Rattle 语言 / Anthropic's Rattle Language",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": "Anthropic's Rattle Language",
-          "title_original": "Anthropic's Rattle Language",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:15:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4983,
-      "importance": 0.4983,
-      "importance_score": 0.4983,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.736,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T16:15:01Z",
-      "latest_at": "2026-12-18T17:03:48.854000Z",
-      "primary_item": {
-        "id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
-        "title": "Anthropic 的 Rattle 语言",
-        "title_zh": "Anthropic 的 Rattle 语言",
-        "title_en": null,
-        "title_original": "Anthropic 的 Rattle 语言",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/anthropics/rattle",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:21:25.873857Z"
+        "scored_at": "2026-12-19T17:23:08.415632Z"
       }
     }
   ]
