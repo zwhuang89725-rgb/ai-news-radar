@@ -1,267 +1,222 @@
 {
-  "generated_at": "2026-12-19T17:19:03.643813Z",
+  "generated_at": "2026-12-19T20:18:06.613746Z",
   "window_hours": 24,
-  "total_items": 15,
+  "total_items": 13,
   "items": [
     {
-      "story_id": "story_46361161c9bc",
-      "title": "Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_bd7e066a4177",
+      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+      "url": "https://github.com/the-shop/mitnc",
+      "primary_url": "https://github.com/the-shop/mitnc",
+      "source": "github.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
-          "title": "Gemini Helium in GitHub Copilot",
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": null,
+          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "211b2f416b2a577f4755874e31334226a306261a",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_original": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e07ba6da163d282179b2ea9b0d4c04469916ee7d",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
           "title_zh": null,
-          "title_en": "Gemini Helium in GitHub Copilot",
-          "title_original": "Gemini Helium in GitHub Copilot",
+          "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_original": "MIT + NO CLAUDE License (MITNC-1.0)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T18:58:43Z",
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
+          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:14:51Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 1,
+      "source_count": 5,
       "source_names": [
-        "GitHub Changelog"
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "github.com",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
-          "title": "Gemini Helium in GitHub Copilot",
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": null,
+          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "211b2f416b2a577f4755874e31334226a306261a",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_original": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e07ba6da163d282179b2ea9b0d4c04469916ee7d",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
           "title_zh": null,
-          "title_en": "Gemini Helium in GitHub Copilot",
-          "title_original": "Gemini Helium in GitHub Copilot",
+          "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "title_original": "MIT + NO CLAUDE License (MITNC-1.0)",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T18:58:43Z",
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T16:14:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
+          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:14:51Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8104,
-      "importance": 0.8104,
-      "importance_score": 0.8104,
-      "importance_label": "官方更新",
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6119,
+      "importance": 0.6119,
+      "importance_score": 0.6119,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7243,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9506,
+        "story_heat": 1.0
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-18T18:58:43Z",
-      "latest_at": "2026-12-18T18:58:43Z",
+      "earliest_at": "2026-12-19T16:14:51Z",
+      "latest_at": "2026-12-19T16:47:33.519000Z",
       "primary_item": {
-        "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
-        "title": "Gemini Helium in GitHub Copilot",
-        "title_zh": null,
-        "title_en": "Gemini Helium in GitHub Copilot",
-        "title_original": "Gemini Helium in GitHub Copilot",
+        "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+        "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "title_en": null,
+        "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "url": "https://github.com/the-shop/mitnc",
+        "source": "github.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
-      }
-    },
-    {
-      "story_id": "story_3d90968c8468",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-          "title_en": "GitHub Copilot models deprecated on December 18, 2026",
-          "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:18:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-          "title_en": "GitHub Copilot models deprecated on December 18, 2026",
-          "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:18:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.803,
-      "importance": 0.803,
-      "importance_score": 0.803,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7276,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:18:01Z",
-      "latest_at": "2026-12-18T19:18:01Z",
-      "primary_item": {
-        "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-        "title_zh": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-        "title_en": "GitHub Copilot models deprecated on December 18, 2026",
-        "title_original": "GitHub Copilot models deprecated on December 18, 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
-      }
-    },
-    {
-      "story_id": "story_0ca638711cb6",
-      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
-          "title_en": "GitHub Apps now trust Actions workflows as credentials",
-          "title_original": "GitHub Apps now trust Actions workflows as credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:13:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
-          "title_en": "GitHub Apps now trust Actions workflows as credentials",
-          "title_original": "GitHub Apps now trust Actions workflows as credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:13:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7948,
-      "importance": 0.7948,
-      "importance_score": 0.7948,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7268,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:13:01Z",
-      "latest_at": "2026-12-18T19:13:01Z",
-      "primary_item": {
-        "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-        "title_zh": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
-        "title_en": "GitHub Apps now trust Actions workflows as credentials",
-        "title_original": "GitHub Apps now trust Actions workflows as credentials",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -346,15 +301,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6125,
-      "importance": 0.6125,
-      "importance_score": 0.6125,
+      "score": 0.6056,
+      "importance": 0.6056,
+      "importance_score": 0.6056,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.54,
         "ai_relevance": 0.73,
-        "recency": 0.9168,
+        "recency": 0.8782,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -379,7 +334,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -403,7 +358,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-19T17:17:23Z",
+          "updated_at": "2026-12-19T20:03:57Z",
           "recency_basis": "updated_at"
         },
         {
@@ -442,7 +397,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-14T12:34:12Z",
-          "updated_at": "2026-12-19T17:17:23Z",
+          "updated_at": "2026-12-19T20:03:57Z",
           "recency_basis": "updated_at"
         },
         {
@@ -464,15 +419,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
+      "score": 0.5936,
+      "importance": 0.5936,
+      "importance_score": 0.5936,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9996,
+        "recency": 0.9966,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -480,7 +435,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-19T14:21:05.718000Z",
-      "latest_at": "2026-12-19T17:17:23Z",
+      "latest_at": "2026-12-19T20:03:57Z",
       "primary_item": {
         "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
         "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
@@ -497,158 +452,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
-      }
-    },
-    {
-      "story_id": "story_82abf4da89ff",
-      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-      "url": "https://github.com/the-shop/mitnc",
-      "primary_url": "https://github.com/the-shop/mitnc",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
-          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "title_en": null,
-          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/the-shop/mitnc",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T16:47:33.519000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
-          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
-          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "title_en": "Mitnc – MIT for everyone except Anthropic license",
-          "title_original": "Mitnc – MIT for everyone except Anthropic license",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/the-shop/mitnc",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T16:14:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
-          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
-          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
-          "title_en": "Mitnc – MIT for everyone except Anthropic license",
-          "title_original": "Mitnc – MIT for everyone except Anthropic license",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50966598",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T16:14:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "github.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
-          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "title_en": null,
-          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/the-shop/mitnc",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T16:47:33.519000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
-          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
-          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-          "title_en": "Mitnc – MIT for everyone except Anthropic license",
-          "title_original": "Mitnc – MIT for everyone except Anthropic license",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/the-shop/mitnc",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T16:14:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
-          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
-          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
-          "title_en": "Mitnc – MIT for everyone except Anthropic license",
-          "title_original": "Mitnc – MIT for everyone except Anthropic license",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50966598",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T16:14:51Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5694,
-      "importance": 0.5694,
-      "importance_score": 0.5694,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9924,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T16:14:51Z",
-      "latest_at": "2026-12-19T16:47:33.519000Z",
-      "primary_item": {
-        "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
-        "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-        "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-        "title_en": null,
-        "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/the-shop/mitnc",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -766,15 +570,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5681,
-      "importance": 0.5681,
-      "importance_score": 0.5681,
+      "score": 0.5606,
+      "importance": 0.5606,
+      "importance_score": 0.5606,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9849,
+        "recency": 0.9433,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -799,7 +603,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -917,15 +721,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.566,
-      "importance": 0.566,
-      "importance_score": 0.566,
+      "score": 0.5586,
+      "importance": 0.5586,
+      "importance_score": 0.5586,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9735,
+        "recency": 0.9325,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -950,7 +754,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -1035,15 +839,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5792,
-      "importance": 0.5792,
-      "importance_score": 0.5792,
+      "score": 0.5723,
+      "importance": 0.5723,
+      "importance_score": 0.5723,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9168,
+        "recency": 0.8782,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1068,11 +872,129 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
-      "story_id": "story_913fc0c193fc",
+      "story_id": "story_e53b25d2c2fb",
+      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "primary_url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "2781e0de5e3f0b46f6fc29ffc1d24081ac7c8433",
+          "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "title_zh": null,
+          "title_en": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "title_original": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T18:52:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
+          "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "title_zh": null,
+          "title_en": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "title_original": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "2781e0de5e3f0b46f6fc29ffc1d24081ac7c8433",
+          "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "title_zh": null,
+          "title_en": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "title_original": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T18:52:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
+          "title": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "title_zh": null,
+          "title_en": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "title_original": "Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5421,
+      "importance": 0.5421,
+      "importance_score": 0.5421,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9796,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:08:32Z",
+      "latest_at": "2026-12-19T18:52:36Z",
+      "primary_item": {
+        "id": "2781e0de5e3f0b46f6fc29ffc1d24081ac7c8433",
+        "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+        "title_zh": null,
+        "title_en": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+        "title_original": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T20:35:14.566162Z"
+      }
+    },
+    {
+      "story_id": "story_304d86ca9fa3",
       "title": "扩大我们在人工智能研究方面的保障措施",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "primary_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -1096,6 +1018,22 @@
           "recency_basis": null
         },
         {
+          "id": "dd61249d8337a61875a47d6f50a5461d9679a764",
+          "title": "扩大我们在人工智能研究方面的保障措施 / Expanding our safeguards on AI research",
+          "title_zh": "扩大我们在人工智能研究方面的保障措施",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_original": "Expanding our safeguards on AI research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T01:45:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
           "id": "6636ac81556b64970a7f0241fc2eaae8fd51eb77",
           "title": "扩大对人工智能研究的保障 / Expanding our safeguards on AI research",
           "title_zh": "扩大对人工智能研究的保障",
@@ -1110,27 +1048,11 @@
           "published_at": "2026-12-19T01:45:19Z",
           "updated_at": null,
           "recency_basis": null
-        },
-        {
-          "id": "f7a661736cbab11821e3d71b792e9206ef2963d3",
-          "title": "扩大我们在人工智能研究方面的保障措施 / Expanding our safeguards on AI research",
-          "title_zh": "扩大我们在人工智能研究方面的保障措施",
-          "title_en": "Expanding our safeguards on AI research",
-          "title_original": "Expanding our safeguards on AI research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T01:45:19Z",
-          "updated_at": null,
-          "recency_basis": null
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.anthropic.com"
       ],
@@ -1152,6 +1074,22 @@
           "recency_basis": null
         },
         {
+          "id": "dd61249d8337a61875a47d6f50a5461d9679a764",
+          "title": "扩大我们在人工智能研究方面的保障措施 / Expanding our safeguards on AI research",
+          "title_zh": "扩大我们在人工智能研究方面的保障措施",
+          "title_en": "Expanding our safeguards on AI research",
+          "title_original": "Expanding our safeguards on AI research",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T01:45:19Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
           "id": "6636ac81556b64970a7f0241fc2eaae8fd51eb77",
           "title": "扩大对人工智能研究的保障 / Expanding our safeguards on AI research",
           "title_zh": "扩大对人工智能研究的保障",
@@ -1166,35 +1104,19 @@
           "published_at": "2026-12-19T01:45:19Z",
           "updated_at": null,
           "recency_basis": null
-        },
-        {
-          "id": "f7a661736cbab11821e3d71b792e9206ef2963d3",
-          "title": "扩大我们在人工智能研究方面的保障措施 / Expanding our safeguards on AI research",
-          "title_zh": "扩大我们在人工智能研究方面的保障措施",
-          "title_en": "Expanding our safeguards on AI research",
-          "title_original": "Expanding our safeguards on AI research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T01:45:19Z",
-          "updated_at": null,
-          "recency_basis": null
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5393,
-      "importance": 0.5393,
-      "importance_score": 0.5393,
+      "score": 0.533,
+      "importance": 0.533,
+      "importance_score": 0.533,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.825,
+        "recency": 0.7902,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1219,7 +1141,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -1247,7 +1169,7 @@
           "recency_basis": null
         },
         {
-          "id": "c2a8f4076535dd06a5afda6798e5528e7b03253a",
+          "id": "62b87d052f900c65a3d6f5079c5f36f0d9ef18d8",
           "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞 / Three bugs in Anthropic's verified Rattle parser",
           "title_zh": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
           "title_en": "Three bugs in Anthropic's verified Rattle parser",
@@ -1255,9 +1177,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-18T23:17:24Z",
           "updated_at": null,
           "recency_basis": null
@@ -1281,7 +1203,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "modulovalue.com"
       ],
@@ -1303,7 +1225,7 @@
           "recency_basis": null
         },
         {
-          "id": "c2a8f4076535dd06a5afda6798e5528e7b03253a",
+          "id": "62b87d052f900c65a3d6f5079c5f36f0d9ef18d8",
           "title": "Anthropic 已验证的 Rattle 解析器中的三个漏洞 / Three bugs in Anthropic's verified Rattle parser",
           "title_zh": "Anthropic 已验证的 Rattle 解析器中的三个漏洞",
           "title_en": "Three bugs in Anthropic's verified Rattle parser",
@@ -1311,9 +1233,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-18T23:17:24Z",
           "updated_at": null,
           "recency_basis": null
@@ -1337,15 +1259,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.532,
-      "importance": 0.532,
-      "importance_score": 0.532,
+      "score": 0.5261,
+      "importance": 0.5261,
+      "importance_score": 0.5261,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7847,
+        "recency": 0.7516,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1370,197 +1292,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
-      "story_id": "story_e41b6b37f239",
-      "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "primary_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "source": "apnews.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "title_en": null,
-          "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T23:59:38.631000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c068567cc262ab16201307b164e4653ac08b582f",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T18:16:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
-          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具",
-          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50955160",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T18:16:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "apnews.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "title_en": null,
-          "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T23:59:38.631000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "c068567cc262ab16201307b164e4653ac08b582f",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T18:16:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
-          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_zh": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具",
-          "title_en": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "title_original": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50955160",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T18:16:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.531,
-      "importance": 0.531,
-      "importance_score": 0.531,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7787,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T18:16:57Z",
-      "latest_at": "2026-12-18T23:59:38.631000Z",
-      "primary_item": {
-        "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
-        "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-        "title_zh": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-        "title_en": null,
-        "title_original": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-        "source": "apnews.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
-      }
-    },
-    {
-      "story_id": "story_08cc01332ce5",
-      "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi",
-      "primary_url": "https://mlnews.fyi",
+      "story_id": "story_586201f68679",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "primary_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "Hacker News",
       "source_name": "TechURLs",
       "sources": [
         {
-          "id": "aaf704b7aab5a23d504aa554265cd51bb1a3e57d",
-          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
-          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
-          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_zh": null,
+          "title_en": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_original": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://mlnews.fyi",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-19T07:25:36Z",
+          "published_at": "2026-12-19T17:41:33Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "d7066137b779993847a6cfa5198ddb972f215d3c",
-          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
-          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
-          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_zh": null,
+          "title_en": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_original": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50962553",
+          "url": "https://news.ycombinator.com/item?id=50967788",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-19T07:25:36Z",
+          "published_at": "2026-12-19T17:41:33Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1572,66 +1343,66 @@
       ],
       "items": [
         {
-          "id": "aaf704b7aab5a23d504aa554265cd51bb1a3e57d",
-          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
-          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
-          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_zh": null,
+          "title_en": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_original": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://mlnews.fyi",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-19T07:25:36Z",
+          "published_at": "2026-12-19T17:41:33Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "d7066137b779993847a6cfa5198ddb972f215d3c",
-          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
-          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
-          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_zh": null,
+          "title_en": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "title_original": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50962553",
+          "url": "https://news.ycombinator.com/item?id=50967788",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-19T07:25:36Z",
+          "published_at": "2026-12-19T17:41:33Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5218,
-      "importance": 0.5218,
-      "importance_score": 0.5218,
+      "score": 0.5391,
+      "importance": 0.5391,
+      "importance_score": 0.5391,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8669,
+        "recency": 0.963,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T07:25:36Z",
-      "latest_at": "2026-12-19T07:25:36Z",
+      "earliest_at": "2026-12-19T17:41:33Z",
+      "latest_at": "2026-12-19T17:41:33Z",
       "primary_item": {
-        "id": "aaf704b7aab5a23d504aa554265cd51bb1a3e57d",
-        "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
-        "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
-        "title_en": "Show HN: ML News – Hacker News for machine learning related content",
-        "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+        "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "title_zh": null,
+        "title_en": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "title_original": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://mlnews.fyi",
+        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
         "source": "Hacker News",
         "source_name": "TechURLs"
       },
@@ -1639,7 +1410,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -1724,15 +1495,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5038,
-      "importance": 0.5038,
-      "importance_score": 0.5038,
+      "score": 0.498,
+      "importance": 0.498,
+      "importance_score": 0.498,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7667,
+        "recency": 0.7344,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1754,10 +1525,10 @@
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     },
     {
@@ -1842,15 +1613,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5007,
-      "importance": 0.5007,
-      "importance_score": 0.5007,
+      "score": 0.495,
+      "importance": 0.495,
+      "importance_score": 0.495,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7493,
+        "recency": 0.7177,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1872,10 +1643,128 @@
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
+      "persona_score": 0,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T20:35:14.566162Z"
+      }
+    },
+    {
+      "story_id": "story_08cc01332ce5",
+      "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi",
+      "primary_url": "https://mlnews.fyi",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "aaf704b7aab5a23d504aa554265cd51bb1a3e57d",
+          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
+          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
+          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
+          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mlnews.fyi",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T07:25:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d7066137b779993847a6cfa5198ddb972f215d3c",
+          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
+          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
+          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
+          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50962553",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T07:25:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "aaf704b7aab5a23d504aa554265cd51bb1a3e57d",
+          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
+          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
+          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
+          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mlnews.fyi",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T07:25:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d7066137b779993847a6cfa5198ddb972f215d3c",
+          "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
+          "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
+          "title_en": "Show HN: ML News – Hacker News for machine learning related content",
+          "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50962553",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T07:25:36Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5153,
+      "importance": 0.5153,
+      "importance_score": 0.5153,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8303,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T07:25:36Z",
+      "latest_at": "2026-12-19T07:25:36Z",
+      "primary_item": {
+        "id": "aaf704b7aab5a23d504aa554265cd51bb1a3e57d",
+        "title": "Show HN：ML News – 机器学习相关内容的黑客新闻 / Show HN: ML News – Hacker News for machine learning related content",
+        "title_zh": "Show HN：ML News – 机器学习相关内容的黑客新闻",
+        "title_en": "Show HN: ML News – Hacker News for machine learning related content",
+        "title_original": "Show HN: ML News – Hacker News for machine learning related content",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://mlnews.fyi",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T17:23:08.415632Z"
+        "scored_at": "2026-12-19T20:35:14.566162Z"
       }
     }
   ]
