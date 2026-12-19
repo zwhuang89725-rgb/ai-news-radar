@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T11:18:21.373238Z",
+  "generated_at": "2026-12-19T14:17:34.048792Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 19,
   "items": [
     {
       "story_id": "story_46361161c9bc",
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8222,
-      "importance": 0.8222,
-      "importance_score": 0.8222,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.79,
+        "recency": 0.7566,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8002,
-      "importance": 0.8002,
-      "importance_score": 0.8002,
+      "score": 0.7945,
+      "importance": 0.7945,
+      "importance_score": 0.7945,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7567,
+        "recency": 0.7248,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -226,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8002,
-      "importance": 0.8002,
-      "importance_score": 0.8002,
+      "score": 0.7945,
+      "importance": 0.7945,
+      "importance_score": 0.7945,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7567,
+        "recency": 0.7248,
         "story_heat": 0.0
       },
       "category": "official",
@@ -261,94 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
-      }
-    },
-    {
-      "story_id": "story_d6e090885571",
-      "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "primary_url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
-          "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T11:30:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-          "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
-          "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T11:30:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7996,
-      "importance": 0.7996,
-      "importance_score": 0.7996,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7091,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T11:30:00Z",
-      "latest_at": "2026-12-18T11:30:00Z",
-      "primary_item": {
-        "id": "1df426554047a014cf6262e649a7cfdd6742071c",
-        "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "title_zh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
-        "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "title_original": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -400,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8149,
-      "importance": 0.8149,
-      "importance_score": 0.8149,
+      "score": 0.8088,
+      "importance": 0.8088,
+      "importance_score": 0.8088,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7936,
+        "recency": 0.7601,
         "story_heat": 0.0
       },
       "category": "official",
@@ -435,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -487,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8067,
-      "importance": 0.8067,
-      "importance_score": 0.8067,
+      "score": 0.8007,
+      "importance": 0.8007,
+      "importance_score": 0.8007,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7927,
+        "recency": 0.7592,
         "story_heat": 0.0
       },
       "category": "official",
@@ -522,181 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
-      }
-    },
-    {
-      "story_id": "story_185e99471056",
-      "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
-          "title_en": "Separate policy for Copilot in GitHub Mobile",
-          "title_original": "Separate policy for Copilot in GitHub Mobile",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:32:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-          "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-          "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
-          "title_en": "Separate policy for Copilot in GitHub Mobile",
-          "title_original": "Separate policy for Copilot in GitHub Mobile",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:32:36Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8035,
-      "importance": 0.8035,
-      "importance_score": 0.8035,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7303,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T13:32:36Z",
-      "latest_at": "2026-12-18T13:32:36Z",
-      "primary_item": {
-        "id": "bd1e21edfffa8c6d0253b5bc73cc03b77889513c",
-        "title": "GitHub Mobile 中针对 Copilot 的单独政策 / Separate policy for Copilot in GitHub Mobile",
-        "title_zh": "GitHub Mobile 中针对 Copilot 的单独政策",
-        "title_en": "Separate policy for Copilot in GitHub Mobile",
-        "title_original": "Separate policy for Copilot in GitHub Mobile",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
-      }
-    },
-    {
-      "story_id": "story_77543f6498a1",
-      "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
-          "title_en": "AI Scan adds alerts for weak and classical cryptography",
-          "title_original": "AI Scan adds alerts for weak and classical cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:37:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "bb3b81fc8878408953a227409becb506ded315a0",
-          "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-          "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
-          "title_en": "AI Scan adds alerts for weak and classical cryptography",
-          "title_original": "AI Scan adds alerts for weak and classical cryptography",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T13:37:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7956,
-      "importance": 0.7956,
-      "importance_score": 0.7956,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7312,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T13:37:18Z",
-      "latest_at": "2026-12-18T13:37:18Z",
-      "primary_item": {
-        "id": "bb3b81fc8878408953a227409becb506ded315a0",
-        "title": "AI Scan 添加了针对弱加密和经典加密的警报 / AI Scan adds alerts for weak and classical cryptography",
-        "title_zh": "AI Scan 添加了针对弱加密和经典加密的警报",
-        "title_en": "AI Scan adds alerts for weak and classical cryptography",
-        "title_original": "AI Scan adds alerts for weak and classical cryptography",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -781,15 +520,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6275,
-      "importance": 0.6275,
-      "importance_score": 0.6275,
+      "score": 0.6199,
+      "importance": 0.6199,
+      "importance_score": 0.6199,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5256,
         "source_tier": 0.54,
         "ai_relevance": 0.73,
-        "recency": 1.0,
+        "recency": 0.9578,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -814,7 +553,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
+      }
+    },
+    {
+      "story_id": "story_2dc6e737eac5",
+      "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "primary_url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-19T14:20:03Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:21:05.718000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+          "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+          "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+          "summary": "Open-weight 1M-context model with parallel tool execution",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-14T12:34:12Z",
+          "updated_at": "2026-12-19T14:20:03Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "2466163aeba3c991b1c47368ac339e0a3afcf6f6",
+          "title": "DeepSeek-V4.1-Flash-1214",
+          "title_zh": null,
+          "title_en": "DeepSeek-V4.1-Flash-1214",
+          "title_original": "DeepSeek-V4.1-Flash-1214",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/deepseek",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:21:05.718000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T14:20:03Z",
+      "latest_at": "2026-12-19T14:21:05.718000Z",
+      "primary_item": {
+        "id": "f448435cb7e3307023093b1f5a801a0f8ccb4fcc",
+        "title": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型 / DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_zh": "DeepSeek-V4.1-Flash-1214 — 具有并行工具执行的开放权重 1M 上下文模型",
+        "title_en": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "title_original": "DeepSeek-V4.1-Flash-1214 — Open-weight 1M-context model with parallel tool execution",
+        "summary": "Open-weight 1M-context model with parallel tool execution",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/deepseek",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -838,7 +695,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-17T13:48:13Z",
-          "updated_at": "2026-12-19T11:18:33Z",
+          "updated_at": "2026-12-19T14:02:32Z",
           "recency_basis": "updated_at"
         },
         {
@@ -877,7 +734,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-17T13:48:13Z",
-          "updated_at": "2026-12-19T11:18:33Z",
+          "updated_at": "2026-12-19T14:02:32Z",
           "recency_basis": "updated_at"
         },
         {
@@ -899,15 +756,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5935,
+      "importance": 0.5935,
+      "importance_score": 0.5935,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9964,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -915,7 +772,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-18T14:20:59.960000Z",
-      "latest_at": "2026-12-19T11:18:33Z",
+      "latest_at": "2026-12-19T14:02:32Z",
       "primary_item": {
         "id": "c00e5251ac1aa8e938e3dc22d0528ed560ebc5d7",
         "title": "Inflow AI — 将 AI 引入每个文本字段以实现上下文感知输出 / Inflow AI — Bring AI to every text field for context aware output",
@@ -932,7 +789,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1017,15 +874,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
+      "score": 0.5866,
+      "importance": 0.5866,
+      "importance_score": 0.5866,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9578,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1050,7 +907,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1168,15 +1025,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5528,
-      "importance": 0.5528,
-      "importance_score": 0.5528,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8998,
+        "recency": 0.8618,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1201,7 +1058,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
+      }
+    },
+    {
+      "story_id": "story_0d3dc98e2373",
+      "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "HN Algolia · AI 24h",
+      "source_name": "Hacker News",
+      "sources": [
+        {
+          "id": "b5200fe398b888d837319b347b0996134cb14329",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b5200fe398b888d837319b347b0996134cb14329",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5442,
+      "importance": 0.5442,
+      "importance_score": 0.5442,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9908,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T13:39:22Z",
+      "latest_at": "2026-12-19T13:39:22Z",
+      "primary_item": {
+        "id": "b5200fe398b888d837319b347b0996134cb14329",
+        "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+        "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "source": "HN Algolia · AI 24h",
+        "source_name": "Hacker News"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1319,15 +1294,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5449,
-      "importance": 0.5449,
-      "importance_score": 0.5449,
+      "score": 0.5384,
+      "importance": 0.5384,
+      "importance_score": 0.5384,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8559,
+        "recency": 0.8198,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1352,7 +1327,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1470,15 +1445,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5437,
-      "importance": 0.5437,
-      "importance_score": 0.5437,
+      "score": 0.5372,
+      "importance": 0.5372,
+      "importance_score": 0.5372,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8493,
+        "recency": 0.8134,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1503,7 +1478,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1621,15 +1596,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5396,
-      "importance": 0.5396,
-      "importance_score": 0.5396,
+      "score": 0.5333,
+      "importance": 0.5333,
+      "importance_score": 0.5333,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8267,
+        "recency": 0.7918,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1654,7 +1629,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1739,15 +1714,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.536,
-      "importance": 0.536,
-      "importance_score": 0.536,
+      "score": 0.5288,
+      "importance": 0.5288,
+      "importance_score": 0.5288,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9455,
+        "recency": 0.9056,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1772,7 +1747,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -1890,15 +1865,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5286,
-      "importance": 0.5286,
-      "importance_score": 0.5286,
+      "score": 0.5228,
+      "importance": 0.5228,
+      "importance_score": 0.5228,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7655,
+        "recency": 0.7332,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1923,7 +1898,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -2008,15 +1983,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5163,
-      "importance": 0.5163,
-      "importance_score": 0.5163,
+      "score": 0.51,
+      "importance": 0.51,
+      "importance_score": 0.51,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8363,
+        "recency": 0.801,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2041,7 +2016,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -2126,15 +2101,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5129,
-      "importance": 0.5129,
-      "importance_score": 0.5129,
+      "score": 0.5067,
+      "importance": 0.5067,
+      "importance_score": 0.5067,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8172,
+        "recency": 0.7827,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2159,7 +2134,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     },
     {
@@ -2244,15 +2219,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5041,
-      "importance": 0.5041,
-      "importance_score": 0.5041,
+      "score": 0.4983,
+      "importance": 0.4983,
+      "importance_score": 0.4983,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7684,
+        "recency": 0.736,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2274,10 +2249,10 @@
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
-      "persona_score": 1,
+      "persona_score": 0,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T11:22:11.768844Z"
+        "scored_at": "2026-12-19T14:21:25.873857Z"
       }
     }
   ]
