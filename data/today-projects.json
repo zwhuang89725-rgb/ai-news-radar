@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:21:46.101921Z",
+  "generated_at": "2026-12-20T20:21:39.248448Z",
   "date": "2026-12-21",
   "total_items": 4,
   "items": [
@@ -15,7 +15,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-20T17:17:59.859267Z"
+      "observed_at": "2026-12-20T20:17:56.579258Z"
     },
     {
       "id": "project_a4c5d5c11b34",
@@ -27,9 +27,9 @@
       "recommend_reason_zh": "体验它主打的「Open-source compliance database for AI agents」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Open-source compliance database for AI agents\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-07T14:09:32Z",
-      "updated_at": "2026-12-20T17:20:00Z",
+      "updated_at": "2026-12-20T20:02:49Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-20T17:21:36.653284Z"
+      "observed_at": "2026-12-20T20:21:30.787675Z"
     },
     {
       "id": "project_5b3937b8361e",
@@ -43,7 +43,7 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-20T17:17:59.859267Z"
+      "observed_at": "2026-12-20T20:17:56.579258Z"
     },
     {
       "id": "project_8b7af72826e7",
@@ -55,9 +55,9 @@
       "recommend_reason_zh": "体验它主打的「Plan your day by asking Claude or ChatGPT」，看看是否解决你当前的问题。",
       "recommend_reason_en": "Try what it promises (\"Plan your day by asking Claude or ChatGPT\") and see whether it solves a problem you have right now.",
       "published_at": "2026-12-10T09:50:29Z",
-      "updated_at": "2026-12-20T17:17:53Z",
+      "updated_at": "2026-12-20T20:02:05Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-20T17:21:36.653284Z"
+      "observed_at": "2026-12-20T20:21:30.787675Z"
     }
   ],
   "sources": [
@@ -65,16 +65,16 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 14,
-      "duration_ms": 1287,
+      "item_count": 13,
+      "duration_ms": 1276,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 48,
-      "duration_ms": 168,
+      "item_count": 42,
+      "duration_ms": 297,
       "error": null
     }
   ]
