@@ -5,7 +5,7 @@
 <link>https://zwhuang89725-rgb.github.io/ai-news-radar/en</link>
 <description>A curated 24-hour radar of AI news: official releases, new models and high-signal discussion.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 17:18:03 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 20:17:47 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://zwhuang89725-rgb.github.io/ai-news-radar/data/feed-en.xml"/>
 <item>
 <title>Introducing OpenAI Voyager</title>
@@ -24,20 +24,20 @@
 <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
 </item>
 <item>
-<title>GPT-Ada is now in private preview for GitHub Copilot</title>
-<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
-<description>GPT-Ada is now in private preview for GitHub Copilot (GitHub Changelog)</description>
-<category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
-</item>
-<item>
 <title>GPT-Ada helps physicists make progress on decades-old problems</title>
 <link>https://openai.com/index/gpt-ada-physics</link>
 <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
 <description>GPT-Ada helps physicists make progress on decades-old problems (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 15:59:46 +0000</pubDate>
+</item>
+<item>
+<title>GPT-Ada is now in private preview for GitHub Copilot</title>
+<link>https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot</guid>
+<description>GPT-Ada is now in private preview for GitHub Copilot (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 14:43:59 +0000</pubDate>
 </item>
 <item>
 <title>These are the Copilot skills GitHub employees use every day</title>
@@ -48,12 +48,28 @@
 <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
 </item>
 <item>
-<title>Code scanning webhook for completed SARIF uploads</title>
-<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
-<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
-<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+<link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+<guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+<description>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters (Hugging Face Blog)</description>
 <category>Official update</category>
-<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+</item>
+<item>
+<title>Issue timeline preview on by default and draft issue status</title>
+<link>https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status</guid>
+<description>Issue timeline preview on by default and draft issue status (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 18:07:50 +0000</pubDate>
+</item>
+<item>
+<title>Highlights from Git 2.98</title>
+<link>https://blog.github.com/open-source/git/highlights-from-git-2-98</link>
+<guid isPermaLink="true">https://blog.github.com/open-source/git/highlights-from-git-2-98</guid>
+<description>Highlights from Git 2.98 (GitHub AI &amp; ML)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
 </item>
 <item>
 <title>The next generation of game development</title>
@@ -62,6 +78,14 @@
 <description>The next generation of game development (OpenAI News)</description>
 <category>Official update</category>
 <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+</item>
+<item>
+<title>Code scanning webhook for completed SARIF uploads</title>
+<link>https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</link>
+<guid isPermaLink="true">https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion</guid>
+<description>Code scanning webhook for completed SARIF uploads (GitHub Changelog)</description>
+<category>Official update</category>
+<pubDate>Mon, 21 Dec 2026 08:46:08 +0000</pubDate>
 </item>
 <item>
 <title>GPT-6.3 Astra 太火了！单周新增吞吐抵上 7 月全量</title>
@@ -109,7 +133,15 @@
 <guid isPermaLink="true">https://www.producthunt.com/products/screpy</guid>
 <description>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex (Product Hunt)</description>
 <category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 16:35:32 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 19:53:08 +0000</pubDate>
+</item>
+<item>
+<title>Anthropic 想要终结人类的好运</title>
+<link>https://simmsreeve.com/blog/lucky</link>
+<guid isPermaLink="true">https://simmsreeve.com/blog/lucky</guid>
+<description>Anthropic 想要终结人类的好运 (simmsreeve.com)</description>
+<category>Multi-source buzz</category>
+<pubDate>Mon, 21 Dec 2026 15:43:37 +0000</pubDate>
 </item>
 <item>
 <title>免动手喊一句就行，OpenAI 被曝为三星开发“Hey ChatGPT”</title>
@@ -134,38 +166,6 @@
 <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads. (GitHub Trending)</description>
 <category>Worth watching</category>
 <pubDate>Mon, 21 Dec 2026 11:24:10 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 想要终结人类的好运</title>
-<link>https://simmsreeve.com/blog/lucky</link>
-<guid isPermaLink="true">https://simmsreeve.com/blog/lucky</guid>
-<description>Anthropic 想要终结人类的好运 (simmsreeve.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 21 Dec 2026 15:43:37 +0000</pubDate>
-</item>
-<item>
-<title>年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地</title>
-<link>https://www.aibase.com/news/33016</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33016</guid>
-<description>年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地 (AIbase)</description>
-<category>Industry news</category>
-<pubDate>Mon, 21 Dec 2026 08:18:03 +0000</pubDate>
-</item>
-<item>
-<title>Gemini Helium — Faster AI for everyday tasks and parallel agents</title>
-<link>https://www.producthunt.com/products/google</link>
-<guid isPermaLink="true">https://www.producthunt.com/products/google</guid>
-<description>Faster AI for everyday tasks and parallel agents (Product Hunt)</description>
-<category>Worth watching</category>
-<pubDate>Mon, 21 Dec 2026 17:20:50 +0000</pubDate>
-</item>
-<item>
-<title>致 Anthropic：“这可不是回报他人所教内容的好方式”</title>
-<link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
-<guid isPermaLink="true">https://twitter.com/arthurmensch/status/2134902728568774739</guid>
-<description>致 Anthropic：“这可不是回报他人所教内容的好方式” (twitter.com)</description>
-<category>Multi-source buzz</category>
-<pubDate>Mon, 21 Dec 2026 10:55:39 +0000</pubDate>
 </item>
 </channel>
 </rss>

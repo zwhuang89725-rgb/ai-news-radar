@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:18:03.162842Z",
+  "generated_at": "2026-12-21T20:17:47.673391Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -151,15 +151,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.9186,
-      "importance": 0.9186,
-      "importance_score": 0.9186,
+      "score": 0.9114,
+      "importance": 0.9114,
+      "importance_score": 0.9114,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9535,
+        "recency": 0.9131,
         "story_heat": 0.75
       },
       "category": "official",
@@ -187,7 +187,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -239,15 +239,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8676,
-      "importance": 0.8676,
-      "importance_score": 0.8676,
+      "score": 0.86,
+      "importance": 0.86,
+      "importance_score": 0.86,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.9978,
+        "recency": 0.9555,
         "story_heat": 0.0
       },
       "category": "official",
@@ -274,94 +274,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
-      }
-    },
-    {
-      "story_id": "story_0fd2b8b9d616",
-      "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T14:43:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
-          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T14:43:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8534,
-      "importance": 0.8534,
-      "importance_score": 0.8534,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.9636,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T14:43:59Z",
-      "latest_at": "2026-12-21T14:43:59Z",
-      "primary_item": {
-        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
-        "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
-        "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
-        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
-        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -479,15 +392,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8829,
-      "importance": 0.8829,
-      "importance_score": 0.8829,
+      "score": 0.8764,
+      "importance": 0.8764,
+      "importance_score": 0.8764,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8494,
+        "recency": 0.8135,
         "story_heat": 0.5
       },
       "category": "official",
@@ -515,7 +428,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
+      }
+    },
+    {
+      "story_id": "story_0fd2b8b9d616",
+      "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:43:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+          "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+          "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+          "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+          "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T14:43:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8461,
+      "importance": 0.8461,
+      "importance_score": 0.8461,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9228,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T14:43:59Z",
+      "latest_at": "2026-12-21T14:43:59Z",
+      "primary_item": {
+        "id": "e90f481c833e0b5c44ef56662d07fb98a300f50c",
+        "title": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版 / GPT-Ada is now in private preview for GitHub Copilot",
+        "title_zh": "GPT-Ada 现已提供 GitHub Copilot 的私人预览版",
+        "title_en": "GPT-Ada is now in private preview for GitHub Copilot",
+        "title_original": "GPT-Ada is now in private preview for GitHub Copilot",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -567,15 +567,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8487,
-      "importance": 0.8487,
-      "importance_score": 0.8487,
+      "score": 0.8412,
+      "importance": 0.8412,
+      "importance_score": 0.8412,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9814,
+        "recency": 0.9398,
         "story_heat": 0.0
       },
       "category": "official",
@@ -602,30 +602,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
-      "story_id": "story_df768be74cfc",
-      "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "story_id": "story_4d0e90f71a43",
+      "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "primary_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
+          "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+          "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T18:12:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
+          "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+          "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T18:12:39Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8547,
+      "importance": 0.8547,
+      "importance_score": 0.8547,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.9703,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T18:12:39Z",
+      "latest_at": "2026-12-21T18:12:39Z",
+      "primary_item": {
+        "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
+        "title": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "title_zh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 速度提升高达 4.5 倍",
+        "title_en": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "title_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T20:21:40.972436Z"
+      }
+    },
+    {
+      "story_id": "story_10807660431f",
+      "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
-          "title_en": "Code scanning webhook for completed SARIF uploads",
-          "title_original": "Code scanning webhook for completed SARIF uploads",
+          "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
+          "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+          "title_zh": "默认情况下的问题时间表预览和草稿问题状态",
+          "title_en": "Issue timeline preview on by default and draft issue status",
+          "title_original": "Issue timeline preview on by default and draft issue status",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T08:46:08Z",
+          "published_at": "2026-12-21T18:07:50Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -636,33 +723,33 @@
       ],
       "items": [
         {
-          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
-          "title_en": "Code scanning webhook for completed SARIF uploads",
-          "title_original": "Code scanning webhook for completed SARIF uploads",
+          "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
+          "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+          "title_zh": "默认情况下的问题时间表预览和草稿问题状态",
+          "title_en": "Issue timeline preview on by default and draft issue status",
+          "title_original": "Issue timeline preview on by default and draft issue status",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T08:46:08Z",
+          "published_at": "2026-12-21T18:07:50Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8231,
-      "importance": 0.8231,
-      "importance_score": 0.8231,
+      "score": 0.8385,
+      "importance": 0.8385,
+      "importance_score": 0.8385,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8841,
+        "recency": 0.9692,
         "story_heat": 0.0
       },
       "category": "official",
@@ -671,17 +758,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T08:46:08Z",
-      "latest_at": "2026-12-21T08:46:08Z",
+      "earliest_at": "2026-12-21T18:07:50Z",
+      "latest_at": "2026-12-21T18:07:50Z",
       "primary_item": {
-        "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
-        "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
-        "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
-        "title_en": "Code scanning webhook for completed SARIF uploads",
-        "title_original": "Code scanning webhook for completed SARIF uploads",
+        "id": "4c5d2fcc49bd02681c526c3a23cad947847873b0",
+        "title": "默认情况下的问题时间表预览和草稿问题状态 / Issue timeline preview on by default and draft issue status",
+        "title_zh": "默认情况下的问题时间表预览和草稿问题状态",
+        "title_en": "Issue timeline preview on by default and draft issue status",
+        "title_original": "Issue timeline preview on by default and draft issue status",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+        "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       },
@@ -689,7 +776,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
+      }
+    },
+    {
+      "story_id": "story_574ed171a578",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "primary_url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
+          "title": "Highlights from Git 2.98",
+          "title_zh": null,
+          "title_en": "Highlights from Git 2.98",
+          "title_original": "Highlights from Git 2.98",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T17:30:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
+          "title": "Highlights from Git 2.98",
+          "title_zh": null,
+          "title_en": "Highlights from Git 2.98",
+          "title_original": "Highlights from Git 2.98",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T17:30:16Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8369,
+      "importance": 0.8369,
+      "importance_score": 0.8369,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9605,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T17:30:16Z",
+      "latest_at": "2026-12-21T17:30:16Z",
+      "primary_item": {
+        "id": "5f290affa1ba0e949335aa0b3bfc0756242e97cf",
+        "title": "Highlights from Git 2.98",
+        "title_zh": null,
+        "title_en": "Highlights from Git 2.98",
+        "title_original": "Highlights from Git 2.98",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -741,15 +915,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8243,
-      "importance": 0.8243,
-      "importance_score": 0.8243,
+      "score": 0.8179,
+      "importance": 0.8179,
+      "importance_score": 0.8179,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8462,
+        "recency": 0.8103,
         "story_heat": 0.0
       },
       "category": "official",
@@ -776,7 +950,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
+      }
+    },
+    {
+      "story_id": "story_df768be74cfc",
+      "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "primary_url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+          "title_en": "Code scanning webhook for completed SARIF uploads",
+          "title_original": "Code scanning webhook for completed SARIF uploads",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T08:46:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+          "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+          "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+          "title_en": "Code scanning webhook for completed SARIF uploads",
+          "title_original": "Code scanning webhook for completed SARIF uploads",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-21T08:46:08Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8164,
+      "importance": 0.8164,
+      "importance_score": 0.8164,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8467,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T08:46:08Z",
+      "latest_at": "2026-12-21T08:46:08Z",
+      "primary_item": {
+        "id": "1d42cdee8b3cdb20d0bef04946e0bf45946b1fd2",
+        "title": "用于完成 SARIF 上传的代码扫描 Webhook / Code scanning webhook for completed SARIF uploads",
+        "title_zh": "用于完成 SARIF 上传的代码扫描 Webhook",
+        "title_en": "Code scanning webhook for completed SARIF uploads",
+        "title_original": "Code scanning webhook for completed SARIF uploads",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -828,21 +1089,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8785,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T11:19:22.799193Z",
       "latest_at": "2026-12-21T11:19:22.799193Z",
@@ -862,7 +1122,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -914,21 +1174,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8785,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-21T11:19:22.799193Z",
       "latest_at": "2026-12-21T11:19:22.799193Z",
@@ -948,7 +1207,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1000,15 +1259,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8781,
+        "recency": 0.8409,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1033,7 +1292,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1085,15 +1344,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8781,
+        "recency": 0.8409,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1118,7 +1377,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1170,15 +1429,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8781,
+        "recency": 0.8409,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1203,7 +1462,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1227,7 +1486,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-21T16:35:32Z",
+          "updated_at": "2026-12-21T19:53:08Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1266,7 +1525,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-21T16:35:32Z",
+          "updated_at": "2026-12-21T19:53:08Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1288,15 +1547,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6132,
-      "importance": 0.6132,
-      "importance_score": 0.6132,
+      "score": 0.6139,
+      "importance": 0.6139,
+      "importance_score": 0.6139,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.504,
         "source_tier": 0.54,
         "ai_relevance": 0.7,
-        "recency": 0.9898,
+        "recency": 0.9941,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1304,7 +1563,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-21T14:07:34.697000Z",
-      "latest_at": "2026-12-21T16:35:32Z",
+      "latest_at": "2026-12-21T19:53:08Z",
       "primary_item": {
         "id": "4993c5e3d15ad54b35dd5710d3508a7392613014",
         "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
@@ -1321,7 +1580,223 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
+      }
+    },
+    {
+      "story_id": "story_ecd6f6d1173a",
+      "title": "Anthropic 想要终结人类的好运",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "primary_url": "https://simmsreeve.com/blog/lucky",
+      "source": "simmsreeve.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+          "title": "Anthropic 想要终结人类的好运",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": null,
+          "title_original": "Anthropic 想要终结人类的好运",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "simmsreeve.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:43:37.312000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
+          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
+          "title": "人类想要结束人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "人类想要结束人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "de12a3dc9cfe8e6ef91266b19fc40dcc84bac3d5",
+          "title": "Anthropic 想要终结人类的好运 / I hope Anthropic don’t bring an end to our luck",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": "I hope Anthropic don’t bring an end to our luck",
+          "title_original": "I hope Anthropic don’t bring an end to our luck",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7f4d59756e6ebc5f88ba7b32751cfbea4a1625a9",
+          "title": "我希望人类不会终结我们的好运 / I hope Anthropic don’t bring an end to our luck",
+          "title_zh": "我希望人类不会终结我们的好运",
+          "title_en": "I hope Anthropic don’t bring an end to our luck",
+          "title_original": "I hope Anthropic don’t bring an end to our luck",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "simmsreeve.com"
+      ],
+      "items": [
+        {
+          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+          "title": "Anthropic 想要终结人类的好运",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": null,
+          "title_original": "Anthropic 想要终结人类的好运",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "simmsreeve.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:43:37.312000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
+          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
+          "title": "人类想要结束人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
+          "title_zh": "人类想要结束人类的好运",
+          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
+          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "de12a3dc9cfe8e6ef91266b19fc40dcc84bac3d5",
+          "title": "Anthropic 想要终结人类的好运 / I hope Anthropic don’t bring an end to our luck",
+          "title_zh": "Anthropic 想要终结人类的好运",
+          "title_en": "I hope Anthropic don’t bring an end to our luck",
+          "title_original": "I hope Anthropic don’t bring an end to our luck",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7f4d59756e6ebc5f88ba7b32751cfbea4a1625a9",
+          "title": "我希望人类不会终结我们的好运 / I hope Anthropic don’t bring an end to our luck",
+          "title_zh": "我希望人类不会终结我们的好运",
+          "title_en": "I hope Anthropic don’t bring an end to our luck",
+          "title_original": "I hope Anthropic don’t bring an end to our luck",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6093,
+      "importance": 0.6093,
+      "importance_score": 0.6093,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9361,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T14:47:45Z",
+      "latest_at": "2026-12-21T15:43:37.312000Z",
+      "primary_item": {
+        "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+        "title": "Anthropic 想要终结人类的好运",
+        "title_zh": "Anthropic 想要终结人类的好运",
+        "title_en": null,
+        "title_original": "Anthropic 想要终结人类的好运",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simmsreeve.com/blog/lucky",
+        "source": "simmsreeve.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1373,15 +1848,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
+      "score": 0.739,
+      "importance": 0.739,
+      "importance_score": 0.739,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8781,
+        "recency": 0.8409,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1406,7 +1881,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1589,15 +2064,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5911,
-      "importance": 0.5911,
-      "importance_score": 0.5911,
+      "score": 0.5847,
+      "importance": 0.5847,
+      "importance_score": 0.5847,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8348,
+        "recency": 0.7994,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1622,7 +2097,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     },
     {
@@ -1707,15 +2182,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5793,
-      "importance": 0.5793,
-      "importance_score": 0.5793,
+      "score": 0.5723,
+      "importance": 0.5723,
+      "importance_score": 0.5723,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9173,
+        "recency": 0.8785,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1740,512 +2215,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
-      }
-    },
-    {
-      "story_id": "story_ecd6f6d1173a",
-      "title": "Anthropic 想要终结人类的好运",
-      "url": "https://simmsreeve.com/blog/lucky",
-      "primary_url": "https://simmsreeve.com/blog/lucky",
-      "source": "simmsreeve.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
-          "title": "Anthropic 想要终结人类的好运",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": null,
-          "title_original": "Anthropic 想要终结人类的好运",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
-          "source": "simmsreeve.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T15:43:37.312000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
-          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T14:47:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
-          "title": "人类想要结束人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
-          "title_zh": "人类想要结束人类的好运",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50991352",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T14:47:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "simmsreeve.com"
-      ],
-      "items": [
-        {
-          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
-          "title": "Anthropic 想要终结人类的好运",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": null,
-          "title_original": "Anthropic 想要终结人类的好运",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
-          "source": "simmsreeve.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T15:43:37.312000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
-          "title": "Anthropic 想要终结人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
-          "title_zh": "Anthropic 想要终结人类的好运",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simmsreeve.com/blog/lucky",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T14:47:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
-          "title": "人类想要结束人类的好运 / Anthropic Wants to End Humanity's Good Fortunes",
-          "title_zh": "人类想要结束人类的好运",
-          "title_en": "Anthropic Wants to End Humanity's Good Fortunes",
-          "title_original": "Anthropic Wants to End Humanity's Good Fortunes",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50991352",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T14:47:45Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5668,
-      "importance": 0.5668,
-      "importance_score": 0.5668,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9775,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T14:47:45Z",
-      "latest_at": "2026-12-21T15:43:37.312000Z",
-      "primary_item": {
-        "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
-        "title": "Anthropic 想要终结人类的好运",
-        "title_zh": "Anthropic 想要终结人类的好运",
-        "title_en": null,
-        "title_original": "Anthropic 想要终结人类的好运",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://simmsreeve.com/blog/lucky",
-        "source": "simmsreeve.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
-      }
-    },
-    {
-      "story_id": "story_edc3ae106937",
-      "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-      "url": "https://www.aibase.com/news/33016",
-      "primary_url": "https://www.aibase.com/news/33016",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "502458a6dda62c29ac94198ad0e9fa6d96d35c6d",
-          "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-          "title_zh": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-          "title_en": null,
-          "title_original": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33016",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T08:18:03.489666Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "502458a6dda62c29ac94198ad0e9fa6d96d35c6d",
-          "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-          "title_zh": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-          "title_en": null,
-          "title_original": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33016",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-21T08:18:03.489666Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7457,
-      "importance": 0.7457,
-      "importance_score": 0.7457,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8781,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-21T08:18:03.489666Z",
-      "latest_at": "2026-12-21T08:18:03.489666Z",
-      "primary_item": {
-        "id": "502458a6dda62c29ac94198ad0e9fa6d96d35c6d",
-        "title": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-        "title_zh": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-        "title_en": null,
-        "title_original": "年薪最高超151万元，苹果Siri团队招兵买马推进智能体落地",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33016",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
-      }
-    },
-    {
-      "story_id": "story_74eeecad7488",
-      "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-      "url": "https://www.producthunt.com/products/google",
-      "primary_url": "https://www.producthunt.com/products/google",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
-          "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
-          "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "summary": "Faster AI for everyday tasks and parallel agents",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-18T16:08:47Z",
-          "updated_at": "2026-12-21T17:20:50Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "545a50a8ebfb50522232aabce58203ea09e870ba",
-          "title": "Gemini Helium",
-          "title_zh": null,
-          "title_en": "Gemini Helium",
-          "title_original": "Gemini Helium",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T14:07:34.697000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
-          "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
-          "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-          "summary": "Faster AI for everyday tasks and parallel agents",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-18T16:08:47Z",
-          "updated_at": "2026-12-21T17:20:50Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "545a50a8ebfb50522232aabce58203ea09e870ba",
-          "title": "Gemini Helium",
-          "title_zh": null,
-          "title_en": "Gemini Helium",
-          "title_original": "Gemini Helium",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/google",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T14:07:34.697000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5942,
-      "importance": 0.5942,
-      "importance_score": 0.5942,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T14:07:34.697000Z",
-      "latest_at": "2026-12-21T17:20:50Z",
-      "primary_item": {
-        "id": "0771f89a6bd46671cd237763008c3d70c69acf3b",
-        "title": "Gemini Helium — 用于日常任务和并行代理的更快 AI / Gemini Helium — Faster AI for everyday tasks and parallel agents",
-        "title_zh": "Gemini Helium — 用于日常任务和并行代理的更快 AI",
-        "title_en": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-        "title_original": "Gemini Helium — Faster AI for everyday tasks and parallel agents",
-        "summary": "Faster AI for everyday tasks and parallel agents",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/google",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
-      }
-    },
-    {
-      "story_id": "story_3cfe4374b744",
-      "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "primary_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "source": "twitter.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": null,
-          "title_original": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T10:55:39.967000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5cca2ad6a3545d551d2e1e6d0a8f10ac846103d4",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T09:32:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "279b01c9a4393949870a195910651dec96544822",
-          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50988103",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T09:32:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": null,
-          "title_original": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T10:55:39.967000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5cca2ad6a3545d551d2e1e6d0a8f10ac846103d4",
-          "title": "致 Anthropic：“这可不是回报他人所教内容的好方式” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T09:32:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "279b01c9a4393949870a195910651dec96544822",
-          "title": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法” / To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_zh": "致 Anthropic：“这不是回报从他人那里学到的东西的好方法”",
-          "title_en": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "title_original": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50988103",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-21T09:32:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.555,
-      "importance": 0.555,
-      "importance_score": 0.555,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9121,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-21T09:32:34Z",
-      "latest_at": "2026-12-21T10:55:39.967000Z",
-      "primary_item": {
-        "id": "c114e599d07a47e2b8f3ed2c15642e2b32f8e0b0",
-        "title": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-        "title_zh": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-        "title_en": null,
-        "title_original": "致 Anthropic：“这可不是回报他人所教内容的好方式”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-        "source": "twitter.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-21T17:22:01.053395Z"
+        "scored_at": "2026-12-21T20:21:40.972436Z"
       }
     }
   ]
