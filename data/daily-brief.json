@@ -1,193 +1,93 @@
 {
-  "generated_at": "2026-12-22T11:19:05.658504Z",
+  "generated_at": "2026-12-22T14:18:08.615815Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_c582a68e3337",
-      "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "primary_url": "https://openai.com/index/voyager",
-      "source": "OpenAI News",
+      "story_id": "story_e60377ad35f3",
+      "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-          "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": "Introducing OpenAI Voyager",
-          "title_original": "Introducing OpenAI Voyager",
+          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI News",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b34a664f0ea7bab204b4904fd691148043f32074",
-          "title": "OpenAI Voyager 已发布",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": null,
-          "title_original": "OpenAI Voyager 已发布",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T14:55:38.025000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
-          "title": "OpenAI Voyager 已发布 / OpenAI Voyager",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": "OpenAI Voyager",
-          "title_original": "OpenAI Voyager",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T13:58:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3ddbec642dd310135c0752b4bf3b953dba0b092c",
-          "title": "OpenAI Voyager 已发布 / OpenAI Voyager announced",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": "OpenAI Voyager announced",
-          "title_original": "OpenAI Voyager announced",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T13:58:01Z",
+          "published_at": "2026-12-22T14:02:46Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 4,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "OpenAI News",
-        "openai.com"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-          "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": "Introducing OpenAI Voyager",
-          "title_original": "Introducing OpenAI Voyager",
+          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+          "title_zh": "为人工智能代理带来实时安全监督",
+          "title_en": "Bringing real-time security oversight to AI agents",
+          "title_original": "Bringing real-time security oversight to AI agents",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "OpenAI News",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+          "source": "Google DeepMind",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T14:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b34a664f0ea7bab204b4904fd691148043f32074",
-          "title": "OpenAI Voyager 已发布",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": null,
-          "title_original": "OpenAI Voyager 已发布",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T14:55:38.025000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
-          "title": "OpenAI Voyager 已发布 / OpenAI Voyager",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": "OpenAI Voyager",
-          "title_original": "OpenAI Voyager",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T13:58:01Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3ddbec642dd310135c0752b4bf3b953dba0b092c",
-          "title": "OpenAI Voyager 已发布 / OpenAI Voyager announced",
-          "title_zh": "OpenAI Voyager 已发布",
-          "title_en": "OpenAI Voyager announced",
-          "title_original": "OpenAI Voyager announced",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/voyager",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T13:58:01Z",
+          "published_at": "2026-12-22T14:02:46Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.8793,
-      "importance": 0.8793,
-      "importance_score": 0.8793,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8433,
+      "importance": 0.8433,
+      "importance_score": 0.8433,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.735,
-        "story_heat": 0.75
+        "ai_relevance": 0.87,
+        "recency": 0.9963,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T13:58:01Z",
-      "latest_at": "2026-12-21T14:55:38.025000Z",
+      "earliest_at": "2026-12-22T14:02:46Z",
+      "latest_at": "2026-12-22T14:02:46Z",
       "primary_item": {
-        "id": "92a618814fbd7536d8c082fb8c420dbe81935c44",
-        "title": "OpenAI Voyager 已发布 / Introducing OpenAI Voyager",
-        "title_zh": "OpenAI Voyager 已发布",
-        "title_en": "Introducing OpenAI Voyager",
-        "title_original": "Introducing OpenAI Voyager",
+        "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
+        "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
+        "title_zh": "为人工智能代理带来实时安全监督",
+        "title_en": "Bringing real-time security oversight to AI agents",
+        "title_original": "Bringing real-time security oversight to AI agents",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://openai.com/index/voyager",
-        "source": "OpenAI News",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -239,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8285,
-      "importance": 0.8285,
-      "importance_score": 0.8285,
+      "score": 0.8223,
+      "importance": 0.8223,
+      "importance_score": 0.8223,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8252,
+        "recency": 0.7904,
         "story_heat": 0.0
       },
       "category": "official",
@@ -274,7 +174,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -326,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8265,
-      "importance": 0.8265,
-      "importance_score": 0.8265,
+      "score": 0.8206,
+      "importance": 0.8206,
+      "importance_score": 0.8206,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.7692,
+        "recency": 0.7368,
         "story_heat": 0.0
       },
       "category": "official",
@@ -361,7 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -413,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8082,
-      "importance": 0.8082,
-      "importance_score": 0.8082,
+      "score": 0.8024,
+      "importance": 0.8024,
+      "importance_score": 0.8024,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7566,
+        "recency": 0.7247,
         "story_heat": 0.0
       },
       "category": "official",
@@ -448,7 +348,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -500,15 +400,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8082,
-      "importance": 0.8082,
-      "importance_score": 0.8082,
+      "score": 0.8024,
+      "importance": 0.8024,
+      "importance_score": 0.8024,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7566,
+        "recency": 0.7247,
         "story_heat": 0.0
       },
       "category": "official",
@@ -535,7 +435,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -587,15 +487,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8206,
-      "importance": 0.8206,
-      "importance_score": 0.8206,
+      "score": 0.8147,
+      "importance": 0.8147,
+      "importance_score": 0.8147,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7811,
+        "recency": 0.7482,
         "story_heat": 0.0
       },
       "category": "official",
@@ -622,7 +522,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -674,15 +574,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8137,
-      "importance": 0.8137,
-      "importance_score": 0.8137,
+      "score": 0.8081,
+      "importance": 0.8081,
+      "importance_score": 0.8081,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7428,
+        "recency": 0.7115,
         "story_heat": 0.0
       },
       "category": "official",
@@ -709,7 +609,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -761,15 +661,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8032,
-      "importance": 0.8032,
-      "importance_score": 0.8032,
+      "score": 0.7973,
+      "importance": 0.7973,
+      "importance_score": 0.7973,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7732,
+        "recency": 0.7406,
         "story_heat": 0.0
       },
       "category": "official",
@@ -796,7 +696,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -848,15 +748,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9578,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -882,7 +782,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -934,15 +834,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8136,
-      "importance": 0.8136,
-      "importance_score": 0.8136,
+      "score": 0.8073,
+      "importance": 0.8073,
+      "importance_score": 0.8073,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.831,
+        "recency": 0.7959,
         "story_heat": 0.0
       },
       "category": "official",
@@ -969,7 +869,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1021,15 +921,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9578,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1055,7 +955,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1107,15 +1007,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8044,
-      "importance": 0.8044,
-      "importance_score": 0.8044,
+      "score": 0.7985,
+      "importance": 0.7985,
+      "importance_score": 0.7985,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7802,
+        "recency": 0.7473,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1142,7 +1042,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1194,15 +1094,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9574,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1228,7 +1128,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1280,15 +1180,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9574,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1314,7 +1214,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1366,15 +1266,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9574,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1400,7 +1300,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1518,15 +1418,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6244,
-      "importance": 0.6244,
-      "importance_score": 0.6244,
+      "score": 0.618,
+      "importance": 0.618,
+      "importance_score": 0.618,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.5,
         "ai_relevance": 0.75,
-        "recency": 0.8467,
+        "recency": 0.811,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1551,7 +1451,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1636,15 +1536,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6179,
-      "importance": 0.6179,
-      "importance_score": 0.6179,
+      "score": 0.6122,
+      "importance": 0.6122,
+      "importance_score": 0.6122,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5544,
         "source_tier": 0.62,
         "ai_relevance": 0.77,
-        "recency": 0.7566,
+        "recency": 0.7247,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1669,117 +1569,149 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
-      "story_id": "story_be0ae1b1219f",
-      "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-      "url": "https://www.producthunt.com/products/screpy",
-      "primary_url": "https://www.producthunt.com/products/screpy",
+      "story_id": "story_6b6b240655fe",
+      "title": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型 / Claude 3D Builds — Describe an object and get a 3D model you can print",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
       "source": "Product Hunt",
       "source_name": "Product Hunt",
       "sources": [
         {
-          "id": "4993c5e3d15ad54b35dd5710d3508a7392613014",
-          "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "title_zh": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据",
-          "title_en": "SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "title_original": "SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+          "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
+          "title": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型 / Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_zh": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型",
+          "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "summary": "Describe an object and get a 3D model you can print",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/screpy",
+          "url": "https://www.producthunt.com/products/claude",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-22T10:49:58Z",
+          "published_at": "2026-12-22T06:55:12Z",
+          "updated_at": "2026-12-22T08:20:49Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "25bfa5f9760c8d17190e6c588e8247577b047865",
-          "title": "SEO MCP by Screpy",
+          "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+          "title": "Claude 3D Builds",
           "title_zh": null,
-          "title_en": "SEO MCP by Screpy",
-          "title_original": "SEO MCP by Screpy",
+          "title_en": "Claude 3D Builds",
+          "title_original": "Claude 3D Builds",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/screpy",
+          "url": "https://www.producthunt.com/products/claude",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-21T14:07:34.697000Z",
+          "published_at": "2026-12-22T14:07:11.134000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "823f6c3f7b2bc803b91617b21180fae1714420a7",
+          "title": "Claude作品 5.6 和十四行诗 5.6 / Claude Opus 5.6 and Sonnet 5.6",
+          "title_zh": "Claude作品 5.6 和十四行诗 5.6",
+          "title_en": "Claude Opus 5.6 and Sonnet 5.6",
+          "title_original": "Claude Opus 5.6 and Sonnet 5.6",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T14:07:11.134000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
         "Product Hunt",
         "producthunt"
       ],
       "items": [
         {
-          "id": "4993c5e3d15ad54b35dd5710d3508a7392613014",
-          "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "title_zh": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据",
-          "title_en": "SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "title_original": "SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-          "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+          "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
+          "title": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型 / Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_zh": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型",
+          "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+          "summary": "Describe an object and get a 3D model you can print",
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/screpy",
+          "url": "https://www.producthunt.com/products/claude",
           "source": "Product Hunt",
           "source_name": "Product Hunt",
           "site_id": "producthunt",
-          "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-22T10:49:58Z",
+          "published_at": "2026-12-22T06:55:12Z",
+          "updated_at": "2026-12-22T08:20:49Z",
           "recency_basis": "updated_at"
         },
         {
-          "id": "25bfa5f9760c8d17190e6c588e8247577b047865",
-          "title": "SEO MCP by Screpy",
+          "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+          "title": "Claude 3D Builds",
           "title_zh": null,
-          "title_en": "SEO MCP by Screpy",
-          "title_original": "SEO MCP by Screpy",
+          "title_en": "Claude 3D Builds",
+          "title_original": "Claude 3D Builds",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/screpy",
+          "url": "https://www.producthunt.com/products/claude",
           "source": "producthunt",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-21T14:07:34.697000Z",
+          "published_at": "2026-12-22T14:07:11.134000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "823f6c3f7b2bc803b91617b21180fae1714420a7",
+          "title": "Claude作品 5.6 和十四行诗 5.6 / Claude Opus 5.6 and Sonnet 5.6",
+          "title_zh": "Claude作品 5.6 和十四行诗 5.6",
+          "title_en": "Claude Opus 5.6 and Sonnet 5.6",
+          "title_original": "Claude Opus 5.6 and Sonnet 5.6",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T14:07:11.134000Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6137,
-      "importance": 0.6137,
-      "importance_score": 0.6137,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6044,
+      "importance": 0.6044,
+      "importance_score": 0.6044,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.504,
+        "editorial": 0.468,
         "source_tier": 0.54,
-        "ai_relevance": 0.7,
-        "recency": 0.993,
-        "story_heat": 0.25
+        "ai_relevance": 0.65,
+        "recency": 0.9176,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-21T14:07:34.697000Z",
-      "latest_at": "2026-12-22T10:49:58Z",
+      "earliest_at": "2026-12-22T08:20:49Z",
+      "latest_at": "2026-12-22T14:07:11.134000Z",
       "primary_item": {
-        "id": "4993c5e3d15ad54b35dd5710d3508a7392613014",
-        "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-        "title_zh": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据",
-        "title_en": "SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-        "title_original": "SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
-        "summary": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+        "id": "03cb751ef787e6cb2b71b09aac818a95b6564289",
+        "title": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型 / Claude 3D Builds — Describe an object and get a 3D model you can print",
+        "title_zh": "Claude 3D Builds — 描述一个对象并获取可打印的 3D 模型",
+        "title_en": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+        "title_original": "Claude 3D Builds — Describe an object and get a 3D model you can print",
+        "summary": "Describe an object and get a 3D model you can print",
         "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/screpy",
+        "url": "https://www.producthunt.com/products/claude",
         "source": "Product Hunt",
         "source_name": "Product Hunt"
       },
@@ -1787,7 +1719,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
@@ -1839,15 +1771,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9574,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1873,124 +1805,191 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     },
     {
-      "story_id": "story_0598a7e12683",
-      "title": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "primary_url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
+      "story_id": "story_17e4ee4ae661",
+      "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "primary_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "www.comentr.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "0851f6e84873e316be36f62800cf7cb0dd7b3874",
-          "title": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_zh": null,
-          "title_en": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_original": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "id": "aa9bcbf59729466d2b5e9729f75c2e1213324cdc",
+          "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_en": null,
+          "title_original": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "www.comentr.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T07:11:52.709000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "dac975f9fa544214cb72eaf31a369e7f4b2d7831",
-          "title": "sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_zh": null,
-          "title_en": "sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_original": "sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "summary": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "id": "f88be8534898afb547beca6e9d7e193dd03fa9d5",
+          "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计 / Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_en": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "title_original": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-22T06:05:14Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "74e51a6520ff97469693c4e0f0058f367d63e613",
+          "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计 / Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_original": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T06:05:14Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b0022c199bb951bcfb30edee2831b86deb107981",
+          "title": "如果没有“防御访问”，Claude将无法在我自己的网站上完成 XSS 审核 / Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_zh": "如果没有“防御访问”，Claude将无法在我自己的网站上完成 XSS 审核",
+          "title_en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_original": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51002442",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T06:05:14Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 4,
       "source_names": [
-        "GitHub Trending"
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.comentr.com"
       ],
       "items": [
         {
-          "id": "0851f6e84873e316be36f62800cf7cb0dd7b3874",
-          "title": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_zh": null,
-          "title_en": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_original": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "id": "aa9bcbf59729466d2b5e9729f75c2e1213324cdc",
+          "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_en": null,
+          "title_original": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "www.comentr.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-22T07:11:52.709000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "dac975f9fa544214cb72eaf31a369e7f4b2d7831",
-          "title": "sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_zh": null,
-          "title_en": "sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "title_original": "sickn33/agentic-awesome-skills — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "summary": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "id": "f88be8534898afb547beca6e9d7e193dd03fa9d5",
+          "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计 / Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_en": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "title_original": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+          "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-22T06:05:14Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "74e51a6520ff97469693c4e0f0058f367d63e613",
+          "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计 / Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+          "title_en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_original": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-22T06:05:14Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b0022c199bb951bcfb30edee2831b86deb107981",
+          "title": "如果没有“防御访问”，Claude将无法在我自己的网站上完成 XSS 审核 / Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_zh": "如果没有“防御访问”，Claude将无法在我自己的网站上完成 XSS 审核",
+          "title_en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "title_original": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51002442",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T06:05:14Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5931,
-      "importance": 0.5931,
-      "importance_score": 0.5931,
-      "importance_label": "值得关注",
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5782,
+      "importance": 0.5782,
+      "importance_score": 0.5782,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.504,
-        "source_tier": 0.54,
-        "ai_relevance": 0.7,
-        "recency": 0.8781,
-        "story_heat": 0.25
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9025,
+        "story_heat": 0.75
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-21T11:19:22.799193Z",
-      "latest_at": "2026-12-22T02:19:02.347065Z",
+      "earliest_at": "2026-12-22T06:05:14Z",
+      "latest_at": "2026-12-22T07:11:52.709000Z",
       "primary_item": {
-        "id": "0851f6e84873e316be36f62800cf7cb0dd7b3874",
-        "title": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "title_zh": null,
-        "title_en": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "title_original": "sickn33/agentic-awesome-skills — 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "id": "aa9bcbf59729466d2b5e9729f75c2e1213324cdc",
+        "title": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+        "title_zh": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+        "title_en": null,
+        "title_original": "没有“Defense Access”，Claude 就无法完成对我自己网站的 XSS 审计",
+        "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "source": "www.comentr.com",
+        "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T11:22:57.008610Z"
+        "scored_at": "2026-12-22T14:22:05.340236Z"
       }
     }
   ]
