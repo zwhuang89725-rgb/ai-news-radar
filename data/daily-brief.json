@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:19:05.951800Z",
+  "generated_at": "2026-12-22T08:18:13.922313Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -151,15 +151,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.8913,
-      "importance": 0.8913,
-      "importance_score": 0.8913,
+      "score": 0.8852,
+      "importance": 0.8852,
+      "importance_score": 0.8852,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8016,
+        "recency": 0.7677,
         "story_heat": 0.75
       },
       "category": "official",
@@ -187,7 +187,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -239,15 +239,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.842,
-      "importance": 0.842,
-      "importance_score": 0.842,
+      "score": 0.8351,
+      "importance": 0.8351,
+      "importance_score": 0.8351,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8998,
+        "recency": 0.8619,
         "story_heat": 0.0
       },
       "category": "official",
@@ -274,7 +274,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -326,15 +326,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.839,
-      "importance": 0.839,
-      "importance_score": 0.839,
+      "score": 0.8326,
+      "importance": 0.8326,
+      "importance_score": 0.8326,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.8388,
+        "recency": 0.8034,
         "story_heat": 0.0
       },
       "category": "official",
@@ -361,161 +361,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
-      }
-    },
-    {
-      "story_id": "story_10d70c2df4c1",
-      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "primary_url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "626a54f90ababf42a9a8172fb4330834d73d8a6a",
-          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_en": null,
-          "title_original": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T15:59:46.243000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "640da8acc156f6337afc3e722a6807c4cca7f10f",
-          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T13:56:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "OpenAI News",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T06:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "626a54f90ababf42a9a8172fb4330834d73d8a6a",
-          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_en": null,
-          "title_original": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-21T15:59:46.243000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "640da8acc156f6337afc3e722a6807c4cca7f10f",
-          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-          "title_en": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "title_original": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-21T13:56:21Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.8585,
-      "importance": 0.8585,
-      "importance_score": 0.8585,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7141,
-        "story_heat": 0.5
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T06:00:00Z",
-      "latest_at": "2026-12-21T15:59:46.243000Z",
-      "primary_item": {
-        "id": "bdb37a7d4b6eeb2b763c99baddad8d3ccb678963",
-        "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展 / GPT-Ada helps physicists make progress on decades-old problems",
-        "title_zh": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
-        "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
-        "title_original": "GPT-Ada helps physicists make progress on decades-old problems",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/gpt-ada-physics",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -567,15 +413,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8205,
-      "importance": 0.8205,
-      "importance_score": 0.8205,
+      "score": 0.8142,
+      "importance": 0.8142,
+      "importance_score": 0.8142,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.825,
+        "recency": 0.7902,
         "story_heat": 0.0
       },
       "category": "official",
@@ -602,7 +448,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -654,15 +500,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8205,
-      "importance": 0.8205,
-      "importance_score": 0.8205,
+      "score": 0.8142,
+      "importance": 0.8142,
+      "importance_score": 0.8142,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.825,
+        "recency": 0.7902,
         "story_heat": 0.0
       },
       "category": "official",
@@ -689,7 +535,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -741,15 +587,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8333,
-      "importance": 0.8333,
-      "importance_score": 0.8333,
+      "score": 0.8269,
+      "importance": 0.8269,
+      "importance_score": 0.8269,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8518,
+        "recency": 0.8159,
         "story_heat": 0.0
       },
       "category": "official",
@@ -776,7 +622,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -828,15 +674,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8271,
-      "importance": 0.8271,
-      "importance_score": 0.8271,
+      "score": 0.8202,
+      "importance": 0.8202,
+      "importance_score": 0.8202,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9062,
+        "recency": 0.8679,
         "story_heat": 0.0
       },
       "category": "official",
@@ -863,7 +709,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -915,15 +761,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8158,
-      "importance": 0.8158,
-      "importance_score": 0.8158,
+      "score": 0.8094,
+      "importance": 0.8094,
+      "importance_score": 0.8094,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8432,
+        "recency": 0.8076,
         "story_heat": 0.0
       },
       "category": "official",
@@ -950,30 +796,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
-      "story_id": "story_34e848048b0f",
-      "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-      "url": "https://www.aibase.com/news/33035",
-      "primary_url": "https://www.aibase.com/news/33035",
+      "story_id": "story_bba3d69fe9a4",
+      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+      "url": "https://www.aibase.com/news/33045",
+      "primary_url": "https://www.aibase.com/news/33045",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c88def008c90f920d11ea0a07c6af59769abd70b",
-          "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-          "title_zh": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
+          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+          "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "title_en": null,
-          "title_original": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
+          "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33035",
+          "url": "https://www.aibase.com/news/33045",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -984,18 +830,18 @@
       ],
       "items": [
         {
-          "id": "c88def008c90f920d11ea0a07c6af59769abd70b",
-          "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-          "title_zh": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
+          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+          "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "title_en": null,
-          "title_original": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
+          "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33035",
+          "url": "https://www.aibase.com/news/33045",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1018,17 +864,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T05:19:05.951800Z",
-      "latest_at": "2026-12-22T05:19:05.951800Z",
+      "earliest_at": "2026-12-22T08:18:13.922313Z",
+      "latest_at": "2026-12-22T08:18:13.922313Z",
       "primary_item": {
-        "id": "c88def008c90f920d11ea0a07c6af59769abd70b",
-        "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-        "title_zh": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
+        "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
+        "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
+        "title_zh": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
         "title_en": null,
-        "title_original": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
+        "title_original": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33035",
+        "url": "https://www.aibase.com/news/33045",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1036,7 +882,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -1088,15 +934,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8258,
-      "importance": 0.8258,
-      "importance_score": 0.8258,
+      "score": 0.8197,
+      "importance": 0.8197,
+      "importance_score": 0.8197,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8101,
+        "recency": 0.7759,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1123,117 +969,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
-      "story_id": "story_71b0bffaf2a5",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "primary_url": "https://openai.com/index/next-generation-game-development",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-          "title": "The next generation of game development",
-          "title_zh": null,
-          "title_en": "The next generation of game development",
-          "title_original": "The next generation of game development",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T05:44:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-          "title": "The next generation of game development",
-          "title_zh": null,
-          "title_en": "The next generation of game development",
-          "title_original": "The next generation of game development",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T05:44:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8,
-      "importance": 0.8,
-      "importance_score": 0.8,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7114,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-21T05:44:00Z",
-      "latest_at": "2026-12-21T05:44:00Z",
-      "primary_item": {
-        "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-        "title": "The next generation of game development",
-        "title_zh": null,
-        "title_en": "The next generation of game development",
-        "title_original": "The next generation of game development",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/next-generation-game-development",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
-      }
-    },
-    {
-      "story_id": "story_3e5524f4ee21",
-      "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-      "url": "https://www.aibase.com/news/33034",
-      "primary_url": "https://www.aibase.com/news/33034",
+      "story_id": "story_e9c40bc342f4",
+      "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+      "url": "https://www.aibase.com/news/33042",
+      "primary_url": "https://www.aibase.com/news/33042",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5ec1e68da353d0a25b4a3c74910380133712bb00",
-          "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-          "title_zh": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
+          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
+          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "title_zh": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
           "title_en": null,
-          "title_original": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
+          "title_original": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33034",
+          "url": "https://www.aibase.com/news/33042",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1244,18 +1003,18 @@
       ],
       "items": [
         {
-          "id": "5ec1e68da353d0a25b4a3c74910380133712bb00",
-          "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-          "title_zh": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
+          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
+          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+          "title_zh": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
           "title_en": null,
-          "title_original": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
+          "title_original": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33034",
+          "url": "https://www.aibase.com/news/33042",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1278,17 +1037,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T05:19:05.951800Z",
-      "latest_at": "2026-12-22T05:19:05.951800Z",
+      "earliest_at": "2026-12-22T08:18:13.922313Z",
+      "latest_at": "2026-12-22T08:18:13.922313Z",
       "primary_item": {
-        "id": "5ec1e68da353d0a25b4a3c74910380133712bb00",
-        "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-        "title_zh": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
+        "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
+        "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
+        "title_zh": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
         "title_en": null,
-        "title_original": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
+        "title_original": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33034",
+        "url": "https://www.aibase.com/news/33042",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1296,7 +1055,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -1348,15 +1107,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8171,
-      "importance": 0.8171,
-      "importance_score": 0.8171,
+      "score": 0.8107,
+      "importance": 0.8107,
+      "importance_score": 0.8107,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8508,
+        "recency": 0.8149,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1383,30 +1142,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
-      "story_id": "story_853c8e9fc488",
-      "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-      "url": "https://www.aibase.com/news/33037",
-      "primary_url": "https://www.aibase.com/news/33037",
+      "story_id": "story_87b0fdbecce0",
+      "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
+      "url": "https://www.aibase.com/news/33041",
+      "primary_url": "https://www.aibase.com/news/33041",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "7ab6da3c31dffe16d9e94bfcd28e007b6785a431",
-          "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-          "title_zh": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+          "id": "d4b1341baf1ef45054cb97363faef84412b3d6d8",
+          "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
+          "title_zh": "AI 生图必须亮“身份证”，纽约州连签两项新规",
           "title_en": null,
-          "title_original": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+          "title_original": "AI 生图必须亮“身份证”，纽约州连签两项新规",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33037",
+          "url": "https://www.aibase.com/news/33041",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1417,18 +1176,18 @@
       ],
       "items": [
         {
-          "id": "7ab6da3c31dffe16d9e94bfcd28e007b6785a431",
-          "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-          "title_zh": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+          "id": "d4b1341baf1ef45054cb97363faef84412b3d6d8",
+          "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
+          "title_zh": "AI 生图必须亮“身份证”，纽约州连签两项新规",
           "title_en": null,
-          "title_original": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+          "title_original": "AI 生图必须亮“身份证”，纽约州连签两项新规",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33037",
+          "url": "https://www.aibase.com/news/33041",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1451,17 +1210,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T05:19:05.951800Z",
-      "latest_at": "2026-12-22T05:19:05.951800Z",
+      "earliest_at": "2026-12-22T08:18:13.922313Z",
+      "latest_at": "2026-12-22T08:18:13.922313Z",
       "primary_item": {
-        "id": "7ab6da3c31dffe16d9e94bfcd28e007b6785a431",
-        "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-        "title_zh": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+        "id": "d4b1341baf1ef45054cb97363faef84412b3d6d8",
+        "title": "AI 生图必须亮“身份证”，纽约州连签两项新规",
+        "title_zh": "AI 生图必须亮“身份证”，纽约州连签两项新规",
         "title_en": null,
-        "title_original": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
+        "title_original": "AI 生图必须亮“身份证”，纽约州连签两项新规",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33037",
+        "url": "https://www.aibase.com/news/33041",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1469,7 +1228,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
+      }
+    },
+    {
+      "story_id": "story_c8cc1583de2f",
+      "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+      "url": "https://www.aibase.com/news/33046",
+      "primary_url": "https://www.aibase.com/news/33046",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
+          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "title_zh": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "title_en": null,
+          "title_original": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33046",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T08:18:13.922313Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
+          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "title_zh": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "title_en": null,
+          "title_original": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33046",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T08:18:13.922313Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T08:18:13.922313Z",
+      "latest_at": "2026-12-22T08:18:13.922313Z",
+      "primary_item": {
+        "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
+        "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+        "title_zh": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+        "title_en": null,
+        "title_original": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33046",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -1521,15 +1366,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7978,
-      "importance": 0.7978,
-      "importance_score": 0.7978,
+      "score": 0.7921,
+      "importance": 0.7921,
+      "importance_score": 0.7921,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7432,
+        "recency": 0.7119,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1556,30 +1401,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
-      "story_id": "story_d00f06545011",
-      "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-      "url": "https://www.aibase.com/news/33036",
-      "primary_url": "https://www.aibase.com/news/33036",
+      "story_id": "story_26f47637ab93",
+      "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+      "url": "https://www.aibase.com/news/33044",
+      "primary_url": "https://www.aibase.com/news/33044",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8a29d1fac6f90e963e8c048b58cc4cc238676ae2",
-          "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-          "title_zh": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
+          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+          "title_zh": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
           "title_en": null,
-          "title_original": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+          "title_original": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33036",
+          "url": "https://www.aibase.com/news/33044",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1590,18 +1435,18 @@
       ],
       "items": [
         {
-          "id": "8a29d1fac6f90e963e8c048b58cc4cc238676ae2",
-          "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-          "title_zh": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
+          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+          "title_zh": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
           "title_en": null,
-          "title_original": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+          "title_original": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33036",
+          "url": "https://www.aibase.com/news/33044",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
+          "published_at": "2026-12-22T08:18:13.922313Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1624,17 +1469,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T05:19:05.951800Z",
-      "latest_at": "2026-12-22T05:19:05.951800Z",
+      "earliest_at": "2026-12-22T08:18:13.922313Z",
+      "latest_at": "2026-12-22T08:18:13.922313Z",
       "primary_item": {
-        "id": "8a29d1fac6f90e963e8c048b58cc4cc238676ae2",
-        "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-        "title_zh": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+        "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
+        "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
+        "title_zh": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
         "title_en": null,
-        "title_original": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
+        "title_original": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33036",
+        "url": "https://www.aibase.com/news/33044",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1642,93 +1487,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
-      }
-    },
-    {
-      "story_id": "story_326ef9c73a64",
-      "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-      "url": "https://www.aibase.com/news/33038",
-      "primary_url": "https://www.aibase.com/news/33038",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a38549fda5fc5c161c3b90ed66d1c30a6a3eb3a5",
-          "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "title_zh": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "title_en": null,
-          "title_original": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33038",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "a38549fda5fc5c161c3b90ed66d1c30a6a3eb3a5",
-          "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "title_zh": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "title_en": null,
-          "title_original": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33038",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T05:19:05.951800Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T05:19:05.951800Z",
-      "latest_at": "2026-12-22T05:19:05.951800Z",
-      "primary_item": {
-        "id": "a38549fda5fc5c161c3b90ed66d1c30a6a3eb3a5",
-        "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-        "title_zh": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-        "title_en": null,
-        "title_original": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33038",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -1846,15 +1605,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6382,
-      "importance": 0.6382,
-      "importance_score": 0.6382,
+      "score": 0.6312,
+      "importance": 0.6312,
+      "importance_score": 0.6312,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.5,
         "ai_relevance": 0.75,
-        "recency": 0.9233,
+        "recency": 0.8844,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1879,7 +1638,211 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
+      }
+    },
+    {
+      "story_id": "story_58e66ffbb1e5",
+      "title": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署 / How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "primary_url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "source": "Follow Builders · Podcast · Latent Space",
+      "source_name": "Follow Builders",
+      "sources": [
+        {
+          "id": "8291c657642923a06db98fba92b821cee708ed71",
+          "title": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署 / How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "title_zh": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署",
+          "title_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "title_original": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+          "source": "Follow Builders · Podcast · Latent Space",
+          "source_name": "Follow Builders",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-21T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c1f9988c3cc2bf31874e12463ce1b37af91736a5",
+          "title": "Anthropic 刚刚曝光了整个 AI 狗屎秀 [视频] / Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "title_zh": "Anthropic 刚刚曝光了整个 AI 狗屎秀 [视频]",
+          "title_en": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "title_original": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T20:35:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Follow Builders · Podcast · Latent Space",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "8291c657642923a06db98fba92b821cee708ed71",
+          "title": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署 / How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "title_zh": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署",
+          "title_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "title_original": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+          "source": "Follow Builders · Podcast · Latent Space",
+          "source_name": "Follow Builders",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-21T16:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "c1f9988c3cc2bf31874e12463ce1b37af91736a5",
+          "title": "Anthropic 刚刚曝光了整个 AI 狗屎秀 [视频] / Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "title_zh": "Anthropic 刚刚曝光了整个 AI 狗屎秀 [视频]",
+          "title_en": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "title_original": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T20:35:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.624,
+      "importance": 0.624,
+      "importance_score": 0.624,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5544,
+        "source_tier": 0.62,
+        "ai_relevance": 0.77,
+        "recency": 0.7902,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T16:00:00Z",
+      "latest_at": "2026-12-21T20:35:49Z",
+      "primary_item": {
+        "id": "8291c657642923a06db98fba92b821cee708ed71",
+        "title": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署 / How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "title_zh": "Y Combinator 如何针对 AI 进行自我改造 — Jared Friedman |前沿部署",
+        "title_en": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "title_original": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+        "source": "Follow Builders · Podcast · Latent Space",
+        "source_name": "Follow Builders"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-22T08:22:10.828247Z"
+      }
+    },
+    {
+      "story_id": "story_7bc7c80de444",
+      "title": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+      "url": "https://www.aibase.com/news/33043",
+      "primary_url": "https://www.aibase.com/news/33043",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3dd6727af505354adf723cab223ddefad3b1433c",
+          "title": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+          "title_zh": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+          "title_en": null,
+          "title_original": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33043",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T08:18:13.922313Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3dd6727af505354adf723cab223ddefad3b1433c",
+          "title": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+          "title_zh": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+          "title_en": null,
+          "title_original": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/33043",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-22T08:18:13.922313Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-22T08:18:13.922313Z",
+      "latest_at": "2026-12-22T08:18:13.922313Z",
+      "primary_item": {
+        "id": "3dd6727af505354adf723cab223ddefad3b1433c",
+        "title": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+        "title_zh": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+        "title_en": null,
+        "title_original": "全国首个“Token自由岛”落地浙江黄龙岛，预约登岛可领千问办公一年会员",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/33043",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     },
     {
@@ -1903,7 +1866,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-22T05:17:35Z",
+          "updated_at": "2026-12-22T07:54:52Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1942,7 +1905,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-20T14:19:48Z",
-          "updated_at": "2026-12-22T05:17:35Z",
+          "updated_at": "2026-12-22T07:54:52Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1964,15 +1927,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6149,
-      "importance": 0.6149,
-      "importance_score": 0.6149,
+      "score": 0.614,
+      "importance": 0.614,
+      "importance_score": 0.614,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.504,
         "source_tier": 0.54,
         "ai_relevance": 0.7,
-        "recency": 0.9996,
+        "recency": 0.9944,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1980,7 +1943,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-21T14:07:34.697000Z",
-      "latest_at": "2026-12-22T05:17:35Z",
+      "latest_at": "2026-12-22T07:54:52Z",
       "primary_item": {
         "id": "4993c5e3d15ad54b35dd5710d3508a7392613014",
         "title": "Screpy 的 SEO MCP — 在 ChatGPT、Claude、Cursor 和 Codex 中查看您的 SEO 数据 / SEO MCP by Screpy — Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
@@ -1997,7 +1960,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-22T05:23:04.590915Z"
+        "scored_at": "2026-12-22T08:22:10.828247Z"
       }
     }
   ]
