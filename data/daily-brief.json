@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:17:57.972904Z",
+  "generated_at": "2026-12-23T17:18:45.239950Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8324,
-      "importance": 0.8324,
-      "importance_score": 0.8324,
+      "score": 0.8262,
+      "importance": 0.8262,
+      "importance_score": 0.8262,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8134,
+        "recency": 0.7788,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,94 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
+      }
+    },
+    {
+      "story_id": "story_314751281382",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "primary_url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
+          "title": "Animating worlds",
+          "title_zh": null,
+          "title_en": "Animating worlds",
+          "title_original": "Animating worlds",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/animating-worlds",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-23T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
+          "title": "Animating worlds",
+          "title_zh": null,
+          "title_en": "Animating worlds",
+          "title_original": "Animating worlds",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://openai.com/index/animating-worlds",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-23T00:00:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8122,
+      "importance": 0.8122,
+      "importance_score": 0.8122,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7788,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T00:00:00Z",
+      "latest_at": "2026-12-23T00:00:00Z",
+      "primary_item": {
+        "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
+        "title": "Animating worlds",
+        "title_zh": null,
+        "title_en": "Animating worlds",
+        "title_original": "Animating worlds",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://openai.com/index/animating-worlds",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -139,15 +226,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8162,
-      "importance": 0.8162,
-      "importance_score": 0.8162,
+      "score": 0.8104,
+      "importance": 0.8104,
+      "importance_score": 0.8104,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7568,
+        "recency": 0.7245,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,268 +261,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
-      }
-    },
-    {
-      "story_id": "story_2ba9ebd4ffac",
-      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "title_zh": "秘密扫描增加了 Confluence 检测器",
-          "title_en": "Secret scanning adds a detector for Confluent",
-          "title_original": "Secret scanning adds a detector for Confluent",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "title_zh": "秘密扫描增加了 Confluence 检测器",
-          "title_en": "Secret scanning adds a detector for Confluent",
-          "title_original": "Secret scanning adds a detector for Confluent",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7966,
-      "importance": 0.7966,
-      "importance_score": 0.7966,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7366,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:07:53Z",
-      "latest_at": "2026-12-22T17:07:53Z",
-      "primary_item": {
-        "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-        "title_zh": "秘密扫描增加了 Confluence 检测器",
-        "title_en": "Secret scanning adds a detector for Confluent",
-        "title_original": "Secret scanning adds a detector for Confluent",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
-      }
-    },
-    {
-      "story_id": "story_1e5478972e05",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
-          "title_en": "What if your data analytics agent can learn in between requests?",
-          "title_original": "What if your data analytics agent can learn in between requests?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
-          "title_en": "What if your data analytics agent can learn in between requests?",
-          "title_original": "What if your data analytics agent can learn in between requests?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7944,
-      "importance": 0.7944,
-      "importance_score": 0.7944,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7247,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T16:00:00Z",
-      "latest_at": "2026-12-22T16:00:00Z",
-      "primary_item": {
-        "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-        "title_zh": "如果您的数据分析代理可以在请求之间学习怎么办？",
-        "title_en": "What if your data analytics agent can learn in between requests?",
-        "title_original": "What if your data analytics agent can learn in between requests?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
-      }
-    },
-    {
-      "story_id": "story_98b72ab5bebf",
-      "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控添加了针对通用模式的警报",
-          "title_en": "Public monitoring adds alerts for generic patterns",
-          "title_original": "Public monitoring adds alerts for generic patterns",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:03:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "title_zh": "公共监控添加了针对通用模式的警报",
-          "title_en": "Public monitoring adds alerts for generic patterns",
-          "title_original": "Public monitoring adds alerts for generic patterns",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:03:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7965,
-      "importance": 0.7965,
-      "importance_score": 0.7965,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7359,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:03:34Z",
-      "latest_at": "2026-12-22T17:03:34Z",
-      "primary_item": {
-        "id": "007b703168f18081473512740aeb2e83cf1676a0",
-        "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-        "title_zh": "公共监控添加了针对通用模式的警报",
-        "title_en": "Public monitoring adds alerts for generic patterns",
-        "title_original": "Public monitoring adds alerts for generic patterns",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -487,15 +313,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9579,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -521,7 +347,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -573,21 +399,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T08:19:06.160016Z",
       "latest_at": "2026-12-23T08:19:06.160016Z",
@@ -607,7 +432,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -659,21 +484,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T08:19:06.160016Z",
       "latest_at": "2026-12-23T08:19:06.160016Z",
@@ -693,7 +517,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -745,21 +569,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T08:19:06.160016Z",
       "latest_at": "2026-12-23T08:19:06.160016Z",
@@ -779,7 +602,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -831,21 +654,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T08:19:06.160016Z",
       "latest_at": "2026-12-23T08:19:06.160016Z",
@@ -865,7 +687,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -917,21 +739,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T08:19:06.160016Z",
       "latest_at": "2026-12-23T08:19:06.160016Z",
@@ -951,11 +772,11 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
-      "story_id": "story_44035d3e4818",
+      "story_id": "story_12545c3c95f0",
       "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
       "url": "https://www.producthunt.com/products/things",
       "primary_url": "https://www.producthunt.com/products/things",
@@ -975,7 +796,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-23T14:09:52Z",
+          "updated_at": "2026-12-23T17:00:20Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1014,7 +835,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-22T18:59:34Z",
-          "updated_at": "2026-12-23T14:09:52Z",
+          "updated_at": "2026-12-23T17:00:20Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1036,23 +857,23 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5938,
-      "importance": 0.5938,
-      "importance_score": 0.5938,
+      "score": 0.5934,
+      "importance": 0.5934,
+      "importance_score": 0.5934,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9981,
+        "recency": 0.9956,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-23T14:09:52Z",
-      "latest_at": "2026-12-23T14:21:36.725000Z",
+      "earliest_at": "2026-12-23T14:21:36.725000Z",
+      "latest_at": "2026-12-23T17:00:20Z",
       "primary_item": {
         "id": "e4fa2b1aecc76041bbb07131a2bf303dc0af03d5",
         "title": "Things MCP — 让您的 AI 助手在 Things 中组织您的待办事项 / Things MCP — Let your AI assistant organize your to-dos in Things",
@@ -1069,7 +890,309 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
+      }
+    },
+    {
+      "story_id": "story_7902469b2faa",
+      "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+      "url": "https://github.com/erfanzar/inferrex",
+      "primary_url": "https://github.com/erfanzar/inferrex",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "title_en": null,
+          "title_original": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.476000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
+          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE",
+          "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:43:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7137a9e8fb5c0bcf3fd8f7637ca7030d17a24f12",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:43:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "title_en": null,
+          "title_original": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.476000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
+          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE",
+          "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:43:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "7137a9e8fb5c0bcf3fd8f7637ca7030d17a24f12",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "title_en": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "title_original": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:43:24Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5674,
+      "importance": 0.5674,
+      "importance_score": 0.5674,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9812,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T13:43:24Z",
+      "latest_at": "2026-12-23T15:59:42.476000Z",
+      "primary_item": {
+        "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+        "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+        "title_zh": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+        "title_en": null,
+        "title_original": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T17:23:53.497645Z"
+      }
+    },
+    {
+      "story_id": "story_c17447e0217d",
+      "title": "大规模 AI 恐慌即将来临",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+      "primary_url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+      "source": "www.fortressofdoors.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b35d65611400ce807429557c497056061a585a87",
+          "title": "大规模 AI 恐慌即将来临",
+          "title_zh": "大规模 AI 恐慌即将来临",
+          "title_en": null,
+          "title_original": "大规模 AI 恐慌即将来临",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+          "source": "www.fortressofdoors.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.472000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e8e7f9c166557492685f7e7802f10cbc0a6491ee",
+          "title": "人工智能大爆发即将到来 / The Great AI Freakout Is Coming",
+          "title_zh": "人工智能大爆发即将到来",
+          "title_en": "The Great AI Freakout Is Coming",
+          "title_original": "The Great AI Freakout Is Coming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022760",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:24:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "042a5085c3ad4a5470cacc90eae517195b6b2dab",
+          "title": "大规模 AI 恐慌即将来临 / The Great AI Freakout Is Coming",
+          "title_zh": "大规模 AI 恐慌即将来临",
+          "title_en": "The Great AI Freakout Is Coming",
+          "title_original": "The Great AI Freakout Is Coming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:24:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.fortressofdoors.com"
+      ],
+      "items": [
+        {
+          "id": "b35d65611400ce807429557c497056061a585a87",
+          "title": "大规模 AI 恐慌即将来临",
+          "title_zh": "大规模 AI 恐慌即将来临",
+          "title_en": null,
+          "title_original": "大规模 AI 恐慌即将来临",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+          "source": "www.fortressofdoors.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.472000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e8e7f9c166557492685f7e7802f10cbc0a6491ee",
+          "title": "人工智能大爆发即将到来 / The Great AI Freakout Is Coming",
+          "title_zh": "人工智能大爆发即将到来",
+          "title_en": "The Great AI Freakout Is Coming",
+          "title_original": "The Great AI Freakout Is Coming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022760",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:24:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "042a5085c3ad4a5470cacc90eae517195b6b2dab",
+          "title": "大规模 AI 恐慌即将来临 / The Great AI Freakout Is Coming",
+          "title_zh": "大规模 AI 恐慌即将来临",
+          "title_en": "The Great AI Freakout Is Coming",
+          "title_original": "The Great AI Freakout Is Coming",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:24:42Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5674,
+      "importance": 0.5674,
+      "importance_score": 0.5674,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9812,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T13:24:42Z",
+      "latest_at": "2026-12-23T15:59:42.472000Z",
+      "primary_item": {
+        "id": "b35d65611400ce807429557c497056061a585a87",
+        "title": "大规模 AI 恐慌即将来临",
+        "title_zh": "大规模 AI 恐慌即将来临",
+        "title_en": null,
+        "title_original": "大规模 AI 恐慌即将来临",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming",
+        "source": "www.fortressofdoors.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -1121,21 +1244,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-23T08:19:06.160016Z",
       "latest_at": "2026-12-23T08:19:06.160016Z",
@@ -1155,11 +1277,162 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
-      "story_id": "story_70f6e7832090",
+      "story_id": "story_321e17771079",
+      "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "primary_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "www.notebookcheck.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "title_en": null,
+          "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "www.notebookcheck.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:12:42.045000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:19:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
+          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
+          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:19:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.notebookcheck.net"
+      ],
+      "items": [
+        {
+          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "title_en": null,
+          "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "www.notebookcheck.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:12:42.045000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:19:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
+          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
+          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51022703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:19:20Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5654,
+      "importance": 0.5654,
+      "importance_score": 0.5654,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9701,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T13:19:20Z",
+      "latest_at": "2026-12-23T15:12:42.045000Z",
+      "primary_item": {
+        "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
+        "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+        "title_zh": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+        "title_en": null,
+        "title_original": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "source": "www.notebookcheck.net",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T17:23:53.497645Z"
+      }
+    },
+    {
+      "story_id": "story_49619850ba80",
       "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
       "url": "https://www.producthunt.com/products/axiomhq",
       "primary_url": "https://www.producthunt.com/products/axiomhq",
@@ -1179,7 +1452,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-23T13:59:28Z",
+          "updated_at": "2026-12-23T16:31:23Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1218,7 +1491,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-15T22:21:44Z",
-          "updated_at": "2026-12-23T13:59:28Z",
+          "updated_at": "2026-12-23T16:31:23Z",
           "recency_basis": "updated_at"
         },
         {
@@ -1240,23 +1513,23 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5934,
-      "importance": 0.5934,
-      "importance_score": 0.5934,
+      "score": 0.5922,
+      "importance": 0.5922,
+      "importance_score": 0.5922,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9956,
+        "recency": 0.9887,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-23T13:59:28Z",
-      "latest_at": "2026-12-23T14:21:36.725000Z",
+      "earliest_at": "2026-12-23T14:21:36.725000Z",
+      "latest_at": "2026-12-23T16:31:23Z",
       "primary_item": {
         "id": "43360800a0d052a09f34d516ff21117a3f502012",
         "title": "Axiom MCP — 代理原生机器数据可观测性 / Axiom MCP — Agent-native machine data observability",
@@ -1273,7 +1546,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -1424,15 +1697,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5583,
-      "importance": 0.5583,
-      "importance_score": 0.5583,
+      "score": 0.5523,
+      "importance": 0.5523,
+      "importance_score": 0.5523,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7918,
+        "recency": 0.7581,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1457,7 +1730,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
@@ -1485,7 +1758,7 @@
           "recency_basis": null
         },
         {
-          "id": "1ad450abff04b30253b39653108d086d13505ad7",
+          "id": "2e67e549c8e0b5b2f969db8a25d0e3287e278c0b",
           "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
           "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
           "title_en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -1493,9 +1766,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-23T06:40:37Z",
           "updated_at": null,
           "recency_basis": null
@@ -1520,7 +1793,7 @@
       "source_count": 3,
       "source_names": [
         "HN Algolia · AI 24h",
-        "Hacker News",
+        "Hacker News · 24h最热",
         "metr.org"
       ],
       "items": [
@@ -1541,7 +1814,7 @@
           "recency_basis": null
         },
         {
-          "id": "1ad450abff04b30253b39653108d086d13505ad7",
+          "id": "2e67e549c8e0b5b2f969db8a25d0e3287e278c0b",
           "title": "对 Anthropic 智能体控制与监控系统的独立评估 / Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
           "title_zh": "对 Anthropic 智能体控制与监控系统的独立评估",
           "title_en": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -1549,9 +1822,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-23T06:40:37Z",
           "updated_at": null,
           "recency_basis": null
@@ -1575,15 +1848,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.557,
-      "importance": 0.557,
-      "importance_score": 0.557,
+      "score": 0.55,
+      "importance": 0.55,
+      "importance_score": 0.55,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9236,
+        "recency": 0.8843,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1608,250 +1881,46 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
-      "story_id": "story_321e17771079",
-      "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "primary_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
-          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
-          "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51022703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-23T13:19:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5433,
-      "importance": 0.5433,
-      "importance_score": 0.5433,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.986,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T13:19:20Z",
-      "latest_at": "2026-12-23T13:19:20Z",
-      "primary_item": {
-        "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
-        "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "title_zh": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费",
-        "title_en": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "title_original": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
-      }
-    },
-    {
-      "story_id": "story_647cf90b6c83",
-      "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-      "url": "https://www.aibase.com/news/33066",
-      "primary_url": "https://www.aibase.com/news/33066",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_en": null,
-          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33066",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:19:06.160016Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "title_en": null,
-          "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33066",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-23T08:19:06.160016Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9173,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-23T08:19:06.160016Z",
-      "latest_at": "2026-12-23T08:19:06.160016Z",
-      "primary_item": {
-        "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
-        "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "title_zh": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "title_en": null,
-        "title_original": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33066",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
-      }
-    },
-    {
-      "story_id": "story_bebbb656fc07",
-      "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "primary_url": "https://news.ycombinator.com/item?id=51020354",
+      "story_id": "story_2d475b5a3b62",
+      "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "primary_url": "https://news.ycombinator.com/item?id=51021542",
       "source": "news.ycombinator.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "id": "6dc0426c36ead766ab185acb02f7bf865e9cbdfe",
+          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
+          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
           "title_en": null,
-          "title_original": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_original": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51020354",
+          "url": "https://news.ycombinator.com/item?id=51021542",
           "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-23T11:27:46.483000Z",
+          "published_at": "2026-12-23T15:59:42.468000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "c47204d5cd21e7716f862afbaf7fc414b2938aa9",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？ / Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-          "title_en": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "title_original": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "id": "8f381f1ffc553370240b013d51018b50464a957a",
+          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？ / Ask HN: What is your experience with DeepSeek harness?",
+          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
+          "title_en": "Ask HN: What is your experience with DeepSeek harness?",
+          "title_original": "Ask HN: What is your experience with DeepSeek harness?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51020354",
+          "url": "https://news.ycombinator.com/item?id=51021542",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-23T08:57:45Z",
+          "published_at": "2026-12-23T11:29:39Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -1863,66 +1932,66 @@
       ],
       "items": [
         {
-          "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "id": "6dc0426c36ead766ab185acb02f7bf865e9cbdfe",
+          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
+          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
           "title_en": null,
-          "title_original": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+          "title_original": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51020354",
+          "url": "https://news.ycombinator.com/item?id=51021542",
           "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-23T11:27:46.483000Z",
+          "published_at": "2026-12-23T15:59:42.468000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "c47204d5cd21e7716f862afbaf7fc414b2938aa9",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？ / Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-          "title_en": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "title_original": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+          "id": "8f381f1ffc553370240b013d51018b50464a957a",
+          "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？ / Ask HN: What is your experience with DeepSeek harness?",
+          "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
+          "title_en": "Ask HN: What is your experience with DeepSeek harness?",
+          "title_original": "Ask HN: What is your experience with DeepSeek harness?",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51020354",
+          "url": "https://news.ycombinator.com/item?id=51021542",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-23T08:57:45Z",
+          "published_at": "2026-12-23T11:29:39Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5386,
-      "importance": 0.5386,
-      "importance_score": 0.5386,
+      "score": 0.5424,
+      "importance": 0.5424,
+      "importance_score": 0.5424,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9599,
+        "recency": 0.9812,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-23T08:57:45Z",
-      "latest_at": "2026-12-23T11:27:46.483000Z",
+      "earliest_at": "2026-12-23T11:29:39Z",
+      "latest_at": "2026-12-23T15:59:42.468000Z",
       "primary_item": {
-        "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
-        "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-        "title_zh": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+        "id": "6dc0426c36ead766ab185acb02f7bf865e9cbdfe",
+        "title": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
+        "title_zh": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
         "title_en": null,
-        "title_original": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
+        "title_original": "Ask HN: 你使用 DeepSeek harness 的体验如何？",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51020354",
+        "url": "https://news.ycombinator.com/item?id=51021542",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       },
@@ -1930,158 +1999,243 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     },
     {
-      "story_id": "story_95e24e24b4f0",
-      "title": "我不同意由人工智能公司统治",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "primary_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "source": "humanparadox.org",
+      "story_id": "story_40d0ffd88c52",
+      "title": "GLM-5.4 权重已发布",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "primary_url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "huggingface.co",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "title_zh": "我不同意由人工智能公司统治",
+          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
+          "title": "GLM-5.4 权重已发布",
+          "title_zh": "GLM-5.4 权重已发布",
           "title_en": null,
-          "title_original": "我不同意由人工智能公司统治",
+          "title_original": "GLM-5.4 权重已发布",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "huggingface.co",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z",
+          "published_at": "2026-12-23T15:59:42.479000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意由人工智能公司统治",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
+          "id": "78d36876a510be7c9b527317aafe8b19b5d8e596",
+          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
+          "title_zh": "GLM-5.4 权重已发布",
+          "title_en": "GLM-5.4 Weights Released",
+          "title_original": "GLM-5.4 Weights Released",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意接受人工智能公司的管辖",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T14:42:01Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "humanparadox.org"
+        "Hacker News",
+        "huggingface.co"
       ],
       "items": [
         {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "title_zh": "我不同意由人工智能公司统治",
+          "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
+          "title": "GLM-5.4 权重已发布",
+          "title_zh": "GLM-5.4 权重已发布",
           "title_en": null,
-          "title_original": "我不同意由人工智能公司统治",
+          "title_original": "GLM-5.4 权重已发布",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "huggingface.co",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z",
+          "published_at": "2026-12-23T15:59:42.479000Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意由人工智能公司统治",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
+          "id": "78d36876a510be7c9b527317aafe8b19b5d8e596",
+          "title": "GLM-5.4 权重已发布 / GLM-5.4 Weights Released",
+          "title_zh": "GLM-5.4 权重已发布",
+          "title_en": "GLM-5.4 Weights Released",
+          "title_original": "GLM-5.4 Weights Released",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "title_zh": "我不同意接受人工智能公司的管辖",
-          "title_en": "I do not consent to be governed by AI corporations",
-          "title_original": "I do not consent to be governed by AI corporations",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T14:42:01Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5344,
-      "importance": 0.5344,
-      "importance_score": 0.5344,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5424,
+      "importance": 0.5424,
+      "importance_score": 0.5424,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7978,
-        "story_heat": 0.5
+        "recency": 0.9812,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T19:28:08Z",
-      "latest_at": "2026-12-22T22:39:37.398000Z",
+      "earliest_at": "2026-12-23T14:42:01Z",
+      "latest_at": "2026-12-23T15:59:42.479000Z",
       "primary_item": {
-        "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-        "title": "我不同意由人工智能公司统治",
-        "title_zh": "我不同意由人工智能公司统治",
+        "id": "29b6ad6524290d8ca8e4607e2ca63502ab0fd80e",
+        "title": "GLM-5.4 权重已发布",
+        "title_zh": "GLM-5.4 权重已发布",
         "title_en": null,
-        "title_original": "我不同意由人工智能公司统治",
+        "title_original": "GLM-5.4 权重已发布",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-        "source": "humanparadox.org",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "source": "huggingface.co",
         "source_name": "Buzzing"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-23T14:22:02.021295Z"
+        "scored_at": "2026-12-23T17:23:53.497645Z"
+      }
+    },
+    {
+      "story_id": "story_eb1ff05db3c0",
+      "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
+      "url": "https://compilecad.com/claude-3d-builds",
+      "primary_url": "https://compilecad.com/claude-3d-builds",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "a697b07ca74124602da09ff4eb081235179b9b77",
+          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
+          "title_zh": "Claude 3D Builds 生产什么",
+          "title_en": "What Claude 3D Builds produces",
+          "title_original": "What Claude 3D Builds produces",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://compilecad.com/claude-3d-builds",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T14:08:29Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "dfe88ef2fb9edf5e0505cc299e337c2d451b1c78",
+          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
+          "title_zh": "Claude 3D Builds 生产什么",
+          "title_en": "What Claude 3D Builds produces",
+          "title_original": "What Claude 3D Builds produces",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51023248",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:08:29Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "a697b07ca74124602da09ff4eb081235179b9b77",
+          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
+          "title_zh": "Claude 3D Builds 生产什么",
+          "title_en": "What Claude 3D Builds produces",
+          "title_original": "What Claude 3D Builds produces",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://compilecad.com/claude-3d-builds",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T14:08:29Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "dfe88ef2fb9edf5e0505cc299e337c2d451b1c78",
+          "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
+          "title_zh": "Claude 3D Builds 生产什么",
+          "title_en": "What Claude 3D Builds produces",
+          "title_original": "What Claude 3D Builds produces",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51023248",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T14:08:29Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9552,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T14:08:29Z",
+      "latest_at": "2026-12-23T14:08:29Z",
+      "primary_item": {
+        "id": "a697b07ca74124602da09ff4eb081235179b9b77",
+        "title": "Claude 3D Builds 生产什么 / What Claude 3D Builds produces",
+        "title_zh": "Claude 3D Builds 生产什么",
+        "title_en": "What Claude 3D Builds produces",
+        "title_original": "What Claude 3D Builds produces",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://compilecad.com/claude-3d-builds",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-23T17:23:53.497645Z"
       }
     }
   ]
