@@ -1,95 +1,8 @@
 {
-  "generated_at": "2026-12-25T17:18:31.983789Z",
+  "generated_at": "2026-12-25T20:18:45.070889Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
-    {
-      "story_id": "story_81424376de44",
-      "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "primary_url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "044597869925d049f7aaa8c7041245975cd84d00",
-          "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-          "title_zh": "JetBrains Copilot 中的自动化 cron 触发器等",
-          "title_en": "Automations cron trigger and more in Copilot for JetBrains",
-          "title_original": "Automations cron trigger and more in Copilot for JetBrains",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-24T19:35:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "044597869925d049f7aaa8c7041245975cd84d00",
-          "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-          "title_zh": "JetBrains Copilot 中的自动化 cron 触发器等",
-          "title_en": "Automations cron trigger and more in Copilot for JetBrains",
-          "title_original": "Automations cron trigger and more in Copilot for JetBrains",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-24T19:35:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8035,
-      "importance": 0.8035,
-      "importance_score": 0.8035,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7308,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-24T19:35:18Z",
-      "latest_at": "2026-12-24T19:35:18Z",
-      "primary_item": {
-        "id": "044597869925d049f7aaa8c7041245975cd84d00",
-        "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
-        "title_zh": "JetBrains Copilot 中的自动化 cron 触发器等",
-        "title_en": "Automations cron trigger and more in Copilot for JetBrains",
-        "title_original": "Automations cron trigger and more in Copilot for JetBrains",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
-      }
-    },
     {
       "story_id": "story_1b85bc76b4f1",
       "title": "连最稳的AI代理也会“脑补”?DeepMind新基准揭露日常任务失误率",
@@ -139,21 +52,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9172,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T11:19:19.912301Z",
       "latest_at": "2026-12-25T11:19:19.912301Z",
@@ -173,7 +85,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -225,21 +137,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9172,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-25T11:19:19.912301Z",
       "latest_at": "2026-12-25T11:19:19.912301Z",
@@ -259,7 +170,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -311,15 +222,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -344,7 +255,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -396,15 +307,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -429,7 +340,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -481,15 +392,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -514,7 +425,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
+      }
+    },
+    {
+      "story_id": "story_f41de7ea151f",
+      "title": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音 / Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "primary_url": "https://www.producthunt.com/products/chatgpt",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "a340f68e2155b3639bd8ea069bb65e10a782062f",
+          "title": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音 / Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+          "title_zh": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音",
+          "title_en": "Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+          "title_original": "Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+          "summary": "Generate realistic sound for games, videos and animations",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-24T10:32:34Z",
+          "updated_at": "2026-12-25T19:54:02Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
+          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
+          "title_zh": "ChatGPT 和 Codex 中的声音生成",
+          "title_en": "Sound Generation in ChatGPT and Codex",
+          "title_original": "Sound Generation in ChatGPT and Codex",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T13:54:44.280000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "a340f68e2155b3639bd8ea069bb65e10a782062f",
+          "title": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音 / Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+          "title_zh": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音",
+          "title_en": "Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+          "title_original": "Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+          "summary": "Generate realistic sound for games, videos and animations",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-24T10:32:34Z",
+          "updated_at": "2026-12-25T19:54:02Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
+          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
+          "title_zh": "ChatGPT 和 Codex 中的声音生成",
+          "title_en": "Sound Generation in ChatGPT and Codex",
+          "title_original": "Sound Generation in ChatGPT and Codex",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T13:54:44.280000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5931,
+      "importance": 0.5931,
+      "importance_score": 0.5931,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9941,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T13:54:44.280000Z",
+      "latest_at": "2026-12-25T19:54:02Z",
+      "primary_item": {
+        "id": "a340f68e2155b3639bd8ea069bb65e10a782062f",
+        "title": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音 / Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+        "title_zh": "ChatGPT 和 Codex 中的声音生成 — 为游戏、视频和动画生成逼真的声音",
+        "title_en": "Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+        "title_original": "Sound Generation in ChatGPT and Codex — Generate realistic sound for games, videos and animations",
+        "summary": "Generate realistic sound for games, videos and animations",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/chatgpt",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -566,15 +595,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -599,7 +628,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
+      }
+    },
+    {
+      "story_id": "story_9be38cbbc222",
+      "title": "Inference Cooperative 是由用户掌控的 AI",
+      "url": "https://docs.inference.coop",
+      "primary_url": "https://docs.inference.coop",
+      "source": "docs.inference.coop",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
+          "title": "Inference Cooperative 是由用户掌控的 AI",
+          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
+          "title_en": null,
+          "title_original": "Inference Cooperative 是由用户掌控的 AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://docs.inference.coop",
+          "source": "docs.inference.coop",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:38.526000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5c072ff35306c2034fd32011c36f695024493e37",
+          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
+          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
+          "title_en": "Inference Cooperative is AI under users' control",
+          "title_original": "Inference Cooperative is AI under users' control",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://docs.inference.coop",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T15:49:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
+          "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
+          "title_zh": "合作推理是用户控制下的人工智能",
+          "title_en": "Inference Cooperative is AI under users' control",
+          "title_original": "Inference Cooperative is AI under users' control",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51050669",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T15:49:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "docs.inference.coop",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
+          "title": "Inference Cooperative 是由用户掌控的 AI",
+          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
+          "title_en": null,
+          "title_original": "Inference Cooperative 是由用户掌控的 AI",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://docs.inference.coop",
+          "source": "docs.inference.coop",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:38.526000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5c072ff35306c2034fd32011c36f695024493e37",
+          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
+          "title_zh": "Inference Cooperative 是由用户掌控的 AI",
+          "title_en": "Inference Cooperative is AI under users' control",
+          "title_original": "Inference Cooperative is AI under users' control",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://docs.inference.coop",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T15:49:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
+          "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
+          "title_zh": "合作推理是用户控制下的人工智能",
+          "title_en": "Inference Cooperative is AI under users' control",
+          "title_original": "Inference Cooperative is AI under users' control",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51050669",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T15:49:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5659,
+      "importance": 0.5659,
+      "importance_score": 0.5659,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9727,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T15:49:54Z",
+      "latest_at": "2026-12-25T18:23:38.526000Z",
+      "primary_item": {
+        "id": "12fed2d173cf22138854e36aa8f457851ae36036",
+        "title": "Inference Cooperative 是由用户掌控的 AI",
+        "title_zh": "Inference Cooperative 是由用户掌控的 AI",
+        "title_en": null,
+        "title_original": "Inference Cooperative 是由用户掌控的 AI",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://docs.inference.coop",
+        "source": "docs.inference.coop",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -651,15 +831,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -684,7 +864,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -802,15 +982,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5649,
-      "importance": 0.5649,
-      "importance_score": 0.5649,
+      "score": 0.5575,
+      "importance": 0.5575,
+      "importance_score": 0.5575,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.967,
+        "recency": 0.926,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -835,7 +1015,243 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
+      }
+    },
+    {
+      "story_id": "story_3d4d0c41d1f4",
+      "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "primary_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "0bde091cff6b8303dbbd1f759b9402a9366c9926",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T19:58:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "15b416ed9f90b57334cb17a7c11d30cf07845a59",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51053188",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T19:58:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "0bde091cff6b8303dbbd1f759b9402a9366c9926",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T19:58:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "15b416ed9f90b57334cb17a7c11d30cf07845a59",
+          "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+          "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51053188",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T19:58:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5449,
+      "importance": 0.5449,
+      "importance_score": 0.5449,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9951,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T19:58:31Z",
+      "latest_at": "2026-12-25T19:58:31Z",
+      "primary_item": {
+        "id": "0bde091cff6b8303dbbd1f759b9402a9366c9926",
+        "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+        "title_en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "title_original": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T20:22:33.855867Z"
+      }
+    },
+    {
+      "story_id": "story_4af4007c7068",
+      "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "primary_url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
+          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "title_en": null,
+          "title_original": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T17:51:46.211000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2fe3e3d329dc829b4ddca07dd0417b3c088f208c",
+          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "title_en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "title_original": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T15:34:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
+          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "title_en": null,
+          "title_original": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T17:51:46.211000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "2fe3e3d329dc829b4ddca07dd0417b3c088f208c",
+          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "title_en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "title_original": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T15:34:21Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5395,
+      "importance": 0.5395,
+      "importance_score": 0.5395,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9652,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T15:34:21Z",
+      "latest_at": "2026-12-25T17:51:46.211000Z",
+      "primary_item": {
+        "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
+        "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+        "title_zh": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+        "title_en": null,
+        "title_original": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -887,15 +1303,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -920,158 +1336,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
-      "story_id": "story_135c3bbe2836",
-      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "primary_url": "https://github.com/openai/codex/issues/70477",
-      "source": "github.com",
-      "source_name": "Buzzing",
+      "story_id": "story_4c41247d2512",
+      "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "primary_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": null,
-          "title_original": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
+          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T21:19:49.511000Z",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "6bc0869e3a6d90dfa4dc03e7cf29da75a79d3d0c",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
+          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T20:02:13Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51042083",
+          "url": "https://news.ycombinator.com/item?id=51051727",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-24T20:02:13Z",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "github.com",
+        "Hacker News",
         "hackernews"
       ],
       "items": [
         {
-          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": null,
-          "title_original": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
+          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T21:19:49.511000Z",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "6bc0869e3a6d90dfa4dc03e7cf29da75a79d3d0c",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
+          "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+          "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+          "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T20:02:13Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51042083",
+          "url": "https://news.ycombinator.com/item?id=51051727",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-24T20:02:13Z",
+          "published_at": "2026-12-25T17:35:19Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5257,
-      "importance": 0.5257,
-      "importance_score": 0.5257,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5389,
+      "importance": 0.5389,
+      "importance_score": 0.5389,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7494,
-        "story_heat": 0.5
+        "recency": 0.9614,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-24T20:02:13Z",
-      "latest_at": "2026-12-24T21:19:49.511000Z",
+      "earliest_at": "2026-12-25T17:35:19Z",
+      "latest_at": "2026-12-25T17:35:19Z",
       "primary_item": {
-        "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
-        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-        "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-        "title_en": null,
-        "title_original": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+        "id": "1d2b94e9da1b630576e552db08d50f48d05353d4",
+        "title": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台 / How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+        "title_zh": "Google 如何利用 ADK 和 MCP 构建数据中心供应链 AI 平台",
+        "title_en": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+        "title_original": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://github.com/openai/codex/issues/70477",
-        "source": "github.com",
-        "source_name": "Buzzing"
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -1156,15 +1539,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5143,
-      "importance": 0.5143,
-      "importance_score": 0.5143,
+      "score": 0.508,
+      "importance": 0.508,
+      "importance_score": 0.508,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8251,
+        "recency": 0.7901,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1189,125 +1572,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
-      }
-    },
-    {
-      "story_id": "story_9be38cbbc222",
-      "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
-      "url": "https://docs.inference.coop",
-      "primary_url": "https://docs.inference.coop",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
-          "title_zh": "合作推理是用户控制下的人工智能",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
-          "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
-          "title_zh": "合作推理是用户控制下的人工智能",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050669",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
-          "title_zh": "合作推理是用户控制下的人工智能",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
-          "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
-          "title_zh": "合作推理是用户控制下的人工智能",
-          "title_en": "Inference Cooperative is AI under users' control",
-          "title_original": "Inference Cooperative is AI under users' control",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51050669",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:49:54Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.542,
-      "importance": 0.542,
-      "importance_score": 0.542,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9789,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T15:49:54Z",
-      "latest_at": "2026-12-25T15:49:54Z",
-      "primary_item": {
-        "id": "5c072ff35306c2034fd32011c36f695024493e37",
-        "title": "合作推理是用户控制下的人工智能 / Inference Cooperative is AI under users' control",
-        "title_zh": "合作推理是用户控制下的人工智能",
-        "title_en": "Inference Cooperative is AI under users' control",
-        "title_original": "Inference Cooperative is AI under users' control",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://docs.inference.coop",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -1359,15 +1624,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1392,7 +1657,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
+      }
+    },
+    {
+      "story_id": "story_e97be0057fcd",
+      "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com",
+      "primary_url": "https://microsprite.com",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "7c6e0052cce9dd5c2500b03d252b4790d455e898",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://microsprite.com",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:03:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51051388",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T17:03:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "7c6e0052cce9dd5c2500b03d252b4790d455e898",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://microsprite.com",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:03:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
+          "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+          "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51051388",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T17:03:56Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5376,
+      "importance": 0.5376,
+      "importance_score": 0.5376,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9542,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T17:03:56Z",
+      "latest_at": "2026-12-25T17:03:56Z",
+      "primary_item": {
+        "id": "7c6e0052cce9dd5c2500b03d252b4790d455e898",
+        "title": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "title_zh": "Show HN：Microsprite – 具有 Godot/Phaser 导出和 MCP 的像素艺术编辑器",
+        "title_en": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "title_original": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://microsprite.com",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -1444,15 +1827,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1477,7 +1860,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -1529,15 +1912,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7456,
-      "importance": 0.7456,
-      "importance_score": 0.7456,
+      "score": 0.7389,
+      "importance": 0.7389,
+      "importance_score": 0.7389,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.878,
+        "recency": 0.8408,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1562,7 +1945,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     },
     {
@@ -1614,15 +1997,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
+      "score": 0.7326,
+      "importance": 0.7326,
+      "importance_score": 0.7326,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.841,
+        "recency": 0.8053,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1647,262 +2030,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
-      }
-    },
-    {
-      "story_id": "story_5e37262a1219",
-      "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-      "url": "https://www.aibase.com/news/33110",
-      "primary_url": "https://www.aibase.com/news/33110",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
-          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_zh": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_en": null,
-          "title_original": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33110",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T05:19:02.307438Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
-          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_zh": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "title_en": null,
-          "title_original": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33110",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T05:19:02.307438Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.841,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T05:19:02.307438Z",
-      "latest_at": "2026-12-25T05:19:02.307438Z",
-      "primary_item": {
-        "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
-        "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-        "title_zh": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-        "title_en": null,
-        "title_original": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33110",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
-      }
-    },
-    {
-      "story_id": "story_2b0ebeb4215a",
-      "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-      "url": "https://www.aibase.com/news/33109",
-      "primary_url": "https://www.aibase.com/news/33109",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3b776bbe1f56dc706b2da763001e25d30a2c508e",
-          "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_zh": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_en": null,
-          "title_original": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33109",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T05:19:02.307438Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3b776bbe1f56dc706b2da763001e25d30a2c508e",
-          "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_zh": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "title_en": null,
-          "title_original": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33109",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T05:19:02.307438Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.739,
-      "importance": 0.739,
-      "importance_score": 0.739,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.841,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T05:19:02.307438Z",
-      "latest_at": "2026-12-25T05:19:02.307438Z",
-      "primary_item": {
-        "id": "3b776bbe1f56dc706b2da763001e25d30a2c508e",
-        "title": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-        "title_zh": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-        "title_en": null,
-        "title_original": "谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33109",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
-      }
-    },
-    {
-      "story_id": "story_e6c064ebb47a",
-      "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-      "url": "https://www.aibase.com/news/33104",
-      "primary_url": "https://www.aibase.com/news/33104",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
-          "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-          "title_zh": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-          "title_en": null,
-          "title_original": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33104",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T02:19:05.439142Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
-          "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-          "title_zh": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-          "title_en": null,
-          "title_original": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/33104",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T02:19:05.439142Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7326,
-      "importance": 0.7326,
-      "importance_score": 0.7326,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8054,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T02:19:05.439142Z",
-      "latest_at": "2026-12-25T02:19:05.439142Z",
-      "primary_item": {
-        "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
-        "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-        "title_zh": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-        "title_en": null,
-        "title_original": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/33104",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-25T17:22:18.363842Z"
+        "scored_at": "2026-12-25T20:22:33.855867Z"
       }
     }
   ]
