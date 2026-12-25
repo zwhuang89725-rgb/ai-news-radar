@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:22:45.317600Z",
+  "generated_at": "2026-12-25T08:21:54.125664Z",
   "date": "2026-12-25",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-25T05:19:02.307438Z"
+      "observed_at": "2026-12-25T08:18:06.294489Z"
     },
     {
-      "id": "project_fb93d2a84feb",
-      "project_name": "PlainReq",
-      "url": "https://www.producthunt.com/products/plainreq",
-      "summary": "Local Git-native .http API client for VS Code & Cursor",
+      "id": "project_bb406af36e00",
+      "project_name": "LangChain raven-1",
+      "url": "https://www.producthunt.com/products/langchain",
+      "summary": "Evaluate agent trajectories with answers tied to evidence",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Local Git-native .http API client for VS Code & Cursor」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Local Git-native .http API client for VS Code & Cursor\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-24T01:44:01Z",
-      "updated_at": "2026-12-25T04:26:33Z",
+      "recommend_reason_zh": "体验它主打的「Evaluate agent trajectories with answers tied to evidence」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Evaluate agent trajectories with answers tied to evidence\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-16T17:46:47Z",
+      "updated_at": "2026-12-25T08:17:56Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-25T05:22:34.017736Z"
+      "observed_at": "2026-12-25T08:21:44.161532Z"
     },
     {
       "id": "project_8ce43c5a1e76",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-25T05:19:02.307438Z"
+      "observed_at": "2026-12-25T08:18:06.294489Z"
     },
     {
-      "id": "project_42769fb9c785",
-      "project_name": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "summary": "Give every coding agent its own copy of your cloud stack",
+      "id": "project_792bd9d77d28",
+      "project_name": "Pushary",
+      "url": "https://www.producthunt.com/products/pushary",
+      "summary": "Bring users back when your AI agent needs their OK",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Give every coding agent its own copy of your cloud stack」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Give every coding agent its own copy of your cloud stack\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-23T18:20:09Z",
-      "updated_at": "2026-12-25T04:56:49Z",
+      "recommend_reason_zh": "体验它主打的「Bring users back when your AI agent needs their OK」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Bring users back when your AI agent needs their OK\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-14T14:08:15Z",
+      "updated_at": "2026-12-25T08:15:37Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-25T05:22:34.017736Z"
+      "observed_at": "2026-12-25T08:21:44.161532Z"
     }
   ],
   "sources": [
@@ -66,7 +66,7 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 18,
-      "duration_ms": 1328,
+      "duration_ms": 384,
       "error": null
     },
     {
@@ -74,7 +74,7 @@
       "site_name": "Product Hunt",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 197,
+      "duration_ms": 218,
       "error": null
     }
   ]
