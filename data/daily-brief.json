@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T17:18:41.073561Z",
+  "generated_at": "2026-12-27T20:18:02.033157Z",
   "window_hours": 24,
   "total_items": 11,
   "items": [
     {
       "story_id": "story_e829d3f7d9d4",
-      "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
+      "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "source": "Google DeepMind",
@@ -13,8 +13,8 @@
       "sources": [
         {
           "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 专用密码分析防护措施",
           "title_en": "Dedicated cryptanalysis safeguards for Gemini",
           "title_original": "Dedicated cryptanalysis safeguards for Gemini",
           "summary": null,
@@ -24,6 +24,22 @@
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-27T14:50:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": null,
+          "title_original": "Gemini 专用密码分析防护措施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z",
           "updated_at": null,
           "recency_basis": null
         },
@@ -44,16 +60,17 @@
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
         "Google DeepMind",
+        "deepmind.google",
         "hackernews"
       ],
       "items": [
         {
           "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
-          "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
-          "title_zh": "Gemini 的专用密码分析保护措施",
+          "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+          "title_zh": "Gemini 专用密码分析防护措施",
           "title_en": "Dedicated cryptanalysis safeguards for Gemini",
           "title_original": "Dedicated cryptanalysis safeguards for Gemini",
           "summary": null,
@@ -63,6 +80,22 @@
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
           "published_at": "2026-12-27T14:50:31Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b31c6a6de439108baebb4590a57add33f63086ef",
+          "title": "Gemini 专用密码分析防护措施",
+          "title_zh": "Gemini 专用密码分析防护措施",
+          "title_en": null,
+          "title_original": "Gemini 专用密码分析防护措施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "deepmind.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.156000Z",
           "updated_at": null,
           "recency_basis": null
         },
@@ -83,18 +116,18 @@
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8707,
-      "importance": 0.8707,
-      "importance_score": 0.8707,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.8884,
+      "importance": 0.8884,
+      "importance_score": 0.8884,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.965,
-        "story_heat": 0.25
+        "recency": 0.9242,
+        "story_heat": 0.5
       },
       "category": "official",
       "reasons": [
@@ -104,11 +137,11 @@
         "high_importance"
       ],
       "earliest_at": "2026-12-27T14:50:31Z",
-      "latest_at": "2026-12-27T15:01:07Z",
+      "latest_at": "2026-12-27T17:36:01.156000Z",
       "primary_item": {
         "id": "8818a7bdbdc3d786cdcf916c4f4b010fe8e03e34",
-        "title": "Gemini 的专用密码分析保护措施 / Dedicated cryptanalysis safeguards for Gemini",
-        "title_zh": "Gemini 的专用密码分析保护措施",
+        "title": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini",
+        "title_zh": "Gemini 专用密码分析防护措施",
         "title_en": "Dedicated cryptanalysis safeguards for Gemini",
         "title_original": "Dedicated cryptanalysis safeguards for Gemini",
         "summary": null,
@@ -121,7 +154,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -173,15 +206,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8057,
-      "importance": 0.8057,
-      "importance_score": 0.8057,
+      "score": 0.8001,
+      "importance": 0.8001,
+      "importance_score": 0.8001,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7428,
+        "recency": 0.7114,
         "story_heat": 0.0
       },
       "category": "official",
@@ -208,7 +241,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -260,15 +293,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7352,
-      "importance": 0.7352,
-      "importance_score": 0.7352,
+      "score": 0.7289,
+      "importance": 0.7289,
+      "importance_score": 0.7289,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8199,
+        "recency": 0.7853,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -293,7 +326,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -378,15 +411,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5793,
-      "importance": 0.5793,
-      "importance_score": 0.5793,
+      "score": 0.5723,
+      "importance": 0.5723,
+      "importance_score": 0.5723,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.917,
+        "recency": 0.8782,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -411,7 +444,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -439,7 +472,7 @@
           "recency_basis": null
         },
         {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
           "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
           "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -447,9 +480,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T04:46:00Z",
           "updated_at": null,
           "recency_basis": null
@@ -473,7 +506,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.intel.com"
       ],
@@ -495,7 +528,7 @@
           "recency_basis": null
         },
         {
-          "id": "034e92f8f772451b80eb3cb9ec4e811770f56d2f",
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
           "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
           "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
           "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -503,9 +536,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T04:46:00Z",
           "updated_at": null,
           "recency_basis": null
@@ -529,15 +562,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5688,
-      "importance": 0.5688,
-      "importance_score": 0.5688,
+      "score": 0.5613,
+      "importance": 0.5613,
+      "importance_score": 0.5613,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9889,
+        "recency": 0.9471,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -562,7 +595,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -680,15 +713,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5688,
-      "importance": 0.5688,
-      "importance_score": 0.5688,
+      "score": 0.5613,
+      "importance": 0.5613,
+      "importance_score": 0.5613,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9889,
+        "recency": 0.9471,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -713,7 +746,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -741,7 +774,7 @@
           "recency_basis": null
         },
         {
-          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
           "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -749,9 +782,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T09:16:39Z",
           "updated_at": null,
           "recency_basis": null
@@ -775,7 +808,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.nippon.com"
       ],
@@ -797,7 +830,7 @@
           "recency_basis": null
         },
         {
-          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
           "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
           "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -805,9 +838,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T09:16:39Z",
           "updated_at": null,
           "recency_basis": null
@@ -831,15 +864,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5562,
-      "importance": 0.5562,
-      "importance_score": 0.5562,
+      "score": 0.5492,
+      "importance": 0.5492,
+      "importance_score": 0.5492,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.919,
+        "recency": 0.8802,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -864,7 +897,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
+      }
+    },
+    {
+      "story_id": "story_5989ffc22b22",
+      "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "primary_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+          "title_zh": "2027 年人工智能不会做的事情",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "15b4edb4fa7bbe300b3b023d52d06876f6687289",
+          "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+          "title_zh": "2027 年人工智能不会做的事情",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51077159",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:18:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+          "title_zh": "2027 年人工智能不会做的事情",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "15b4edb4fa7bbe300b3b023d52d06876f6687289",
+          "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+          "title_zh": "2027 年人工智能不会做的事情",
+          "title_en": "Things AI won't do in 2027",
+          "title_original": "Things AI won't do in 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51077159",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:18:59Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5433,
+      "importance": 0.5433,
+      "importance_score": 0.5433,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9859,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:18:59Z",
+      "latest_at": "2026-12-27T19:18:59Z",
+      "primary_item": {
+        "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+        "title": "2027 年人工智能不会做的事情 / Things AI won't do in 2027",
+        "title_zh": "2027 年人工智能不会做的事情",
+        "title_en": "Things AI won't do in 2027",
+        "title_original": "Things AI won't do in 2027",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -949,15 +1100,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5793,
-      "importance": 0.5793,
-      "importance_score": 0.5793,
+      "score": 0.5723,
+      "importance": 0.5723,
+      "importance_score": 0.5723,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.917,
+        "recency": 0.8782,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -982,7 +1133,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -1100,15 +1251,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.537,
-      "importance": 0.537,
-      "importance_score": 0.537,
+      "score": 0.5309,
+      "importance": 0.5309,
+      "importance_score": 0.5309,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8124,
+        "recency": 0.7781,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1133,158 +1284,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
-      }
-    },
-    {
-      "story_id": "story_98ab8f987a61",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping to build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping to build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": null,
-          "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T20:47:43.093000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "04f8fa380016fbcb6f11d52c7069955b45c94941",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping to build a business in the AI era?",
-          "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-          "title_en": "Ask HN: How are you hoping to build a business in the AI era?",
-          "title_original": "Ask HN: How are you hoping to build a business in the AI era?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T17:23:59Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5246,
-      "importance": 0.5246,
-      "importance_score": 0.5246,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7436,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T20:47:43.093000Z",
-      "primary_item": {
-        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
-        "title_en": null,
-        "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     },
     {
@@ -1369,15 +1369,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5225,
-      "importance": 0.5225,
-      "importance_score": 0.5225,
+      "score": 0.5159,
+      "importance": 0.5159,
+      "importance_score": 0.5159,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8707,
+        "recency": 0.8339,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1402,7 +1402,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-27T17:22:35.405927Z"
+        "scored_at": "2026-12-27T20:21:58.912864Z"
       }
     }
   ]
