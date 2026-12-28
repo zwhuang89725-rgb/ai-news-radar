@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:18:07.046481Z",
+  "generated_at": "2026-12-28T11:18:04.532870Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -118,15 +118,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8619,
-      "importance": 0.8619,
-      "importance_score": 0.8619,
+      "score": 0.856,
+      "importance": 0.856,
+      "importance_score": 0.856,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7771,
+        "recency": 0.7442,
         "story_heat": 0.5
       },
       "category": "official",
@@ -154,7 +154,265 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
+      }
+    },
+    {
+      "story_id": "story_63b76ae6257c",
+      "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+      "url": "https://www.aibase.com/news/43142",
+      "primary_url": "https://www.aibase.com/news/43142",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
+          "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "title_zh": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "title_en": null,
+          "title_original": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43142",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:04.532870Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
+          "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "title_zh": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "title_en": null,
+          "title_original": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43142",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:04.532870Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T11:18:04.532870Z",
+      "latest_at": "2026-12-28T11:18:04.532870Z",
+      "primary_item": {
+        "id": "77bab8d9e2c7d565bfd52ea548f8d10ab873a37e",
+        "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+        "title_zh": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+        "title_en": null,
+        "title_original": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43142",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T11:21:57.006819Z"
+      }
+    },
+    {
+      "story_id": "story_eb96ad1e84eb",
+      "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+      "url": "https://www.aibase.com/news/43143",
+      "primary_url": "https://www.aibase.com/news/43143",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_en": null,
+          "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43143",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:04.532870Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "title_en": null,
+          "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43143",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:04.532870Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T11:18:04.532870Z",
+      "latest_at": "2026-12-28T11:18:04.532870Z",
+      "primary_item": {
+        "id": "c166de752a07051b9cb0634bb738a8a7170b3ce7",
+        "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "title_zh": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "title_en": null,
+        "title_original": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43143",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T11:21:57.006819Z"
+      }
+    },
+    {
+      "story_id": "story_c58edc2c9082",
+      "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+      "url": "https://www.aibase.com/news/43141",
+      "primary_url": "https://www.aibase.com/news/43141",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
+          "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "title_zh": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "title_en": null,
+          "title_original": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43141",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:04.532870Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
+          "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "title_zh": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "title_en": null,
+          "title_original": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43141",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T11:18:04.532870Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T11:18:04.532870Z",
+      "latest_at": "2026-12-28T11:18:04.532870Z",
+      "primary_item": {
+        "id": "da9dea60a0d5482d4e8c3b4160b0c6efe9306c15",
+        "title": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+        "title_zh": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+        "title_en": null,
+        "title_original": "Google 应用 v17.86.10现 Gemini 恐龙跑酷小游戏，翼龙提前至250分登场",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43141",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -206,15 +464,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -240,7 +498,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -292,15 +550,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -326,265 +584,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
-      }
-    },
-    {
-      "story_id": "story_f0fbe2963cf5",
-      "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-      "url": "https://www.aibase.com/news/43136",
-      "primary_url": "https://www.aibase.com/news/43136",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
-          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "title_en": null,
-          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43136",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
-          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "title_en": null,
-          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43136",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T08:18:07.046481Z",
-      "latest_at": "2026-12-28T08:18:07.046481Z",
-      "primary_item": {
-        "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
-        "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-        "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-        "title_en": null,
-        "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43136",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
-      }
-    },
-    {
-      "story_id": "story_ef27c8b25e0d",
-      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-      "url": "https://www.aibase.com/news/43135",
-      "primary_url": "https://www.aibase.com/news/43135",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
-          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-          "title_en": null,
-          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43135",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
-          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-          "title_en": null,
-          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43135",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T08:18:07.046481Z",
-      "latest_at": "2026-12-28T08:18:07.046481Z",
-      "primary_item": {
-        "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
-        "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-        "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-        "title_en": null,
-        "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43135",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
-      }
-    },
-    {
-      "story_id": "story_c2048b7b5725",
-      "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-      "url": "https://www.aibase.com/news/43137",
-      "primary_url": "https://www.aibase.com/news/43137",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ca03e5249020a14a30f9395f984789867f428543",
-          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_en": null,
-          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43137",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ca03e5249020a14a30f9395f984789867f428543",
-          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "title_en": null,
-          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43137",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T08:18:07.046481Z",
-      "latest_at": "2026-12-28T08:18:07.046481Z",
-      "primary_item": {
-        "id": "ca03e5249020a14a30f9395f984789867f428543",
-        "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-        "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-        "title_en": null,
-        "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43137",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -669,15 +669,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6309,
-      "importance": 0.6309,
-      "importance_score": 0.6309,
+      "score": 0.6246,
+      "importance": 0.6246,
+      "importance_score": 0.6246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5688,
         "source_tier": 0.58,
         "ai_relevance": 0.79,
-        "recency": 0.8317,
+        "recency": 0.7964,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -702,26 +702,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
-      "story_id": "story_beb60b4be39d",
-      "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-      "url": "https://www.aibase.com/news/43138",
-      "primary_url": "https://www.aibase.com/news/43138",
+      "story_id": "story_f0fbe2963cf5",
+      "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+      "url": "https://www.aibase.com/news/43136",
+      "primary_url": "https://www.aibase.com/news/43136",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
+          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
           "title_en": null,
-          "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43138",
+          "url": "https://www.aibase.com/news/43136",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -736,104 +736,18 @@
       ],
       "items": [
         {
-          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-          "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
+          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
           "title_en": null,
-          "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43138",
+          "url": "https://www.aibase.com/news/43136",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
           "published_at": "2026-12-28T08:18:07.046481Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T08:18:07.046481Z",
-      "latest_at": "2026-12-28T08:18:07.046481Z",
-      "primary_item": {
-        "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
-        "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "title_en": null,
-        "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43138",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
-      }
-    },
-    {
-      "story_id": "story_3ac6c00f571d",
-      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-      "url": "https://www.aibase.com/news/43131",
-      "primary_url": "https://www.aibase.com/news/43131",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
-          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "title_en": null,
-          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43131",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T05:19:20.147950Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
-          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "title_en": null,
-          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43131",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T05:19:20.147950Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -848,7 +762,7 @@
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9579,
+        "recency": 0.9576,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -856,17 +770,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T05:19:20.147950Z",
-      "latest_at": "2026-12-28T05:19:20.147950Z",
+      "earliest_at": "2026-12-28T08:18:07.046481Z",
+      "latest_at": "2026-12-28T08:18:07.046481Z",
       "primary_item": {
-        "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
-        "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
-        "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
+        "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+        "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
         "title_en": null,
-        "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43131",
+        "url": "https://www.aibase.com/news/43136",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -874,7 +788,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
+      }
+    },
+    {
+      "story_id": "story_ef27c8b25e0d",
+      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+      "url": "https://www.aibase.com/news/43135",
+      "primary_url": "https://www.aibase.com/news/43135",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_en": null,
+          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43135",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:18:07.046481Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_en": null,
+          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43135",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:18:07.046481Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9576,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:18:07.046481Z",
+      "latest_at": "2026-12-28T08:18:07.046481Z",
+      "primary_item": {
+        "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+        "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "title_en": null,
+        "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43135",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -992,15 +992,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5673,
-      "importance": 0.5673,
-      "importance_score": 0.5673,
+      "score": 0.5598,
+      "importance": 0.5598,
+      "importance_score": 0.5598,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9803,
+        "recency": 0.9387,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1025,7 +1025,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -1143,15 +1143,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5586,
-      "importance": 0.5586,
-      "importance_score": 0.5586,
+      "score": 0.5515,
+      "importance": 0.5515,
+      "importance_score": 0.5515,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9325,
+        "recency": 0.8929,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1176,7 +1176,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -1294,15 +1294,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.558,
-      "importance": 0.558,
-      "importance_score": 0.558,
+      "score": 0.5509,
+      "importance": 0.5509,
+      "importance_score": 0.5509,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9289,
+        "recency": 0.8896,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1327,7 +1327,93 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
+      }
+    },
+    {
+      "story_id": "story_c2048b7b5725",
+      "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+      "url": "https://www.aibase.com/news/43137",
+      "primary_url": "https://www.aibase.com/news/43137",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ca03e5249020a14a30f9395f984789867f428543",
+          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_en": null,
+          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43137",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:18:07.046481Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ca03e5249020a14a30f9395f984789867f428543",
+          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_en": null,
+          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43137",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:18:07.046481Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9576,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:18:07.046481Z",
+      "latest_at": "2026-12-28T08:18:07.046481Z",
+      "primary_item": {
+        "id": "ca03e5249020a14a30f9395f984789867f428543",
+        "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "title_en": null,
+        "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43137",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -1445,15 +1531,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5536,
-      "importance": 0.5536,
-      "importance_score": 0.5536,
+      "score": 0.5467,
+      "importance": 0.5467,
+      "importance_score": 0.5467,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9042,
+        "recency": 0.8659,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1478,93 +1564,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
-      }
-    },
-    {
-      "story_id": "story_8de7665f2990",
-      "title": "我国人工智能法草案今日提请审议",
-      "url": "https://www.aibase.com/news/43132",
-      "primary_url": "https://www.aibase.com/news/43132",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-          "title": "我国人工智能法草案今日提请审议",
-          "title_zh": "我国人工智能法草案今日提请审议",
-          "title_en": null,
-          "title_original": "我国人工智能法草案今日提请审议",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43132",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T05:19:20.147950Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-          "title": "我国人工智能法草案今日提请审议",
-          "title_zh": "我国人工智能法草案今日提请审议",
-          "title_en": null,
-          "title_original": "我国人工智能法草案今日提请审议",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43132",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-28T05:19:20.147950Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9579,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T05:19:20.147950Z",
-      "latest_at": "2026-12-28T05:19:20.147950Z",
-      "primary_item": {
-        "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
-        "title": "我国人工智能法草案今日提请审议",
-        "title_zh": "我国人工智能法草案今日提请审议",
-        "title_en": null,
-        "title_original": "我国人工智能法草案今日提请审议",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43132",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -1649,15 +1649,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5471,
-      "importance": 0.5471,
-      "importance_score": 0.5471,
+      "score": 0.5415,
+      "importance": 0.5415,
+      "importance_score": 0.5415,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7385,
+        "recency": 0.7072,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1682,7 +1682,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -1800,15 +1800,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5468,
-      "importance": 0.5468,
-      "importance_score": 0.5468,
+      "score": 0.5402,
+      "importance": 0.5402,
+      "importance_score": 0.5402,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8667,
+        "recency": 0.83,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1833,125 +1833,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
-      }
-    },
-    {
-      "story_id": "story_5357fade803e",
-      "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
-      "primary_url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
-          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
-          "title_zh": "人类建造塔的时间到了",
-          "title_en": "Time for Anthropic to Build the Tower",
-          "title_original": "Time for Anthropic to Build the Tower",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-28T03:57:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e26645efe882658757768cee90a764bb37385e99",
-          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
-          "title_zh": "人类建造塔的时间到了",
-          "title_en": "Time for Anthropic to Build the Tower",
-          "title_original": "Time for Anthropic to Build the Tower",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51081568",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T03:57:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
-          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
-          "title_zh": "人类建造塔的时间到了",
-          "title_en": "Time for Anthropic to Build the Tower",
-          "title_original": "Time for Anthropic to Build the Tower",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-28T03:57:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "e26645efe882658757768cee90a764bb37385e99",
-          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
-          "title_zh": "人类建造塔的时间到了",
-          "title_en": "Time for Anthropic to Build the Tower",
-          "title_original": "Time for Anthropic to Build the Tower",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51081568",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T03:57:44Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5349,
-      "importance": 0.5349,
-      "importance_score": 0.5349,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9393,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T03:57:44Z",
-      "latest_at": "2026-12-28T03:57:44Z",
-      "primary_item": {
-        "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
-        "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
-        "title_zh": "人类建造塔的时间到了",
-        "title_en": "Time for Anthropic to Build the Tower",
-        "title_original": "Time for Anthropic to Build the Tower",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -2069,15 +1951,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5342,
-      "importance": 0.5342,
-      "importance_score": 0.5342,
+      "score": 0.5281,
+      "importance": 0.5281,
+      "importance_score": 0.5281,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7964,
+        "recency": 0.7626,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2102,7 +1984,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
+      }
+    },
+    {
+      "story_id": "story_5357fade803e",
+      "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+      "primary_url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
+          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
+          "title_zh": "人类建造塔的时间到了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e26645efe882658757768cee90a764bb37385e99",
+          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
+          "title_zh": "人类建造塔的时间到了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51081568",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
+          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
+          "title_zh": "人类建造塔的时间到了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e26645efe882658757768cee90a764bb37385e99",
+          "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
+          "title_zh": "人类建造塔的时间到了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51081568",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5277,
+      "importance": 0.5277,
+      "importance_score": 0.5277,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8994,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T03:57:44Z",
+      "latest_at": "2026-12-28T03:57:44Z",
+      "primary_item": {
+        "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
+        "title": "人类建造塔的时间到了 / Time for Anthropic to Build the Tower",
+        "title_zh": "人类建造塔的时间到了",
+        "title_en": "Time for Anthropic to Build the Tower",
+        "title_original": "Time for Anthropic to Build the Tower",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -2187,15 +2187,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.533,
-      "importance": 0.533,
-      "importance_score": 0.533,
+      "score": 0.5259,
+      "importance": 0.5259,
+      "importance_score": 0.5259,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9289,
+        "recency": 0.8896,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2220,7 +2220,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     },
     {
@@ -2305,15 +2305,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5292,
-      "importance": 0.5292,
-      "importance_score": 0.5292,
+      "score": 0.5223,
+      "importance": 0.5223,
+      "importance_score": 0.5223,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9077,
+        "recency": 0.8692,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2338,7 +2338,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-28T08:21:55.730217Z"
+        "scored_at": "2026-12-28T11:21:57.006819Z"
       }
     }
   ]

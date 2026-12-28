@@ -1,36 +1,8 @@
 {
-  "generated_at": "2026-12-28T08:21:51.564714Z",
+  "generated_at": "2026-12-28T11:21:50.581511Z",
   "date": "2026-12-28",
   "total_items": 4,
   "items": [
-    {
-      "id": "project_9490666391e9",
-      "project_name": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "site_id": "github_trending",
-      "site_name": "GitHub Trending",
-      "recommend_reason_zh": "看看这个开源项目的「📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达」能力，判断能否用到你手头的任务中。",
-      "recommend_reason_en": null,
-      "published_at": null,
-      "updated_at": null,
-      "recency_basis": null,
-      "observed_at": "2026-12-28T08:18:07.046481Z"
-    },
-    {
-      "id": "project_799d7395d3f7",
-      "project_name": "Claude Saved Logins",
-      "url": "https://www.producthunt.com/products/claude",
-      "summary": "Let Claude sign in to websites and keep working for you",
-      "site_id": "producthunt",
-      "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Let Claude sign in to websites and keep working for you」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Let Claude sign in to websites and keep working for you\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-27T19:10:47Z",
-      "updated_at": "2026-12-28T08:10:31Z",
-      "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T08:21:42.423040Z"
-    },
     {
       "id": "project_89c956ab1bb3",
       "project_name": "0x0funky/agent-sprite-forge",
@@ -43,21 +15,49 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-28T08:18:07.046481Z"
+      "observed_at": "2026-12-28T11:18:04.532870Z"
     },
     {
-      "id": "project_ea17f8447dd4",
-      "project_name": "visiongrep",
-      "url": "https://www.producthunt.com/products/visiongrep",
-      "summary": "grep for images, built for AI agents",
+      "id": "project_799d7395d3f7",
+      "project_name": "Claude Saved Logins",
+      "url": "https://www.producthunt.com/products/claude",
+      "summary": "Let Claude sign in to websites and keep working for you",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「grep for images, built for AI agents」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"grep for images, built for AI agents\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-27T12:51:26Z",
-      "updated_at": "2026-12-28T08:20:38Z",
+      "recommend_reason_zh": "体验它主打的「Let Claude sign in to websites and keep working for you」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Let Claude sign in to websites and keep working for you\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-27T19:10:47Z",
+      "updated_at": "2026-12-28T11:10:09Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-28T08:21:42.423040Z"
+      "observed_at": "2026-12-28T11:21:39.935546Z"
+    },
+    {
+      "id": "project_9490666391e9",
+      "project_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "site_id": "github_trending",
+      "site_name": "GitHub Trending",
+      "recommend_reason_zh": "看看这个开源项目的「📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达」能力，判断能否用到你手头的任务中。",
+      "recommend_reason_en": null,
+      "published_at": null,
+      "updated_at": null,
+      "recency_basis": null,
+      "observed_at": "2026-12-28T11:18:04.532870Z"
+    },
+    {
+      "id": "project_fee4945e384c",
+      "project_name": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "summary": "From neural nets to production AI in 542 free lessons",
+      "site_id": "producthunt",
+      "site_name": "Product Hunt",
+      "recommend_reason_zh": "体验它主打的「From neural nets to production AI in 542 free lessons」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"From neural nets to production AI in 542 free lessons\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-18T12:41:32Z",
+      "updated_at": "2026-12-28T11:13:45Z",
+      "recency_basis": "updated_at",
+      "observed_at": "2026-12-28T11:21:39.935546Z"
     }
   ],
   "sources": [
@@ -65,16 +65,16 @@
       "site_id": "github_trending",
       "site_name": "GitHub Trending",
       "ok": true,
-      "item_count": 13,
-      "duration_ms": 1162,
+      "item_count": 10,
+      "duration_ms": 168,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 46,
-      "duration_ms": 246,
+      "item_count": 45,
+      "duration_ms": 99,
       "error": null
     }
   ]
