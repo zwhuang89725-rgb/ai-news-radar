@@ -1,116 +1,29 @@
 {
-  "generated_at": "2026-12-29T14:18:46.156928Z",
+  "generated_at": "2026-12-29T17:19:19.766171Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_2c9b36075391",
-      "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "primary_url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "1886ec22e3e594e3636ac4f7e66dc527464760cb",
-          "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
-          "title_zh": "通过搜索坚持 2027 年决心的 6 种方法",
-          "title_en": "6 ways to stick to your 2027 resolutions with Search",
-          "title_original": "6 ways to stick to your 2027 resolutions with Search",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-28T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "1886ec22e3e594e3636ac4f7e66dc527464760cb",
-          "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
-          "title_zh": "通过搜索坚持 2027 年决心的 6 种方法",
-          "title_en": "6 ways to stick to your 2027 resolutions with Search",
-          "title_original": "6 ways to stick to your 2027 resolutions with Search",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-28T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7944,
-      "importance": 0.7944,
-      "importance_score": 0.7944,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7245,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-28T16:00:00Z",
-      "latest_at": "2026-12-28T16:00:00Z",
-      "primary_item": {
-        "id": "1886ec22e3e594e3636ac4f7e66dc527464760cb",
-        "title": "通过搜索坚持 2027 年决心的 6 种方法 / 6 ways to stick to your 2027 resolutions with Search",
-        "title_zh": "通过搜索坚持 2027 年决心的 6 种方法",
-        "title_en": "6 ways to stick to your 2027 resolutions with Search",
-        "title_original": "6 ways to stick to your 2027 resolutions with Search",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
-      }
-    },
-    {
-      "story_id": "story_2b68f11ce7fc",
-      "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-      "primary_url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "story_id": "story_50f5383f1562",
+      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "primary_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
-          "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-          "title_zh": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈",
-          "title_en": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-          "title_original": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-28T16:00:00Z",
+          "published_at": "2026-12-29T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -121,33 +34,33 @@
       ],
       "items": [
         {
-          "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
-          "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-          "title_zh": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈",
-          "title_en": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-          "title_original": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
+          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-28T16:00:00Z",
+          "published_at": "2026-12-29T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7944,
-      "importance": 0.7944,
-      "importance_score": 0.7944,
+      "score": 0.8406,
+      "importance": 0.8406,
+      "importance_score": 0.8406,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7245,
+        "recency": 0.9811,
         "story_heat": 0.0
       },
       "category": "official",
@@ -156,17 +69,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-28T16:00:00Z",
-      "latest_at": "2026-12-28T16:00:00Z",
+      "earliest_at": "2026-12-29T16:00:00Z",
+      "latest_at": "2026-12-29T16:00:00Z",
       "primary_item": {
-        "id": "8a133c01ac3255ae06ab294974b0580d0d51ce12",
-        "title": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈 / Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "title_zh": "重新架构 GitHub 的 DNS：构建更简单、更具弹性的堆栈",
-        "title_en": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "title_original": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
+        "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
+        "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
       },
@@ -174,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -226,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -260,7 +173,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -312,15 +225,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -346,7 +259,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -398,15 +311,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -432,7 +345,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -484,15 +397,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.917,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -518,7 +431,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -636,15 +549,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6575,
-      "importance": 0.6575,
-      "importance_score": 0.6575,
+      "score": 0.6502,
+      "importance": 0.6502,
+      "importance_score": 0.6502,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5328,
         "source_tier": 0.58,
         "ai_relevance": 0.74,
-        "recency": 0.9559,
+        "recency": 0.9153,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -669,7 +582,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -721,21 +634,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9169,
+        "recency": 0.8779,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
@@ -755,7 +667,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -807,21 +719,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9169,
+        "recency": 0.8779,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
@@ -841,7 +752,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1024,15 +935,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5995,
-      "importance": 0.5995,
-      "importance_score": 0.5995,
+      "score": 0.5928,
+      "importance": 0.5928,
+      "importance_score": 0.5928,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8817,
+        "recency": 0.8442,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1057,7 +968,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1240,15 +1151,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5816,
-      "importance": 0.5816,
-      "importance_score": 0.5816,
+      "score": 0.5757,
+      "importance": 0.5757,
+      "importance_score": 0.5757,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7825,
+        "recency": 0.7492,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1273,7 +1184,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
+      }
+    },
+    {
+      "story_id": "story_54c61851b06c",
+      "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "primary_url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
+          "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "title_en": null,
+          "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T15:59:51.365000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5e45894ebcd0f2b11b5895dcda8b07e98b0fc004",
+          "title": "我开始觉得，和 Claude 交谈时需要有律师在场 / I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T14:26:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3649120992f0352a93f65192f9bdd16a252fd767",
+          "title": "我开始觉得和Claude谈话时需要有律师在场 / I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_zh": "我开始觉得和Claude谈话时需要有律师在场",
+          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51104148",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T14:26:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
+          "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "title_en": null,
+          "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T15:59:51.365000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5e45894ebcd0f2b11b5895dcda8b07e98b0fc004",
+          "title": "我开始觉得，和 Claude 交谈时需要有律师在场 / I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
+          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T14:26:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3649120992f0352a93f65192f9bdd16a252fd767",
+          "title": "我开始觉得和Claude谈话时需要有律师在场 / I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_zh": "我开始觉得和Claude谈话时需要有律师在场",
+          "title_en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "title_original": "I'm starting to feel like I need a lawyer present when talking to Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51104148",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T14:26:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5674,
+      "importance": 0.5674,
+      "importance_score": 0.5674,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9811,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T14:26:54Z",
+      "latest_at": "2026-12-29T15:59:51.365000Z",
+      "primary_item": {
+        "id": "627c09f264eb3e5fbbc03fe534d87fb17165fd4e",
+        "title": "我开始觉得，和 Claude 交谈时需要有律师在场",
+        "title_zh": "我开始觉得，和 Claude 交谈时需要有律师在场",
+        "title_en": null,
+        "title_original": "我开始觉得，和 Claude 交谈时需要有律师在场",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1325,21 +1387,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9169,
+        "recency": 0.8779,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
@@ -1359,7 +1420,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1388,8 +1449,8 @@
         },
         {
           "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "Claude Saved Logins",
-          "title_zh": null,
+          "title": "Claude保存的登录信息 / Claude Saved Logins",
+          "title_zh": "Claude保存的登录信息",
           "title_en": "Claude Saved Logins",
           "title_original": "Claude Saved Logins",
           "summary": null,
@@ -1427,8 +1488,8 @@
         },
         {
           "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "Claude Saved Logins",
-          "title_zh": null,
+          "title": "Claude保存的登录信息 / Claude Saved Logins",
+          "title_zh": "Claude保存的登录信息",
           "title_en": "Claude Saved Logins",
           "title_original": "Claude Saved Logins",
           "summary": null,
@@ -1444,15 +1505,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5722,
-      "importance": 0.5722,
-      "importance_score": 0.5722,
+      "score": 0.5654,
+      "importance": 0.5654,
+      "importance_score": 0.5654,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8775,
+        "recency": 0.8402,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1477,7 +1538,158 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
+      }
+    },
+    {
+      "story_id": "story_9031ea6de3ff",
+      "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "source": "blog.google",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
+          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "title_en": null,
+          "title_original": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "blog.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T14:55:56.744000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "bddc86d7372f50a95722efbf449b09d7e36d8a49",
+          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T14:16:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "21c9ada749c0c1bda0dd116baa88bfe94f3a8f70",
+          "title": "谷歌称攻击者复制了 Gemini 4 氢和碳代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_zh": "谷歌称攻击者复制了 Gemini 4 氢和碳代码",
+          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51104011",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T14:16:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "blog.google",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
+          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "title_en": null,
+          "title_original": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "blog.google",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T14:55:56.744000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "bddc86d7372f50a95722efbf449b09d7e36d8a49",
+          "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T14:16:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "21c9ada749c0c1bda0dd116baa88bfe94f3a8f70",
+          "title": "谷歌称攻击者复制了 Gemini 4 氢和碳代码 / Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_zh": "谷歌称攻击者复制了 Gemini 4 氢和碳代码",
+          "title_en": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "title_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51104011",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T14:16:35Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5647,
+      "importance": 0.5647,
+      "importance_score": 0.5647,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9661,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T14:16:35Z",
+      "latest_at": "2026-12-29T14:55:56.744000Z",
+      "primary_item": {
+        "id": "e41c63e8d9d451e883d2d3cc2fa6efcfb25b8a4a",
+        "title": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+        "title_zh": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+        "title_en": null,
+        "title_original": "Google称攻击者复制了Gemini 4 Hydrogen和Carbon代码",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+        "source": "blog.google",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1522,8 +1734,8 @@
         },
         {
           "id": "f987e146482c56f012b705ed3f5634b29b43cbc8",
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "title_zh": null,
+          "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "title_zh": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
           "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "title_original": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "summary": null,
@@ -1578,8 +1790,8 @@
         },
         {
           "id": "f987e146482c56f012b705ed3f5634b29b43cbc8",
-          "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-          "title_zh": null,
+          "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出 / Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+          "title_zh": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
           "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "title_original": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
           "summary": null,
@@ -1595,15 +1807,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5669,
-      "importance": 0.5669,
-      "importance_score": 0.5669,
+      "score": 0.5594,
+      "importance": 0.5594,
+      "importance_score": 0.5594,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9783,
+        "recency": 0.9367,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1628,7 +1840,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1746,15 +1958,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5552,
-      "importance": 0.5552,
-      "importance_score": 0.5552,
+      "score": 0.5482,
+      "importance": 0.5482,
+      "importance_score": 0.5482,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9131,
+        "recency": 0.8743,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1779,7 +1991,243 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
+      }
+    },
+    {
+      "story_id": "story_88499bb09ff6",
+      "title": "Anthropic 已经迷失方向",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "primary_url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "source": "garymarcus.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+          "title": "Anthropic 已经迷失方向",
+          "title_zh": "Anthropic 已经迷失方向",
+          "title_en": null,
+          "title_original": "Anthropic 已经迷失方向",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "garymarcus.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T16:32:07.352000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a8ae5b3d7e80c00864f40c9f7a9b01469dee39f6",
+          "title": "Anthropic 已经迷失方向 / Anthropic has lost the plot",
+          "title_zh": "Anthropic 已经迷失方向",
+          "title_en": "Anthropic has lost the plot",
+          "title_original": "Anthropic has lost the plot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T10:49:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "garymarcus.substack.com"
+      ],
+      "items": [
+        {
+          "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+          "title": "Anthropic 已经迷失方向",
+          "title_zh": "Anthropic 已经迷失方向",
+          "title_en": null,
+          "title_original": "Anthropic 已经迷失方向",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "garymarcus.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-29T16:32:07.352000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "a8ae5b3d7e80c00864f40c9f7a9b01469dee39f6",
+          "title": "Anthropic 已经迷失方向 / Anthropic has lost the plot",
+          "title_zh": "Anthropic 已经迷失方向",
+          "title_en": "Anthropic has lost the plot",
+          "title_original": "Anthropic has lost the plot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T10:49:54Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5438,
+      "importance": 0.5438,
+      "importance_score": 0.5438,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9887,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T10:49:54Z",
+      "latest_at": "2026-12-29T16:32:07.352000Z",
+      "primary_item": {
+        "id": "752a50b2ef5396f2cac817f0dc9fa2415a578490",
+        "title": "Anthropic 已经迷失方向",
+        "title_zh": "Anthropic 已经迷失方向",
+        "title_en": null,
+        "title_original": "Anthropic 已经迷失方向",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "source": "garymarcus.substack.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T17:23:04.028574Z"
+      }
+    },
+    {
+      "story_id": "story_91552e05c06e",
+      "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "primary_url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
+          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T15:18:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
+          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51104907",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T15:18:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
+          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-29T15:18:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "76785e23a2b843c116ca4e9ff1c1267324be9a38",
+          "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+          "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51104907",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T15:18:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5407,
+      "importance": 0.5407,
+      "importance_score": 0.5407,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9714,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T15:18:47Z",
+      "latest_at": "2026-12-29T15:18:47Z",
+      "primary_item": {
+        "id": "abb81e86a3ca77981aacce7c1b76eb16bde051ab",
+        "title": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+        "title_zh": "什么是“闪耀巅峰”？Claude体内有更多指纹的证据",
+        "title_en": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+        "title_original": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1807,7 +2255,7 @@
           "recency_basis": null
         },
         {
-          "id": "141a304bf808de1de59078ab1cd1d819033d670f",
+          "id": "47cd00ecc696cedda7d637ac3d72cd9327f95be1",
           "title": "移除 Claude 的欺诈防范测试 / Removing a fraud prevention test from Claude",
           "title_zh": "移除 Claude 的欺诈防范测试",
           "title_en": "Removing a fraud prevention test from Claude",
@@ -1815,9 +2263,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-29T01:18:53Z",
           "updated_at": null,
           "recency_basis": null
@@ -1841,7 +2289,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "support.claude.com"
       ],
@@ -1863,7 +2311,7 @@
           "recency_basis": null
         },
         {
-          "id": "141a304bf808de1de59078ab1cd1d819033d670f",
+          "id": "47cd00ecc696cedda7d637ac3d72cd9327f95be1",
           "title": "移除 Claude 的欺诈防范测试 / Removing a fraud prevention test from Claude",
           "title_zh": "移除 Claude 的欺诈防范测试",
           "title_en": "Removing a fraud prevention test from Claude",
@@ -1871,9 +2319,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-29T01:18:53Z",
           "updated_at": null,
           "recency_basis": null
@@ -1897,15 +2345,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5441,
-      "importance": 0.5441,
-      "importance_score": 0.5441,
+      "score": 0.5376,
+      "importance": 0.5376,
+      "importance_score": 0.5376,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8517,
+        "recency": 0.8155,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1930,7 +2378,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     },
     {
@@ -1982,21 +2430,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9169,
+        "recency": 0.8779,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
@@ -2016,395 +2463,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
-      }
-    },
-    {
-      "story_id": "story_df13576a9338",
-      "title": "欺诈——Anthropic 耻辱墙",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "primary_url": "https://edison-land.github.io/fraude/?lang=en",
-      "source": "edison-land.github.io",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "483f27ae2b005356586e27f9ee806bf4a071076a",
-          "title": "欺诈——Anthropic 耻辱墙",
-          "title_zh": "欺诈——Anthropic 耻辱墙",
-          "title_en": null,
-          "title_original": "欺诈——Anthropic 耻辱墙",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://edison-land.github.io/fraude/?lang=en",
-          "source": "edison-land.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T23:11:55.502000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "2e9d12d9eff9dd1ff4471e683b6aca0ffc948cf8",
-          "title": "欺诈——Anthropic 耻辱墙 / Fraude – Anthropic Wall of Shame",
-          "title_zh": "欺诈——Anthropic 耻辱墙",
-          "title_en": "Fraude – Anthropic Wall of Shame",
-          "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://edison-land.github.io/fraude/?lang=en",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T20:39:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "222dc5ac02b55353134468b126edcee9342cf162",
-          "title": "欺诈——人为耻辱之墙 / Fraude – Anthropic Wall of Shame",
-          "title_zh": "欺诈——人为耻辱之墙",
-          "title_en": "Fraude – Anthropic Wall of Shame",
-          "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51093899",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T20:39:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "edison-land.github.io",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "483f27ae2b005356586e27f9ee806bf4a071076a",
-          "title": "欺诈——Anthropic 耻辱墙",
-          "title_zh": "欺诈——Anthropic 耻辱墙",
-          "title_en": null,
-          "title_original": "欺诈——Anthropic 耻辱墙",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://edison-land.github.io/fraude/?lang=en",
-          "source": "edison-land.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T23:11:55.502000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "2e9d12d9eff9dd1ff4471e683b6aca0ffc948cf8",
-          "title": "欺诈——Anthropic 耻辱墙 / Fraude – Anthropic Wall of Shame",
-          "title_zh": "欺诈——Anthropic 耻辱墙",
-          "title_en": "Fraude – Anthropic Wall of Shame",
-          "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://edison-land.github.io/fraude/?lang=en",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T20:39:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "222dc5ac02b55353134468b126edcee9342cf162",
-          "title": "欺诈——人为耻辱之墙 / Fraude – Anthropic Wall of Shame",
-          "title_zh": "欺诈——人为耻辱之墙",
-          "title_en": "Fraude – Anthropic Wall of Shame",
-          "title_original": "Fraude – Anthropic Wall of Shame",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51093899",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T20:39:57Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5355,
-      "importance": 0.5355,
-      "importance_score": 0.5355,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8039,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T20:39:57Z",
-      "latest_at": "2026-12-28T23:11:55.502000Z",
-      "primary_item": {
-        "id": "483f27ae2b005356586e27f9ee806bf4a071076a",
-        "title": "欺诈——Anthropic 耻辱墙",
-        "title_zh": "欺诈——Anthropic 耻辱墙",
-        "title_en": null,
-        "title_original": "欺诈——Anthropic 耻辱墙",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://edison-land.github.io/fraude/?lang=en",
-        "source": "edison-land.github.io",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
-      }
-    },
-    {
-      "story_id": "story_2ed574353611",
-      "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "primary_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "source": "www.bleepingcomputer.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "caba77e9692b98e60e378f92e6a78cd4b1c3b55d",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "title_en": null,
-          "title_original": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "www.bleepingcomputer.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T21:19:31.767000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
-          "title_original": "Mistral AI discloses breach, asks users to rotate credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T18:06:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ff41640d0791c27a39ca08d8dfdb806a700587fb",
-          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "title_zh": "Mistral AI 披露违规行为，要求用户轮换凭证",
-          "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
-          "title_original": "Mistral AI discloses breach, asks users to rotate credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51091536",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T18:06:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.bleepingcomputer.com"
-      ],
-      "items": [
-        {
-          "id": "caba77e9692b98e60e378f92e6a78cd4b1c3b55d",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "title_en": null,
-          "title_original": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "www.bleepingcomputer.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-28T21:19:31.767000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "f390c0d3abccd7a132f545db62b6183a04bd5469",
-          "title": "Mistral AI披露数据泄露事件，要求用户更换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-          "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
-          "title_original": "Mistral AI discloses breach, asks users to rotate credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-28T18:06:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "ff41640d0791c27a39ca08d8dfdb806a700587fb",
-          "title": "Mistral AI 披露违规行为，要求用户轮换凭证 / Mistral AI discloses breach, asks users to rotate credentials",
-          "title_zh": "Mistral AI 披露违规行为，要求用户轮换凭证",
-          "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
-          "title_original": "Mistral AI discloses breach, asks users to rotate credentials",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51091536",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T18:06:20Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5316,
-      "importance": 0.5316,
-      "importance_score": 0.5316,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7825,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T18:06:20Z",
-      "latest_at": "2026-12-28T21:19:31.767000Z",
-      "primary_item": {
-        "id": "caba77e9692b98e60e378f92e6a78cd4b1c3b55d",
-        "title": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-        "title_zh": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-        "title_en": null,
-        "title_original": "Mistral AI披露数据泄露事件，要求用户更换凭证",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-        "source": "www.bleepingcomputer.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
-      }
-    },
-    {
-      "story_id": "story_0ba178071aa2",
-      "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-      "url": "https://www.aibase.com/news/43161",
-      "primary_url": "https://www.aibase.com/news/43161",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_en": null,
-          "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43161",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_en": null,
-          "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43161",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9169,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T08:18:05.679339Z",
-      "latest_at": "2026-12-29T08:18:05.679339Z",
-      "primary_item": {
-        "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-        "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "title_en": null,
-        "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43161",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T14:30:04.517893Z"
+        "scored_at": "2026-12-29T17:23:04.028574Z"
       }
     }
   ]
