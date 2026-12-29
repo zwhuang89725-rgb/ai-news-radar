@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:18:05.679339Z",
+  "generated_at": "2026-12-29T11:19:07.714132Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -52,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8062,
-      "importance": 0.8062,
-      "importance_score": 0.8062,
+      "score": 0.8002,
+      "importance": 0.8002,
+      "importance_score": 0.8002,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7903,
+        "recency": 0.7566,
         "story_heat": 0.0
       },
       "category": "official",
@@ -87,7 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8062,
-      "importance": 0.8062,
-      "importance_score": 0.8062,
+      "score": 0.8002,
+      "importance": 0.8002,
+      "importance_score": 0.8002,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7903,
+        "recency": 0.7566,
         "story_heat": 0.0
       },
       "category": "official",
@@ -174,7 +174,351 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
+      }
+    },
+    {
+      "story_id": "story_9ee608a173da",
+      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+      "url": "https://www.aibase.com/news/43170",
+      "primary_url": "https://www.aibase.com/news/43170",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
+          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "title_zh": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "title_en": null,
+          "title_original": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43170",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
+          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "title_zh": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "title_en": null,
+          "title_original": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43170",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T11:19:07.714132Z",
+      "latest_at": "2026-12-29T11:19:07.714132Z",
+      "primary_item": {
+        "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
+        "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+        "title_zh": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+        "title_en": null,
+        "title_original": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43170",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T11:22:56.380640Z"
+      }
+    },
+    {
+      "story_id": "story_273543a73bc3",
+      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+      "url": "https://www.aibase.com/news/43171",
+      "primary_url": "https://www.aibase.com/news/43171",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
+          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "title_zh": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "title_en": null,
+          "title_original": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43171",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
+          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "title_zh": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "title_en": null,
+          "title_original": "DeepSeek又崩了？官方称已定位原因并推进修复",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43171",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T11:19:07.714132Z",
+      "latest_at": "2026-12-29T11:19:07.714132Z",
+      "primary_item": {
+        "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
+        "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+        "title_zh": "DeepSeek又崩了？官方称已定位原因并推进修复",
+        "title_en": null,
+        "title_original": "DeepSeek又崩了？官方称已定位原因并推进修复",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43171",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T11:22:56.380640Z"
+      }
+    },
+    {
+      "story_id": "story_43a4469a4886",
+      "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+      "url": "https://www.aibase.com/news/43169",
+      "primary_url": "https://www.aibase.com/news/43169",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
+          "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "title_zh": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "title_en": null,
+          "title_original": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43169",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
+          "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "title_zh": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "title_en": null,
+          "title_original": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43169",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T11:19:07.714132Z",
+      "latest_at": "2026-12-29T11:19:07.714132Z",
+      "primary_item": {
+        "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
+        "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+        "title_zh": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+        "title_en": null,
+        "title_original": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43169",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T11:22:56.380640Z"
+      }
+    },
+    {
+      "story_id": "story_c972f28d3429",
+      "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+      "url": "https://www.aibase.com/news/43167",
+      "primary_url": "https://www.aibase.com/news/43167",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d09536479b6ef998316badf17b3be1259e618206",
+          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "title_zh": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "title_en": null,
+          "title_original": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43167",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d09536479b6ef998316badf17b3be1259e618206",
+          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "title_zh": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "title_en": null,
+          "title_original": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43167",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-29T11:19:07.714132Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-29T11:19:07.714132Z",
+      "latest_at": "2026-12-29T11:19:07.714132Z",
+      "primary_item": {
+        "id": "d09536479b6ef998316badf17b3be1259e618206",
+        "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+        "title_zh": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+        "title_en": null,
+        "title_original": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43167",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -226,15 +570,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9574,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -260,351 +604,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
-      }
-    },
-    {
-      "story_id": "story_c2f625f0e5e6",
-      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-      "url": "https://www.aibase.com/news/43164",
-      "primary_url": "https://www.aibase.com/news/43164",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "title_zh": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "title_en": null,
-          "title_original": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43164",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "title_zh": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "title_en": null,
-          "title_original": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43164",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T08:18:05.679339Z",
-      "latest_at": "2026-12-29T08:18:05.679339Z",
-      "primary_item": {
-        "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-        "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-        "title_zh": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-        "title_en": null,
-        "title_original": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43164",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
-      }
-    },
-    {
-      "story_id": "story_dfb06946f0ac",
-      "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-      "url": "https://www.aibase.com/news/43158",
-      "primary_url": "https://www.aibase.com/news/43158",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
-          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "title_zh": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "title_en": null,
-          "title_original": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43158",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
-          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "title_zh": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "title_en": null,
-          "title_original": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43158",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T08:18:05.679339Z",
-      "latest_at": "2026-12-29T08:18:05.679339Z",
-      "primary_item": {
-        "id": "c1385663c1f61e03895098cf3622733fb29085ab",
-        "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-        "title_zh": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-        "title_en": null,
-        "title_original": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43158",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
-      }
-    },
-    {
-      "story_id": "story_c689084cada5",
-      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-      "url": "https://www.aibase.com/news/43166",
-      "primary_url": "https://www.aibase.com/news/43166",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "title_zh": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "title_en": null,
-          "title_original": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43166",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "title_zh": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "title_en": null,
-          "title_original": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43166",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T08:18:05.679339Z",
-      "latest_at": "2026-12-29T08:18:05.679339Z",
-      "primary_item": {
-        "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-        "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-        "title_zh": "智元发布超拟人机器人NORA，全身自由度达103个",
-        "title_en": null,
-        "title_original": "智元发布超拟人机器人NORA，全身自由度达103个",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43166",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
-      }
-    },
-    {
-      "story_id": "story_0ba178071aa2",
-      "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-      "url": "https://www.aibase.com/news/43161",
-      "primary_url": "https://www.aibase.com/news/43161",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_en": null,
-          "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43161",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-          "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "title_en": null,
-          "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43161",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T08:18:05.679339Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T08:18:05.679339Z",
-      "latest_at": "2026-12-29T08:18:05.679339Z",
-      "primary_item": {
-        "id": "902baac55e452284b67bfef92ad8d2bf87bb3be9",
-        "title": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "title_zh": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "title_en": null,
-        "title_original": "每卖 10 部就有 9 部带 AI！韩国生成式 AI 手机占比飙至 90%",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43161",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -628,7 +628,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-27T19:10:47Z",
-          "updated_at": "2026-12-29T08:18:03Z",
+          "updated_at": "2026-12-29T11:19:45Z",
           "recency_basis": "updated_at"
         },
         {
@@ -683,7 +683,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-27T19:10:47Z",
-          "updated_at": "2026-12-29T08:18:03Z",
+          "updated_at": "2026-12-29T11:19:45Z",
           "recency_basis": "updated_at"
         },
         {
@@ -737,7 +737,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-28T14:00:02.734000Z",
-      "latest_at": "2026-12-29T08:18:03Z",
+      "latest_at": "2026-12-29T11:19:45Z",
       "primary_item": {
         "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
         "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
@@ -754,26 +754,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
-      "story_id": "story_6d688848d6e1",
-      "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-      "url": "https://www.aibase.com/news/43162",
-      "primary_url": "https://www.aibase.com/news/43162",
+      "story_id": "story_c2f625f0e5e6",
+      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+      "url": "https://www.aibase.com/news/43164",
+      "primary_url": "https://www.aibase.com/news/43164",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-          "title_zh": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
+          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+          "title_zh": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
           "title_en": null,
-          "title_original": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+          "title_original": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43162",
+          "url": "https://www.aibase.com/news/43164",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -788,14 +788,14 @@
       ],
       "items": [
         {
-          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-          "title_zh": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
+          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+          "title_zh": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
           "title_en": null,
-          "title_original": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+          "title_original": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43162",
+          "url": "https://www.aibase.com/news/43164",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -806,15 +806,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9574,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -825,14 +825,14 @@
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
       "primary_item": {
-        "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-        "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-        "title_zh": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+        "id": "e5c80c571973c100a19e4d15e2656ed354258494",
+        "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
+        "title_zh": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
         "title_en": null,
-        "title_original": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+        "title_original": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43162",
+        "url": "https://www.aibase.com/news/43164",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -840,7 +840,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -1023,15 +1023,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.6139,
-      "importance": 0.6139,
-      "importance_score": 0.6139,
+      "score": 0.6065,
+      "importance": 0.6065,
+      "importance_score": 0.6065,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9617,
+        "recency": 0.9207,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1056,7 +1056,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -1239,15 +1239,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5944,
-      "importance": 0.5944,
-      "importance_score": 0.5944,
+      "score": 0.5879,
+      "importance": 0.5879,
+      "importance_score": 0.5879,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8534,
+        "recency": 0.817,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1272,26 +1272,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
-      "story_id": "story_2540e352a585",
-      "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
-      "url": "https://www.aibase.com/news/43160",
-      "primary_url": "https://www.aibase.com/news/43160",
+      "story_id": "story_dfb06946f0ac",
+      "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+      "url": "https://www.aibase.com/news/43158",
+      "primary_url": "https://www.aibase.com/news/43158",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c149c9672bf8c92116494f073aca935fe6ba31dc",
-          "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
-          "title_zh": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
+          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+          "title_zh": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
           "title_en": null,
-          "title_original": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "title_original": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43160",
+          "url": "https://www.aibase.com/news/43158",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1306,14 +1306,14 @@
       ],
       "items": [
         {
-          "id": "c149c9672bf8c92116494f073aca935fe6ba31dc",
-          "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
-          "title_zh": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "id": "c1385663c1f61e03895098cf3622733fb29085ab",
+          "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+          "title_zh": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
           "title_en": null,
-          "title_original": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+          "title_original": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43160",
+          "url": "https://www.aibase.com/news/43158",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1324,15 +1324,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9574,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1343,14 +1343,14 @@
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
       "primary_item": {
-        "id": "c149c9672bf8c92116494f073aca935fe6ba31dc",
-        "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
-        "title_zh": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+        "id": "c1385663c1f61e03895098cf3622733fb29085ab",
+        "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+        "title_zh": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
         "title_en": null,
-        "title_original": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+        "title_original": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43160",
+        "url": "https://www.aibase.com/news/43158",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1358,7 +1358,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
+      }
+    },
+    {
+      "story_id": "story_9029d96b31c4",
+      "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "primary_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
+          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
+          "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "summary": "From neural nets to production AI in 542 free lessons",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-18T12:41:32Z",
+          "updated_at": "2026-12-29T10:48:00Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f6a9e5e9248d875cdd6ca923abe4ba0ebed76437",
+          "title": "从零开始的人工智能工程 / AI Engineering from Scratch",
+          "title_zh": "从零开始的人工智能工程",
+          "title_en": "AI Engineering from Scratch",
+          "title_original": "AI Engineering from Scratch",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T14:00:02.734000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
+          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
+          "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+          "summary": "From neural nets to production AI in 542 free lessons",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-18T12:41:32Z",
+          "updated_at": "2026-12-29T10:48:00Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "f6a9e5e9248d875cdd6ca923abe4ba0ebed76437",
+          "title": "从零开始的人工智能工程 / AI Engineering from Scratch",
+          "title_zh": "从零开始的人工智能工程",
+          "title_en": "AI Engineering from Scratch",
+          "title_original": "AI Engineering from Scratch",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T14:00:02.734000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5929,
+      "importance": 0.5929,
+      "importance_score": 0.5929,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9925,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T14:00:02.734000Z",
+      "latest_at": "2026-12-29T10:48:00Z",
+      "primary_item": {
+        "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
+        "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+        "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
+        "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+        "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+        "summary": "From neural nets to production AI in 542 free lessons",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -1476,15 +1594,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5701,
-      "importance": 0.5701,
-      "importance_score": 0.5701,
+      "score": 0.5624,
+      "importance": 0.5624,
+      "importance_score": 0.5624,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9959,
+        "recency": 0.9535,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1509,125 +1627,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
-      }
-    },
-    {
-      "story_id": "story_9029d96b31c4",
-      "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "primary_url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
-          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
-          "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "summary": "From neural nets to production AI in 542 free lessons",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-29T08:11:24Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f6a9e5e9248d875cdd6ca923abe4ba0ebed76437",
-          "title": "从零开始的人工智能工程 / AI Engineering from Scratch",
-          "title_zh": "从零开始的人工智能工程",
-          "title_en": "AI Engineering from Scratch",
-          "title_original": "AI Engineering from Scratch",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T14:00:02.734000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
-          "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
-          "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-          "summary": "From neural nets to production AI in 542 free lessons",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-18T12:41:32Z",
-          "updated_at": "2026-12-29T08:11:24Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "f6a9e5e9248d875cdd6ca923abe4ba0ebed76437",
-          "title": "从零开始的人工智能工程 / AI Engineering from Scratch",
-          "title_zh": "从零开始的人工智能工程",
-          "title_en": "AI Engineering from Scratch",
-          "title_original": "AI Engineering from Scratch",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-28T14:00:02.734000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5939,
-      "importance": 0.5939,
-      "importance_score": 0.5939,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9984,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-28T14:00:02.734000Z",
-      "latest_at": "2026-12-29T08:11:24Z",
-      "primary_item": {
-        "id": "186dd6e50e5c55895b38d5c4c1a7459baac48ac2",
-        "title": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程 / AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-        "title_zh": "从头开始的 AI 工程 — 从神经网络到生产型 AI，542 门免费课程",
-        "title_en": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-        "title_original": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
-        "summary": "From neural nets to production AI in 542 free lessons",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -1745,15 +1745,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.558,
-      "importance": 0.558,
-      "importance_score": 0.558,
+      "score": 0.5509,
+      "importance": 0.5509,
+      "importance_score": 0.5509,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9289,
+        "recency": 0.8893,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1778,26 +1778,26 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
-      "story_id": "story_2de85a4b6e55",
-      "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
-      "url": "https://www.aibase.com/news/43159",
-      "primary_url": "https://www.aibase.com/news/43159",
+      "story_id": "story_c689084cada5",
+      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+      "url": "https://www.aibase.com/news/43166",
+      "primary_url": "https://www.aibase.com/news/43166",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b90eec55a159523d4c0c10975cd09c7cf7cffe1d",
-          "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
-          "title_zh": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
+          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+          "title_zh": "智元发布超拟人机器人NORA，全身自由度达103个",
           "title_en": null,
-          "title_original": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+          "title_original": "智元发布超拟人机器人NORA，全身自由度达103个",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43159",
+          "url": "https://www.aibase.com/news/43166",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1812,14 +1812,14 @@
       ],
       "items": [
         {
-          "id": "b90eec55a159523d4c0c10975cd09c7cf7cffe1d",
-          "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
-          "title_zh": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
+          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+          "title_zh": "智元发布超拟人机器人NORA，全身自由度达103个",
           "title_en": null,
-          "title_original": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+          "title_original": "智元发布超拟人机器人NORA，全身自由度达103个",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43159",
+          "url": "https://www.aibase.com/news/43166",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
@@ -1830,15 +1830,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7599,
+      "importance": 0.7599,
+      "importance_score": 0.7599,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9574,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1849,14 +1849,14 @@
       "earliest_at": "2026-12-29T08:18:05.679339Z",
       "latest_at": "2026-12-29T08:18:05.679339Z",
       "primary_item": {
-        "id": "b90eec55a159523d4c0c10975cd09c7cf7cffe1d",
-        "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
-        "title_zh": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+        "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
+        "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+        "title_zh": "智元发布超拟人机器人NORA，全身自由度达103个",
         "title_en": null,
-        "title_original": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+        "title_original": "智元发布超拟人机器人NORA，全身自由度达103个",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43159",
+        "url": "https://www.aibase.com/news/43166",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -1864,7 +1864,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -2015,15 +2015,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5553,
-      "importance": 0.5553,
-      "importance_score": 0.5553,
+      "score": 0.5494,
+      "importance": 0.5494,
+      "importance_score": 0.5494,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7752,
+        "recency": 0.7421,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -2048,7 +2048,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -2166,15 +2166,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5486,
-      "importance": 0.5486,
-      "importance_score": 0.5486,
+      "score": 0.5419,
+      "importance": 0.5419,
+      "importance_score": 0.5419,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8768,
+        "recency": 0.8394,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2199,7 +2199,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -2317,15 +2317,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5444,
-      "importance": 0.5444,
-      "importance_score": 0.5444,
+      "score": 0.5379,
+      "importance": 0.5379,
+      "importance_score": 0.5379,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8534,
+        "recency": 0.817,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2350,7 +2350,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     },
     {
@@ -2468,15 +2468,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
+      "score": 0.5296,
+      "importance": 0.5296,
+      "importance_score": 0.5296,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8056,
+        "recency": 0.7713,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2501,7 +2501,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-29T08:22:00.218180Z"
+        "scored_at": "2026-12-29T11:22:56.380640Z"
       }
     }
   ]
