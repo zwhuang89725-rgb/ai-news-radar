@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:19:33.187428Z",
+  "generated_at": "2026-12-30T11:18:07.072580Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -85,15 +85,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8312,
-      "importance": 0.8312,
-      "importance_score": 0.8312,
+      "score": 0.8252,
+      "importance": 0.8252,
+      "importance_score": 0.8252,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.79,
+        "recency": 0.7567,
         "story_heat": 0.25
       },
       "category": "official",
@@ -121,7 +121,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -173,15 +173,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8042,
-      "importance": 0.8042,
-      "importance_score": 0.8042,
+      "score": 0.7983,
+      "importance": 0.7983,
+      "importance_score": 0.7983,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7786,
+        "recency": 0.7459,
         "story_heat": 0.0
       },
       "category": "official",
@@ -208,7 +208,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -260,15 +260,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8042,
-      "importance": 0.8042,
-      "importance_score": 0.8042,
+      "score": 0.7983,
+      "importance": 0.7983,
+      "importance_score": 0.7983,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7786,
+        "recency": 0.7459,
         "story_heat": 0.0
       },
       "category": "official",
@@ -295,7 +295,179 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
+      }
+    },
+    {
+      "story_id": "story_62c9331b86ee",
+      "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+      "url": "https://www.aibase.com/news/43194",
+      "primary_url": "https://www.aibase.com/news/43194",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "title_zh": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "title_en": null,
+          "title_original": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43194",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T11:18:07.072580Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "title_zh": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "title_en": null,
+          "title_original": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43194",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T11:18:07.072580Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T11:18:07.072580Z",
+      "latest_at": "2026-12-30T11:18:07.072580Z",
+      "primary_item": {
+        "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+        "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+        "title_zh": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+        "title_en": null,
+        "title_original": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43194",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T11:22:05.308552Z"
+      }
+    },
+    {
+      "story_id": "story_8a1a0156c2d5",
+      "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+      "url": "https://www.aibase.com/news/43195",
+      "primary_url": "https://www.aibase.com/news/43195",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
+          "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "title_zh": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "title_en": null,
+          "title_original": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43195",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T11:18:07.072580Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
+          "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "title_zh": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "title_en": null,
+          "title_original": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.aibase.com/news/43195",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T11:18:07.072580Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-30T11:18:07.072580Z",
+      "latest_at": "2026-12-30T11:18:07.072580Z",
+      "primary_item": {
+        "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
+        "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+        "title_zh": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+        "title_en": null,
+        "title_original": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.aibase.com/news/43195",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -347,15 +519,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -381,7 +553,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -433,15 +605,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -467,7 +639,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -519,15 +691,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -553,7 +725,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -605,15 +777,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -639,7 +811,361 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
+      }
+    },
+    {
+      "story_id": "story_7074c8777a54",
+      "title": "Cursor/plugins — Cursor插件规范和官方插件 / cursor/plugins — Cursor plugin specification and official plugins",
+      "url": "https://github.com/cursor/plugins",
+      "primary_url": "https://github.com/cursor/plugins",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "b8c8a58ef2446673c58e5fd521a0a43ad2f956ff",
+          "title": "Cursor/plugins — Cursor插件规范和官方插件 / cursor/plugins — Cursor plugin specification and official plugins",
+          "title_zh": "Cursor/plugins — Cursor插件规范和官方插件",
+          "title_en": "cursor/plugins — Cursor plugin specification and official plugins",
+          "title_original": "cursor/plugins — Cursor plugin specification and official plugins",
+          "summary": "Cursor plugin specification and official plugins",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/cursor/plugins",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
+          "title": "光标/插件 / cursor /      plugins",
+          "title_zh": "光标/插件",
+          "title_en": "cursor /      plugins",
+          "title_original": "cursor /      plugins",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/cursor/plugins",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T11:03:51.150000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "b8c8a58ef2446673c58e5fd521a0a43ad2f956ff",
+          "title": "Cursor/plugins — Cursor插件规范和官方插件 / cursor/plugins — Cursor plugin specification and official plugins",
+          "title_zh": "Cursor/plugins — Cursor插件规范和官方插件",
+          "title_en": "cursor/plugins — Cursor plugin specification and official plugins",
+          "title_original": "cursor/plugins — Cursor plugin specification and official plugins",
+          "summary": "Cursor plugin specification and official plugins",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/cursor/plugins",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
+          "title": "光标/插件 / cursor /      plugins",
+          "title_zh": "光标/插件",
+          "title_en": "cursor /      plugins",
+          "title_original": "cursor /      plugins",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/cursor/plugins",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T11:03:51.150000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T11:03:51.150000Z",
+      "latest_at": "2026-12-30T11:18:07.072580Z",
+      "primary_item": {
+        "id": "b8c8a58ef2446673c58e5fd521a0a43ad2f956ff",
+        "title": "Cursor/plugins — Cursor插件规范和官方插件 / cursor/plugins — Cursor plugin specification and official plugins",
+        "title_zh": "Cursor/plugins — Cursor插件规范和官方插件",
+        "title_en": "cursor/plugins — Cursor plugin specification and official plugins",
+        "title_original": "cursor/plugins — Cursor plugin specification and official plugins",
+        "summary": "Cursor plugin specification and official plugins",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/cursor/plugins",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T11:22:05.308552Z"
+      }
+    },
+    {
+      "story_id": "story_727844a378d4",
+      "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
+          "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
+          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "summary": "Let Claude sign in to websites and keep working for you",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-27T19:10:47Z",
+          "updated_at": "2026-12-30T11:07:54Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
+          "title": "Claude保存的登录信息 / Claude Saved Logins",
+          "title_zh": "Claude保存的登录信息",
+          "title_en": "Claude Saved Logins",
+          "title_original": "Claude Saved Logins",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T13:56:21.019000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
+          "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
+          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+          "summary": "Let Claude sign in to websites and keep working for you",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-27T19:10:47Z",
+          "updated_at": "2026-12-30T11:07:54Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
+          "title": "Claude保存的登录信息 / Claude Saved Logins",
+          "title_zh": "Claude保存的登录信息",
+          "title_en": "Claude Saved Logins",
+          "title_original": "Claude Saved Logins",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-29T13:56:21.019000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5938,
+      "importance": 0.5938,
+      "importance_score": 0.5938,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9975,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T13:56:21.019000Z",
+      "latest_at": "2026-12-30T11:07:54Z",
+      "primary_item": {
+        "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
+        "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+        "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
+        "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+        "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
+        "summary": "Let Claude sign in to websites and keep working for you",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T11:22:05.308552Z"
+      }
+    },
+    {
+      "story_id": "story_5be67cd373c7",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "d3c855f23122676fe2b714095d615eb457b38f45",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_zh": null,
+          "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-29T22:44:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
+          "title": "Meta 的人工智能负责人称人类“愚蠢” / Meta's AI chief called humans 'stupid'",
+          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”",
+          "title_en": "Meta's AI chief called humans 'stupid'",
+          "title_original": "Meta's AI chief called humans 'stupid'",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T00:15:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "The Verge"
+      ],
+      "items": [
+        {
+          "id": "d3c855f23122676fe2b714095d615eb457b38f45",
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_zh": null,
+          "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "The Verge",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-29T22:44:41Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
+          "title": "Meta 的人工智能负责人称人类“愚蠢” / Meta's AI chief called humans 'stupid'",
+          "title_zh": "Meta 的人工智能负责人称人类“愚蠢”",
+          "title_en": "Meta's AI chief called humans 'stupid'",
+          "title_original": "Meta's AI chief called humans 'stupid'",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T00:15:49Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5856,
+      "importance": 0.5856,
+      "importance_score": 0.5856,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.4896,
+        "source_tier": 0.58,
+        "ai_relevance": 0.68,
+        "recency": 0.8342,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T22:44:41Z",
+      "latest_at": "2026-12-30T00:15:49Z",
+      "primary_item": {
+        "id": "d3c855f23122676fe2b714095d615eb457b38f45",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "title_zh": null,
+        "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "source": "The Verge",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -691,15 +1217,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -725,565 +1251,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
-      }
-    },
-    {
-      "story_id": "story_c7a32d2b4779",
-      "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "ca15d6c7ca4ac43f49e0dd1cc4bfcda727ddc322",
-          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices",
-          "title_zh": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-          "title_original": "Anthropic removes Claude feature that silently scanned your devices",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-29T11:11:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "337a9c8d55bc30620bbb0ebbaa5921baf479591a",
-          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "title_zh": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "title_en": null,
-          "title_original": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "source": "www.theverge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T13:03:52.546000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b06ce9ceb71098fec0052b14f42deb04b8d7bd5a",
-          "title": "Anthropic 删除了 Claude 静默扫描您设备的功能 / Anthropic removes Claude feature that silently scanned your devices",
-          "title_zh": "Anthropic 删除了 Claude 静默扫描您设备的功能",
-          "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-          "title_original": "Anthropic removes Claude feature that silently scanned your devices",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51101985",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T11:12:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "The Verge",
-        "hackernews",
-        "www.theverge.com"
-      ],
-      "items": [
-        {
-          "id": "ca15d6c7ca4ac43f49e0dd1cc4bfcda727ddc322",
-          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices",
-          "title_zh": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-          "title_original": "Anthropic removes Claude feature that silently scanned your devices",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-29T11:11:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "337a9c8d55bc30620bbb0ebbaa5921baf479591a",
-          "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "title_zh": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "title_en": null,
-          "title_original": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "source": "www.theverge.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T13:03:52.546000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b06ce9ceb71098fec0052b14f42deb04b8d7bd5a",
-          "title": "Anthropic 删除了 Claude 静默扫描您设备的功能 / Anthropic removes Claude feature that silently scanned your devices",
-          "title_zh": "Anthropic 删除了 Claude 静默扫描您设备的功能",
-          "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-          "title_original": "Anthropic removes Claude feature that silently scanned your devices",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51101985",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T11:12:53Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6181,
-      "importance": 0.6181,
-      "importance_score": 0.6181,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5328,
-        "source_tier": 0.58,
-        "ai_relevance": 0.74,
-        "recency": 0.737,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T11:11:29Z",
-      "latest_at": "2026-12-29T13:03:52.546000Z",
-      "primary_item": {
-        "id": "ca15d6c7ca4ac43f49e0dd1cc4bfcda727ddc322",
-        "title": "Anthropic 移除会在后台扫描用户设备的 Claude 功能 / Anthropic removes Claude feature that silently scanned your devices",
-        "title_zh": "Anthropic 移除会在后台扫描用户设备的 Claude 功能",
-        "title_en": "Anthropic removes Claude feature that silently scanned your devices",
-        "title_original": "Anthropic removes Claude feature that silently scanned your devices",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "source": "The Verge",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
-      }
-    },
-    {
-      "story_id": "story_1cf790b197d9",
-      "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-      "url": "https://www.aibase.com/news/43188",
-      "primary_url": "https://www.aibase.com/news/43188",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
-          "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-          "title_zh": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-          "title_en": null,
-          "title_original": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43188",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T08:19:33.187428Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
-          "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-          "title_zh": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-          "title_en": null,
-          "title_original": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43188",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T08:19:33.187428Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-30T08:19:33.187428Z",
-      "latest_at": "2026-12-30T08:19:33.187428Z",
-      "primary_item": {
-        "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
-        "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-        "title_zh": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-        "title_en": null,
-        "title_original": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43188",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
-      }
-    },
-    {
-      "story_id": "story_727844a378d4",
-      "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
-          "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
-          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "summary": "Let Claude sign in to websites and keep working for you",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-27T19:10:47Z",
-          "updated_at": "2026-12-30T08:18:23Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "Claude保存的登录信息 / Claude Saved Logins",
-          "title_zh": "Claude保存的登录信息",
-          "title_en": "Claude Saved Logins",
-          "title_original": "Claude Saved Logins",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T13:56:21.019000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
-          "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
-          "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-          "summary": "Let Claude sign in to websites and keep working for you",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-27T19:10:47Z",
-          "updated_at": "2026-12-30T08:18:23Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "e82e55106956e1e8109b1c813ddaf30fe943f487",
-          "title": "Claude保存的登录信息 / Claude Saved Logins",
-          "title_zh": "Claude保存的登录信息",
-          "title_en": "Claude Saved Logins",
-          "title_original": "Claude Saved Logins",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T13:56:21.019000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5941,
-      "importance": 0.5941,
-      "importance_score": 0.5941,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9997,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T13:56:21.019000Z",
-      "latest_at": "2026-12-30T08:18:23Z",
-      "primary_item": {
-        "id": "4548b1e0fbd139f3bff9bad968786886db54e093",
-        "title": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作 / Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-        "title_zh": "Claude 保存的登录信息 — 让 Claude 登录网站并继续为您工作",
-        "title_en": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-        "title_original": "Claude Saved Logins — Let Claude sign in to websites and keep working for you",
-        "summary": "Let Claude sign in to websites and keep working for you",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/claude",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
-      }
-    },
-    {
-      "story_id": "story_bd42a0e299d7",
-      "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-      "url": "https://www.aibase.com/news/43187",
-      "primary_url": "https://www.aibase.com/news/43187",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
-          "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-          "title_zh": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-          "title_en": null,
-          "title_original": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43187",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T08:19:33.187428Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
-          "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-          "title_zh": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-          "title_en": null,
-          "title_original": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43187",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-30T08:19:33.187428Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-30T08:19:33.187428Z",
-      "latest_at": "2026-12-30T08:19:33.187428Z",
-      "primary_item": {
-        "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
-        "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-        "title_zh": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-        "title_en": null,
-        "title_original": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43187",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
-      }
-    },
-    {
-      "story_id": "story_d5510a2039d6",
-      "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "url": "https://github.com/shinyobjectz/raea",
-      "primary_url": "https://github.com/shinyobjectz/raea",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
-          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "title_zh": null,
-          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/shinyobjectz/raea",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b9c1a7fe16f861f8abf113909957b02f3231889e",
-          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "title_zh": null,
-          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/shinyobjectz/raea",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending"
-      ],
-      "items": [
-        {
-          "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
-          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "title_zh": null,
-          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/shinyobjectz/raea",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "b9c1a7fe16f861f8abf113909957b02f3231889e",
-          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "title_zh": null,
-          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-          "recommend_reason_zh": null,
-          "url": "https://github.com/shinyobjectz/raea",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5865,
-      "importance": 0.5865,
-      "importance_score": 0.5865,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9573,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T11:19:07.714132Z",
-      "latest_at": "2026-12-30T05:18:02.456002Z",
-      "primary_item": {
-        "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
-        "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "title_zh": null,
-        "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-        "recommend_reason_zh": null,
-        "url": "https://github.com/shinyobjectz/raea",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -1401,15 +1369,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5693,
-      "importance": 0.5693,
-      "importance_score": 0.5693,
+      "score": 0.5617,
+      "importance": 0.5617,
+      "importance_score": 0.5617,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9914,
+        "recency": 0.9497,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1434,7 +1402,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -1479,8 +1447,8 @@
         },
         {
           "id": "7fcd1500432bdbff7b0c1d5dbd8e1d5c51e0568a",
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "title_zh": null,
+          "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目 / Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "title_zh": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
           "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "title_original": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "summary": null,
@@ -1535,8 +1503,8 @@
         },
         {
           "id": "7fcd1500432bdbff7b0c1d5dbd8e1d5c51e0568a",
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "title_zh": null,
+          "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目 / Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "title_zh": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
           "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "title_original": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "summary": null,
@@ -1552,15 +1520,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5666,
-      "importance": 0.5666,
-      "importance_score": 0.5666,
+      "score": 0.5592,
+      "importance": 0.5592,
+      "importance_score": 0.5592,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9765,
+        "recency": 0.9354,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1585,7 +1553,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -1736,15 +1704,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5653,
-      "importance": 0.5653,
-      "importance_score": 0.5653,
+      "score": 0.559,
+      "importance": 0.559,
+      "importance_score": 0.559,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8305,
+        "recency": 0.7955,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1769,125 +1737,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
-      }
-    },
-    {
-      "story_id": "story_5be67cd373c7",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "d3c855f23122676fe2b714095d615eb457b38f45",
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "title_zh": null,
-          "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-29T22:44:41Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-          "title": "Meta's AI chief called humans 'stupid'",
-          "title_zh": null,
-          "title_en": "Meta's AI chief called humans 'stupid'",
-          "title_original": "Meta's AI chief called humans 'stupid'",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T00:15:49Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "The Verge"
-      ],
-      "items": [
-        {
-          "id": "d3c855f23122676fe2b714095d615eb457b38f45",
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "title_zh": null,
-          "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "The Verge",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-29T22:44:41Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5935af86025d2c43dcfd97197ed3e82a9b0e29e0",
-          "title": "Meta's AI chief called humans 'stupid'",
-          "title_zh": null,
-          "title_en": "Meta's AI chief called humans 'stupid'",
-          "title_original": "Meta's AI chief called humans 'stupid'",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T00:15:49Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5922,
-      "importance": 0.5922,
-      "importance_score": 0.5922,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.4896,
-        "source_tier": 0.58,
-        "ai_relevance": 0.68,
-        "recency": 0.8708,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T22:44:41Z",
-      "latest_at": "2026-12-30T00:15:49Z",
-      "primary_item": {
-        "id": "d3c855f23122676fe2b714095d615eb457b38f45",
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "title_zh": null,
-        "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "title_original": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "source": "The Verge",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -2005,15 +1855,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5592,
-      "importance": 0.5592,
-      "importance_score": 0.5592,
+      "score": 0.5522,
+      "importance": 0.5522,
+      "importance_score": 0.5522,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9358,
+        "recency": 0.8964,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2038,7 +1888,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
@@ -2156,15 +2006,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5586,
-      "importance": 0.5586,
-      "importance_score": 0.5586,
+      "score": 0.5515,
+      "importance": 0.5515,
+      "importance_score": 0.5515,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9322,
+        "recency": 0.8929,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2189,30 +2039,30 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     },
     {
-      "story_id": "story_efd9fed26d8b",
-      "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-      "url": "https://www.aibase.com/news/43182",
-      "primary_url": "https://www.aibase.com/news/43182",
+      "story_id": "story_1cf790b197d9",
+      "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+      "url": "https://www.aibase.com/news/43188",
+      "primary_url": "https://www.aibase.com/news/43188",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
-          "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-          "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
+          "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+          "title_zh": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
           "title_en": null,
-          "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "title_original": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43182",
+          "url": "https://www.aibase.com/news/43188",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T05:18:02.456002Z",
+          "published_at": "2026-12-30T08:19:33.187428Z",
           "updated_at": null,
           "recency_basis": null
         }
@@ -2223,33 +2073,33 @@
       ],
       "items": [
         {
-          "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
-          "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-          "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
+          "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+          "title_zh": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
           "title_en": null,
-          "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+          "title_original": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/43182",
+          "url": "https://www.aibase.com/news/43188",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-30T05:18:02.456002Z",
+          "published_at": "2026-12-30T08:19:33.187428Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7599,
-      "importance": 0.7599,
-      "importance_score": 0.7599,
+      "score": 0.76,
+      "importance": 0.76,
+      "importance_score": 0.76,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9573,
+        "recency": 0.9579,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -2257,17 +2107,17 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-30T05:18:02.456002Z",
-      "latest_at": "2026-12-30T05:18:02.456002Z",
+      "earliest_at": "2026-12-30T08:19:33.187428Z",
+      "latest_at": "2026-12-30T08:19:33.187428Z",
       "primary_item": {
-        "id": "0d3ed25bb7c2ef5912d0b95c65620a1081990322",
-        "title": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
-        "title_zh": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+        "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
+        "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+        "title_zh": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
         "title_en": null,
-        "title_original": "AI 学会自己“招兵买马”，微软新框架 3 小时跑赢世界冠军",
+        "title_original": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/43182",
+        "url": "https://www.aibase.com/news/43188",
         "source": "AIbase",
         "source_name": "AIbase"
       },
@@ -2275,7 +2125,124 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T08:36:34.012695Z"
+        "scored_at": "2026-12-30T11:22:05.308552Z"
+      }
+    },
+    {
+      "story_id": "story_d5510a2039d6",
+      "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "url": "https://github.com/shinyobjectz/raea",
+      "primary_url": "https://github.com/shinyobjectz/raea",
+      "source": "GitHub Trending",
+      "source_name": "GitHub Trending",
+      "sources": [
+        {
+          "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b9c1a7fe16f861f8abf113909957b02f3231889e",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub Trending"
+      ],
+      "items": [
+        {
+          "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "b9c1a7fe16f861f8abf113909957b02f3231889e",
+          "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_zh": null,
+          "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+          "recommend_reason_zh": null,
+          "url": "https://github.com/shinyobjectz/raea",
+          "source": "GitHub Trending",
+          "source_name": "GitHub Trending",
+          "site_id": "github_trending",
+          "published_at": null,
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5793,
+      "importance": 0.5793,
+      "importance_score": 0.5793,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.917,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T11:19:07.714132Z",
+      "latest_at": "2026-12-30T05:18:02.456002Z",
+      "primary_item": {
+        "id": "794f81ca88b2cb72a4693dfa38fbaf9beb3e8bad",
+        "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "title_zh": null,
+        "title_en": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "title_original": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "recommend_reason_zh": null,
+        "url": "https://github.com/shinyobjectz/raea",
+        "source": "GitHub Trending",
+        "source_name": "GitHub Trending"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T11:22:05.308552Z"
       }
     }
   ]
