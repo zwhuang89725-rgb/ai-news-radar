@@ -1,119 +1,85 @@
 {
-  "generated_at": "2026-12-30T14:18:13.110754Z",
+  "generated_at": "2026-12-30T17:19:05.023986Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_50f5383f1562",
-      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "primary_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "story_id": "story_f534e18353bb",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
+          "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51106096",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T16:35:56Z",
+          "published_at": "2026-12-30T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "GitHub AI & ML",
-        "hackernews"
+        "GitHub AI & ML"
       ],
       "items": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
+          "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "4e1845328c6aa34e0059cde23acbc0cd6dbcf9bb",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-          "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51106096",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T16:35:56Z",
+          "published_at": "2026-12-30T16:00:00Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8194,
-      "importance": 0.8194,
-      "importance_score": 0.8194,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8406,
+      "importance": 0.8406,
+      "importance_score": 0.8406,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7246,
-        "story_heat": 0.25
+        "recency": 0.9811,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T16:00:00Z",
-      "latest_at": "2026-12-29T16:35:56Z",
+      "earliest_at": "2026-12-30T16:00:00Z",
+      "latest_at": "2026-12-30T16:00:00Z",
       "primary_item": {
-        "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-        "title": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "title_zh": "Niels Provos 谈 bcrypt、蜜罐、AI 代理，以及想象事情如何出错",
-        "title_en": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "title_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+        "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
+        "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
       },
@@ -121,181 +87,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
-      }
-    },
-    {
-      "story_id": "story_bb28ca6ef473",
-      "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-          "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-          "title_zh": "2026 年我们发布的 60 项重大公告",
-          "title_en": "60 of our biggest announcements in 2026",
-          "title_original": "60 of our biggest announcements in 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-          "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-          "title_zh": "2026 年我们发布的 60 项重大公告",
-          "title_en": "60 of our biggest announcements in 2026",
-          "title_original": "60 of our biggest announcements in 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7143,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T15:00:00Z",
-      "latest_at": "2026-12-29T15:00:00Z",
-      "primary_item": {
-        "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-        "title": "2026 年我们发布的 60 项重大公告 / 60 of our biggest announcements in 2026",
-        "title_zh": "2026 年我们发布的 60 项重大公告",
-        "title_en": "60 of our biggest announcements in 2026",
-        "title_original": "60 of our biggest announcements in 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
-      }
-    },
-    {
-      "story_id": "story_6160ee37d4d1",
-      "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-          "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-          "title_zh": "我们于 2026 年 12 月公布的最新 AI 新闻",
-          "title_en": "The latest AI news we announced in December 2026",
-          "title_original": "The latest AI news we announced in December 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-          "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-          "title_zh": "我们于 2026 年 12 月公布的最新 AI 新闻",
-          "title_en": "The latest AI news we announced in December 2026",
-          "title_original": "The latest AI news we announced in December 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7143,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T15:00:00Z",
-      "latest_at": "2026-12-29T15:00:00Z",
-      "primary_item": {
-        "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-        "title": "我们于 2026 年 12 月公布的最新 AI 新闻 / The latest AI news we announced in December 2026",
-        "title_zh": "我们于 2026 年 12 月公布的最新 AI 新闻",
-        "title_en": "The latest AI news we announced in December 2026",
-        "title_original": "The latest AI news we announced in December 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -347,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7526,
+      "importance": 0.7526,
+      "importance_score": 0.7526,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.9168,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -381,7 +173,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -433,15 +225,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7526,
+      "importance": 0.7526,
+      "importance_score": 0.7526,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9576,
+        "recency": 0.9168,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -467,7 +259,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -519,21 +311,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:19:33.187428Z",
       "latest_at": "2026-12-30T08:19:33.187428Z",
@@ -553,7 +344,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -605,21 +396,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:19:33.187428Z",
       "latest_at": "2026-12-30T08:19:33.187428Z",
@@ -639,7 +429,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -691,21 +481,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:19:33.187428Z",
       "latest_at": "2026-12-30T08:19:33.187428Z",
@@ -725,7 +514,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -777,21 +566,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:19:33.187428Z",
       "latest_at": "2026-12-30T08:19:33.187428Z",
@@ -811,7 +599,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -835,7 +623,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-29T07:13:40Z",
-          "updated_at": "2026-12-30T14:13:54Z",
+          "updated_at": "2026-12-30T17:19:43Z",
           "recency_basis": "updated_at"
         },
         {
@@ -874,7 +662,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-29T07:13:40Z",
-          "updated_at": "2026-12-30T14:13:54Z",
+          "updated_at": "2026-12-30T17:19:43Z",
           "recency_basis": "updated_at"
         },
         {
@@ -896,15 +684,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.594,
-      "importance": 0.594,
-      "importance_score": 0.594,
+      "score": 0.5942,
+      "importance": 0.5942,
+      "importance_score": 0.5942,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.999,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -912,7 +700,7 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-30T13:52:45.629000Z",
-      "latest_at": "2026-12-30T14:13:54Z",
+      "latest_at": "2026-12-30T17:19:43Z",
       "primary_item": {
         "id": "a357422e3646df3af590525249b03eb76f140a63",
         "title": "GitHub Copilot Automations for JetBrains — 在 JetBrains IDE 中安排重复的 AI 编码任务 / GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
@@ -929,7 +717,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1014,15 +802,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5866,
-      "importance": 0.5866,
-      "importance_score": 0.5866,
+      "score": 0.5792,
+      "importance": 0.5792,
+      "importance_score": 0.5792,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9576,
+        "recency": 0.9168,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1047,7 +835,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1132,15 +920,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5793,
-      "importance": 0.5793,
-      "importance_score": 0.5793,
+      "score": 0.5731,
+      "importance": 0.5731,
+      "importance_score": 0.5731,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.4896,
         "source_tier": 0.58,
         "ai_relevance": 0.68,
-        "recency": 0.7988,
+        "recency": 0.7647,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1165,7 +953,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1217,21 +1005,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:19:33.187428Z",
       "latest_at": "2026-12-30T08:19:33.187428Z",
@@ -1251,7 +1038,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
+      }
+    },
+    {
+      "story_id": "story_9db26c731de6",
+      "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "primary_url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "Product Hunt",
+      "source_name": "Product Hunt",
+      "sources": [
+        {
+          "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
+          "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
+          "title_zh": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备",
+          "title_en": "AI USB Hub — Let your AI agent reboot one USB device at a time",
+          "title_original": "AI USB Hub — Let your AI agent reboot one USB device at a time",
+          "summary": "Let your AI agent reboot one USB device at a time",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-30T05:44:16Z",
+          "updated_at": "2026-12-30T16:51:33Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "046fc5fc98622b4e39f69e78a6de67f8c78b691f",
+          "title": "人工智能USB集线器 / AI USB Hub",
+          "title_zh": "人工智能USB集线器",
+          "title_en": "AI USB Hub",
+          "title_original": "AI USB Hub",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T13:52:45.629000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
+          "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
+          "title_zh": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备",
+          "title_en": "AI USB Hub — Let your AI agent reboot one USB device at a time",
+          "title_original": "AI USB Hub — Let your AI agent reboot one USB device at a time",
+          "summary": "Let your AI agent reboot one USB device at a time",
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "source": "Product Hunt",
+          "source_name": "Product Hunt",
+          "site_id": "producthunt",
+          "published_at": "2026-12-30T05:44:16Z",
+          "updated_at": "2026-12-30T16:51:33Z",
+          "recency_basis": "updated_at"
+        },
+        {
+          "id": "046fc5fc98622b4e39f69e78a6de67f8c78b691f",
+          "title": "人工智能USB集线器 / AI USB Hub",
+          "title_zh": "人工智能USB集线器",
+          "title_en": "AI USB Hub",
+          "title_original": "AI USB Hub",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.producthunt.com/products/ai-usb-hub",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T13:52:45.629000Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.593,
+      "importance": 0.593,
+      "importance_score": 0.593,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 0.9934,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T13:52:45.629000Z",
+      "latest_at": "2026-12-30T16:51:33Z",
+      "primary_item": {
+        "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
+        "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
+        "title_zh": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备",
+        "title_en": "AI USB Hub — Let your AI agent reboot one USB device at a time",
+        "title_original": "AI USB Hub — Let your AI agent reboot one USB device at a time",
+        "summary": "Let your AI agent reboot one USB device at a time",
+        "recommend_reason_zh": null,
+        "url": "https://www.producthunt.com/products/ai-usb-hub",
+        "source": "Product Hunt",
+        "source_name": "Product Hunt"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1369,15 +1274,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5669,
-      "importance": 0.5669,
-      "importance_score": 0.5669,
+      "score": 0.5594,
+      "importance": 0.5594,
+      "importance_score": 0.5594,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9784,
+        "recency": 0.9367,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1402,125 +1307,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
-      }
-    },
-    {
-      "story_id": "story_66a17eb15cb4",
-      "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "primary_url": "https://www.producthunt.com/products/ai-usb-hub",
-      "source": "Product Hunt",
-      "source_name": "Product Hunt",
-      "sources": [
-        {
-          "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
-          "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
-          "title_zh": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备",
-          "title_en": "AI USB Hub — Let your AI agent reboot one USB device at a time",
-          "title_original": "AI USB Hub — Let your AI agent reboot one USB device at a time",
-          "summary": "Let your AI agent reboot one USB device at a time",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-usb-hub",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-30T05:44:16Z",
-          "updated_at": "2026-12-30T13:44:26Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "046fc5fc98622b4e39f69e78a6de67f8c78b691f",
-          "title": "人工智能USB集线器 / AI USB Hub",
-          "title_zh": "人工智能USB集线器",
-          "title_en": "AI USB Hub",
-          "title_original": "AI USB Hub",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-usb-hub",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T13:52:45.629000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
-          "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
-          "title_zh": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备",
-          "title_en": "AI USB Hub — Let your AI agent reboot one USB device at a time",
-          "title_original": "AI USB Hub — Let your AI agent reboot one USB device at a time",
-          "summary": "Let your AI agent reboot one USB device at a time",
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-usb-hub",
-          "source": "Product Hunt",
-          "source_name": "Product Hunt",
-          "site_id": "producthunt",
-          "published_at": "2026-12-30T05:44:16Z",
-          "updated_at": "2026-12-30T13:44:26Z",
-          "recency_basis": "updated_at"
-        },
-        {
-          "id": "046fc5fc98622b4e39f69e78a6de67f8c78b691f",
-          "title": "人工智能USB集线器 / AI USB Hub",
-          "title_zh": "人工智能USB集线器",
-          "title_en": "AI USB Hub",
-          "title_original": "AI USB Hub",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.producthunt.com/products/ai-usb-hub",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-30T13:52:45.629000Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5927,
-      "importance": 0.5927,
-      "importance_score": 0.5927,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.9919,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T13:44:26Z",
-      "latest_at": "2026-12-30T13:52:45.629000Z",
-      "primary_item": {
-        "id": "8c1340b3e1e8128ac53ae855a9c428aea5ee99b3",
-        "title": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备 / AI USB Hub — Let your AI agent reboot one USB device at a time",
-        "title_zh": "AI USB Hub — 让您的 AI 代理一次重启一个 USB 设备",
-        "title_en": "AI USB Hub — Let your AI agent reboot one USB device at a time",
-        "title_original": "AI USB Hub — Let your AI agent reboot one USB device at a time",
-        "summary": "Let your AI agent reboot one USB device at a time",
-        "recommend_reason_zh": null,
-        "url": "https://www.producthunt.com/products/ai-usb-hub",
-        "source": "Product Hunt",
-        "source_name": "Product Hunt"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1671,15 +1458,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5529,
-      "importance": 0.5529,
-      "importance_score": 0.5529,
+      "score": 0.5471,
+      "importance": 0.5471,
+      "importance_score": 0.5471,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7618,
+        "recency": 0.7293,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1704,7 +1491,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1822,15 +1609,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.552,
-      "importance": 0.552,
-      "importance_score": 0.552,
+      "score": 0.5452,
+      "importance": 0.5452,
+      "importance_score": 0.5452,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8957,
+        "recency": 0.8576,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1855,7 +1642,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
+      }
+    },
+    {
+      "story_id": "story_e481151fe6cd",
+      "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "primary_url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "9eacf00d55b84ebf90e0323a5f3e57230884262a",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "de34e3b00a1b2c4b48e1fc862bf33172f86e7994",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51120164",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "9eacf00d55b84ebf90e0323a5f3e57230884262a",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "de34e3b00a1b2c4b48e1fc862bf33172f86e7994",
+          "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+          "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51120164",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T15:42:51Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5417,
+      "importance": 0.5417,
+      "importance_score": 0.5417,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9771,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T15:42:51Z",
+      "latest_at": "2026-12-30T15:42:51Z",
+      "primary_item": {
+        "id": "9eacf00d55b84ebf90e0323a5f3e57230884262a",
+        "title": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子 / Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "title_zh": "西班牙逮捕涉嫌对交通管理局进行人工智能网络攻击的男子",
+        "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "title_original": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -1973,15 +1878,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5453,
-      "importance": 0.5453,
-      "importance_score": 0.5453,
+      "score": 0.5387,
+      "importance": 0.5387,
+      "importance_score": 0.5387,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8584,
+        "recency": 0.8218,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2006,7 +1911,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -2124,15 +2029,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5447,
-      "importance": 0.5447,
-      "importance_score": 0.5447,
+      "score": 0.5382,
+      "importance": 0.5382,
+      "importance_score": 0.5382,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8551,
+        "recency": 0.8186,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2157,7 +2062,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     },
     {
@@ -2209,21 +2114,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9173,
+        "recency": 0.8782,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-30T08:19:33.187428Z",
       "latest_at": "2026-12-30T08:19:33.187428Z",
@@ -2243,7 +2147,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-30T14:22:16.276201Z"
+        "scored_at": "2026-12-30T17:23:16.822482Z"
+      }
+    },
+    {
+      "story_id": "story_48b979c2e6ca",
+      "title": "人们对 Claude 的信任正在减弱",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "primary_url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "source": "daringfireball.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c3caa9c22d13598148ee9f77f8417709a98ba562",
+          "title": "人们对 Claude 的信任正在减弱",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": null,
+          "title_original": "人们对 Claude 的信任正在减弱",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "daringfireball.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T09:35:50.456000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e0d70a38a7ce996c147a28ccd5c980f6827f9b3c",
+          "title": "人们对 Claude 的信任正在减弱 / Trust in Claude Is Eroding",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": "Trust in Claude Is Eroding",
+          "title_original": "Trust in Claude Is Eroding",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:46:58Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "daringfireball.net"
+      ],
+      "items": [
+        {
+          "id": "c3caa9c22d13598148ee9f77f8417709a98ba562",
+          "title": "人们对 Claude 的信任正在减弱",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": null,
+          "title_original": "人们对 Claude 的信任正在减弱",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "daringfireball.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T09:35:50.456000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "e0d70a38a7ce996c147a28ccd5c980f6827f9b3c",
+          "title": "人们对 Claude 的信任正在减弱 / Trust in Claude Is Eroding",
+          "title_zh": "人们对 Claude 的信任正在减弱",
+          "title_en": "Trust in Claude Is Eroding",
+          "title_original": "Trust in Claude Is Eroding",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-29T20:46:58Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5268,
+      "importance": 0.5268,
+      "importance_score": 0.5268,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8945,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-29T20:46:58Z",
+      "latest_at": "2026-12-30T09:35:50.456000Z",
+      "primary_item": {
+        "id": "c3caa9c22d13598148ee9f77f8417709a98ba562",
+        "title": "人们对 Claude 的信任正在减弱",
+        "title_zh": "人们对 Claude 的信任正在减弱",
+        "title_en": null,
+        "title_original": "人们对 Claude 的信任正在减弱",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+        "source": "daringfireball.net",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-30T17:23:16.822482Z"
       }
     }
   ]
