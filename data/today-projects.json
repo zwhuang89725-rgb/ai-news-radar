@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:21:49.002660Z",
+  "generated_at": "2026-12-31T08:21:50.242100Z",
   "date": "2026-12-31",
   "total_items": 4,
   "items": [
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-31T05:18:04.846840Z"
+      "observed_at": "2026-12-31T08:18:03.058997Z"
     },
     {
-      "id": "project_6314c0cc0c3d",
-      "project_name": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "summary": "Build reusable AI workflows for image, video and 3D",
+      "id": "project_244de21722e8",
+      "project_name": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "summary": "Search 250M+ people directly in ChatGPT and Claude",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Build reusable AI workflows for image, video and 3D」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Build reusable AI workflows for image, video and 3D\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-29T09:56:25Z",
-      "updated_at": "2026-12-31T04:16:10Z",
+      "recommend_reason_zh": "体验它主打的「Search 250M+ people directly in ChatGPT and Claude」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Search 250M+ people directly in ChatGPT and Claude\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-29T18:03:33Z",
+      "updated_at": "2026-12-31T08:20:52Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-31T05:21:40.166675Z"
+      "observed_at": "2026-12-31T08:21:41.297810Z"
     },
     {
       "id": "project_89c956ab1bb3",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2026-12-31T05:18:04.846840Z"
+      "observed_at": "2026-12-31T08:18:03.058997Z"
     },
     {
-      "id": "project_495070aac20f",
-      "project_name": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "summary": "Let your AI agent reboot one USB device at a time",
+      "id": "project_37ab8436cda0",
+      "project_name": "0security",
+      "url": "https://www.producthunt.com/products/0security",
+      "summary": "Open source AI agents that find and fix security holes",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Let your AI agent reboot one USB device at a time」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Let your AI agent reboot one USB device at a time\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-30T05:44:16Z",
-      "updated_at": "2026-12-31T03:37:56Z",
+      "recommend_reason_zh": "体验它主打的「Open source AI agents that find and fix security holes」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Open source AI agents that find and fix security holes\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-30T17:01:50Z",
+      "updated_at": "2026-12-31T08:10:52Z",
       "recency_basis": "updated_at",
-      "observed_at": "2026-12-31T05:21:40.166675Z"
+      "observed_at": "2026-12-31T08:21:41.297810Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 16,
-      "duration_ms": 187,
+      "duration_ms": 132,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 107,
+      "item_count": 50,
+      "duration_ms": 338,
       "error": null
     }
   ]
