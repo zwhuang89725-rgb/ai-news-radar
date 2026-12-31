@@ -1,95 +1,8 @@
 {
-  "generated_at": "2026-12-31T14:18:51.774530Z",
+  "generated_at": "2026-12-31T17:18:48.942800Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
-    {
-      "story_id": "story_f534e18353bb",
-      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
-          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
-          "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-30T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
-          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
-          "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-30T16:00:00Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7944,
-      "importance": 0.7944,
-      "importance_score": 0.7944,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7245,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-30T16:00:00Z",
-      "latest_at": "2026-12-30T16:00:00Z",
-      "primary_item": {
-        "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
-        "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-        "title_zh": "编码代理、自动化和 Git 底层：2026 年热门博客文章",
-        "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-        "title_original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
-      }
-    },
     {
       "story_id": "story_77a80dc8cc23",
       "title": "482B 参数音画同出！最强开源视频模型 MAGI-2 重磅登场",
@@ -139,15 +52,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -173,7 +86,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -225,15 +138,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -259,7 +172,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -311,15 +224,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.76,
-      "importance": 0.76,
-      "importance_score": 0.76,
+      "score": 0.7527,
+      "importance": 0.7527,
+      "importance_score": 0.7527,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9577,
+        "recency": 0.9171,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -345,7 +258,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -397,21 +310,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9168,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-31T08:18:03.058997Z",
       "latest_at": "2026-12-31T08:18:03.058997Z",
@@ -431,7 +343,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -483,21 +395,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9168,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-31T08:18:03.058997Z",
       "latest_at": "2026-12-31T08:18:03.058997Z",
@@ -517,7 +428,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -569,21 +480,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9168,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-31T08:18:03.058997Z",
       "latest_at": "2026-12-31T08:18:03.058997Z",
@@ -603,7 +513,374 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
+      }
+    },
+    {
+      "story_id": "story_22d90a99463d",
+      "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "www.nytimes.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_en": null,
+          "title_original": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T19:42:45.164000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1100a1ae0535c4814ed623b5d8eb564edfcbb604",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_en": "SpaceX covertly used Anthropic AI to train Grok",
+          "title_original": "SpaceX covertly used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9b8bab74d83382b5ae346e085e34869761a45869",
+          "title": "SpaceX 秘密使用 Anthropic AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 秘密使用 Anthropic AI 训练 Grok",
+          "title_en": "SpaceX covertly used Anthropic AI to train Grok",
+          "title_original": "SpaceX covertly used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3ba799c8583a26b0a8212eed645caa575ac68320",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_en": "SpaceX used Anthropic AI to train Grok",
+          "title_original": "SpaceX used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3ec2abe53bce2c5f1298d8bb1113419abee6e20f",
+          "title": "SpaceX 使用 Anthropic AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 使用 Anthropic AI 训练 Grok",
+          "title_en": "SpaceX used Anthropic AI to train Grok",
+          "title_original": "SpaceX used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_en": null,
+          "title_original": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T19:42:45.164000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "1100a1ae0535c4814ed623b5d8eb564edfcbb604",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_en": "SpaceX covertly used Anthropic AI to train Grok",
+          "title_original": "SpaceX covertly used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "9b8bab74d83382b5ae346e085e34869761a45869",
+          "title": "SpaceX 秘密使用 Anthropic AI 训练 Grok / SpaceX covertly used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 秘密使用 Anthropic AI 训练 Grok",
+          "title_en": "SpaceX covertly used Anthropic AI to train Grok",
+          "title_original": "SpaceX covertly used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3ba799c8583a26b0a8212eed645caa575ac68320",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "title_en": "SpaceX used Anthropic AI to train Grok",
+          "title_original": "SpaceX used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3ec2abe53bce2c5f1298d8bb1113419abee6e20f",
+          "title": "SpaceX 使用 Anthropic AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
+          "title_zh": "SpaceX 使用 Anthropic AI 训练 Grok",
+          "title_en": "SpaceX used Anthropic AI to train Grok",
+          "title_original": "SpaceX used Anthropic AI to train Grok",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T18:09:34Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.5726,
+      "importance": 0.5726,
+      "importance_score": 0.5726,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.732,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T18:09:34Z",
+      "latest_at": "2026-12-30T19:42:45.164000Z",
+      "primary_item": {
+        "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
+        "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+        "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+        "title_en": null,
+        "title_original": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "source": "www.nytimes.com",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-31T17:24:50.336655Z"
+      }
+    },
+    {
+      "story_id": "story_9ceb2ca846bc",
+      "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "primary_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "mooth.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "59724803baa15a11d54bc94498ee320569aed73e",
+          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "title_en": null,
+          "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "mooth.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-31T15:41:36.913000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3344713e9919436921aff3ac8eb810dab6c44769",
+          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
+          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
+          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T15:01:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
+          "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
+          "title_zh": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
+          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
+          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51133672",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T15:01:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "mooth.ai"
+      ],
+      "items": [
+        {
+          "id": "59724803baa15a11d54bc94498ee320569aed73e",
+          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "title_en": null,
+          "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "mooth.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-31T15:41:36.913000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3344713e9919436921aff3ac8eb810dab6c44769",
+          "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
+          "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
+          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T15:01:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "f4ab5b38e14390bde93fcf4194be11b485fffafc",
+          "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off",
+          "title_zh": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
+          "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
+          "title_original": "ChatGPT Desktop uploads local code with training and analytics off",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51133672",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T15:01:25Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5666,
+      "importance": 0.5666,
+      "importance_score": 0.5666,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9769,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T15:01:25Z",
+      "latest_at": "2026-12-31T15:41:36.913000Z",
+      "primary_item": {
+        "id": "59724803baa15a11d54bc94498ee320569aed73e",
+        "title": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+        "title_zh": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+        "title_en": null,
+        "title_original": "ChatGPT 桌面版在关闭训练和分析功能时上传本地代码",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "source": "mooth.ai",
+        "source_name": "Buzzing"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -655,21 +932,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9168,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-31T08:18:03.058997Z",
       "latest_at": "2026-12-31T08:18:03.058997Z",
@@ -689,7 +965,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -807,15 +1083,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5634,
-      "importance": 0.5634,
-      "importance_score": 0.5634,
+      "score": 0.5561,
+      "importance": 0.5561,
+      "importance_score": 0.5561,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9591,
+        "recency": 0.9185,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -840,7 +1116,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -958,15 +1234,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5634,
-      "importance": 0.5634,
-      "importance_score": 0.5634,
+      "score": 0.5561,
+      "importance": 0.5561,
+      "importance_score": 0.5561,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9591,
+        "recency": 0.9185,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -991,190 +1267,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
-      }
-    },
-    {
-      "story_id": "story_9bb3e8e99edf",
-      "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "www.nytimes.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": null,
-          "title_original": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T19:42:45.164000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3ba799c8583a26b0a8212eed645caa575ac68320",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": "SpaceX used Anthropic AI to train Grok",
-          "title_original": "SpaceX used Anthropic AI to train Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T18:09:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "496991815db562af33ca04ef77b557a5c7706009",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / Elon Musk Copied Anthropic's A.I. and Got Caught",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": "Elon Musk Copied Anthropic's A.I. and Got Caught",
-          "title_original": "Elon Musk Copied Anthropic's A.I. and Got Caught",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T16:00:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "23c1f31998e3a4e72146bb91b864d386be2aee8f",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "title_original": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "New York Times",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T15:27:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "New York Times",
-        "www.nytimes.com"
-      ],
-      "items": [
-        {
-          "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": null,
-          "title_original": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T19:42:45.164000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "3ba799c8583a26b0a8212eed645caa575ac68320",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": "SpaceX used Anthropic AI to train Grok",
-          "title_original": "SpaceX used Anthropic AI to train Grok",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T18:09:34Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "496991815db562af33ca04ef77b557a5c7706009",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / Elon Musk Copied Anthropic's A.I. and Got Caught",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": "Elon Musk Copied Anthropic's A.I. and Got Caught",
-          "title_original": "Elon Musk Copied Anthropic's A.I. and Got Caught",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T16:00:56Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "23c1f31998e3a4e72146bb91b864d386be2aee8f",
-          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-          "title_en": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "title_original": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "source": "New York Times",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-30T15:27:25Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5534,
-      "importance": 0.5534,
-      "importance_score": 0.5534,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7644,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-30T15:27:25Z",
-      "latest_at": "2026-12-30T19:42:45.164000Z",
-      "primary_item": {
-        "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
-        "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-        "title_zh": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-        "title_en": null,
-        "title_original": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "source": "www.nytimes.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -1218,7 +1311,7 @@
           "recency_basis": null
         },
         {
-          "id": "a13d6f3bbb6b2de296744591b5a7357eac144ce9",
+          "id": "c02a676115ec6f2fc159443920a3729a97a347d4",
           "title": "Anthropic Claude Desktop 隐私集体诉讼投诉 / Anthropic Claude Desktop Privacy Class Action Complaint",
           "title_zh": "Anthropic Claude Desktop 隐私集体诉讼投诉",
           "title_en": "Anthropic Claude Desktop Privacy Class Action Complaint",
@@ -1226,9 +1319,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.hallattorneys.com/dockets/anthropic",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-31T05:56:02Z",
           "updated_at": null,
           "recency_basis": null
@@ -1237,7 +1330,7 @@
       "source_count": 3,
       "source_names": [
         "HN Algolia · AI 24h",
-        "Hacker News",
+        "Hacker News · 24h最热",
         "www.hallattorneys.com"
       ],
       "items": [
@@ -1274,7 +1367,7 @@
           "recency_basis": null
         },
         {
-          "id": "a13d6f3bbb6b2de296744591b5a7357eac144ce9",
+          "id": "c02a676115ec6f2fc159443920a3729a97a347d4",
           "title": "Anthropic Claude Desktop 隐私集体诉讼投诉 / Anthropic Claude Desktop Privacy Class Action Complaint",
           "title_zh": "Anthropic Claude Desktop 隐私集体诉讼投诉",
           "title_en": "Anthropic Claude Desktop Privacy Class Action Complaint",
@@ -1282,9 +1375,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://www.hallattorneys.com/dockets/anthropic",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-31T05:56:02Z",
           "updated_at": null,
           "recency_basis": null
@@ -1292,15 +1385,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5519,
-      "importance": 0.5519,
-      "importance_score": 0.5519,
+      "score": 0.5451,
+      "importance": 0.5451,
+      "importance_score": 0.5451,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8949,
+        "recency": 0.857,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1325,7 +1418,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
+      }
+    },
+    {
+      "story_id": "story_fd30e6b7f96c",
+      "title": "微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "primary_url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "4990ccab244efe1d90296658978092a1576e3116",
+          "title": "微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027",
+          "title_zh": "微软AI负责人：对2027年的15个预测",
+          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
+          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T16:34:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3a6dfd6ee1a7ee0486faf02126f9e29d38e70ba3",
+          "title": "微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027",
+          "title_zh": "微软AI负责人：对2027年的15个预测",
+          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
+          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51135083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T16:34:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "4990ccab244efe1d90296658978092a1576e3116",
+          "title": "微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027",
+          "title_zh": "微软AI负责人：对2027年的15个预测",
+          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
+          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T16:34:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "3a6dfd6ee1a7ee0486faf02126f9e29d38e70ba3",
+          "title": "微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027",
+          "title_zh": "微软AI负责人：对2027年的15个预测",
+          "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
+          "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51135083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-31T16:34:00Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5439,
+      "importance": 0.5439,
+      "importance_score": 0.5439,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9893,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T16:34:00Z",
+      "latest_at": "2026-12-31T16:34:00Z",
+      "primary_item": {
+        "id": "4990ccab244efe1d90296658978092a1576e3116",
+        "title": "微软AI负责人：对2027年的15个预测 / Microsoft's AI Chief: 15 predictions for 2027",
+        "title_zh": "微软AI负责人：对2027年的15个预测",
+        "title_en": "Microsoft's AI Chief: 15 predictions for 2027",
+        "title_original": "Microsoft's AI Chief: 15 predictions for 2027",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -1353,7 +1564,7 @@
           "recency_basis": null
         },
         {
-          "id": "e6c98e44febcd0abbd4aa1ed7d960717c82dca98",
+          "id": "bf5a9407629d6123f7163f8215585122ca245a67",
           "title": "请求获取您的 Claude 数据 / Request Your Claude Data",
           "title_zh": "请求获取您的 Claude 数据",
           "title_en": "Request Your Claude Data",
@@ -1361,9 +1572,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://declauding.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-31T04:22:03Z",
           "updated_at": null,
           "recency_basis": null
@@ -1387,7 +1598,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "declauding.org",
         "hackernews"
       ],
@@ -1409,7 +1620,7 @@
           "recency_basis": null
         },
         {
-          "id": "e6c98e44febcd0abbd4aa1ed7d960717c82dca98",
+          "id": "bf5a9407629d6123f7163f8215585122ca245a67",
           "title": "请求获取您的 Claude 数据 / Request Your Claude Data",
           "title_zh": "请求获取您的 Claude 数据",
           "title_en": "Request Your Claude Data",
@@ -1417,9 +1628,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://declauding.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-31T04:22:03Z",
           "updated_at": null,
           "recency_basis": null
@@ -1443,15 +1654,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.55,
-      "importance": 0.55,
-      "importance_score": 0.55,
+      "score": 0.5433,
+      "importance": 0.5433,
+      "importance_score": 0.5433,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8847,
+        "recency": 0.8472,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1476,7 +1687,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -1594,15 +1805,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5446,
-      "importance": 0.5446,
-      "importance_score": 0.5446,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8546,
+        "recency": 0.8183,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1627,7 +1838,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -1679,21 +1890,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9168,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-31T08:18:03.058997Z",
       "latest_at": "2026-12-31T08:18:03.058997Z",
@@ -1713,125 +1923,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
-      }
-    },
-    {
-      "story_id": "story_56de4c711a95",
-      "title": "请不要将 LLM 生成的代码安装到 GNU 包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "primary_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "1a5227d0d93a215ce1a8b73bb52f38899efdf6e2",
-          "title": "请不要将 LLM 生成的代码安装到 GNU 包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": "请不要将 LLM 生成的代码安装到 GNU 包中",
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "31fce9742bf445b0de37bb5fe2403a2c622aeb22",
-          "title": "请不要将 LLM 生成的代码安装到 GNU 包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": "请不要将 LLM 生成的代码安装到 GNU 包中",
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51131794",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "1a5227d0d93a215ce1a8b73bb52f38899efdf6e2",
-          "title": "请不要将 LLM 生成的代码安装到 GNU 包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": "请不要将 LLM 生成的代码安装到 GNU 包中",
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "31fce9742bf445b0de37bb5fe2403a2c622aeb22",
-          "title": "请不要将 LLM 生成的代码安装到 GNU 包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_zh": "请不要将 LLM 生成的代码安装到 GNU 包中",
-          "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51131794",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T12:16:33Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5406,
-      "importance": 0.5406,
-      "importance_score": 0.5406,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.971,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T12:16:33Z",
-      "latest_at": "2026-12-31T12:16:33Z",
-      "primary_item": {
-        "id": "1a5227d0d93a215ce1a8b73bb52f38899efdf6e2",
-        "title": "请不要将 LLM 生成的代码安装到 GNU 包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-        "title_zh": "请不要将 LLM 生成的代码安装到 GNU 包中",
-        "title_en": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-        "title_original": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -1916,15 +2008,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5352,
-      "importance": 0.5352,
-      "importance_score": 0.5352,
+      "score": 0.528,
+      "importance": 0.528,
+      "importance_score": 0.528,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9409,
+        "recency": 0.901,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1949,7 +2041,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -2067,15 +2159,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5305,
-      "importance": 0.5305,
-      "importance_score": 0.5305,
+      "score": 0.5246,
+      "importance": 0.5246,
+      "importance_score": 0.5246,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7763,
+        "recency": 0.7434,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -2100,158 +2192,125 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
-      "story_id": "story_dd3806eb9bac",
-      "title": "LLM 的工作原理：直观的可视化指南",
-      "url": "https://www.jonathanlhuang.com/llms",
-      "primary_url": "https://www.jonathanlhuang.com/llms",
-      "source": "www.jonathanlhuang.com",
-      "source_name": "Buzzing",
+      "story_id": "story_85b8abcd090d",
+      "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "primary_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "5919ea657e40c98037d64749273d2f264720edcd",
-          "title": "LLM 的工作原理：直观的可视化指南",
-          "title_zh": "LLM 的工作原理：直观的可视化指南",
-          "title_en": null,
-          "title_original": "LLM 的工作原理：直观的可视化指南",
+          "id": "73994957e17766260a54197bd68fae9bb2b2e906",
+          "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.jonathanlhuang.com/llms",
-          "source": "www.jonathanlhuang.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T17:50:37.798000Z",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T15:09:24Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "01f6387abdd424a4f3473454275dc783d49995f5",
-          "title": "LLM 的工作原理：直观的可视化指南 / How LLMs work, an intuitive and visual guide",
-          "title_zh": "LLM 的工作原理：直观的可视化指南",
-          "title_en": "How LLMs work, an intuitive and visual guide",
-          "title_original": "How LLMs work, an intuitive and visual guide",
+          "id": "5f4545c2fffefe27b720ddc9e6450a5a53926d8b",
+          "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.jonathanlhuang.com/llms",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T16:38:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5efc8420eda0e922dda6598ba829014e69b9bd2a",
-          "title": "LLM如何运作，直观且直观的指南 / How LLMs work, an intuitive and visual guide",
-          "title_zh": "LLM如何运作，直观且直观的指南",
-          "title_en": "How LLMs work, an intuitive and visual guide",
-          "title_original": "How LLMs work, an intuitive and visual guide",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51120884",
+          "url": "https://news.ycombinator.com/item?id=51133791",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-30T16:38:29Z",
+          "published_at": "2026-12-31T15:09:24Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.jonathanlhuang.com"
+        "Hacker News",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "5919ea657e40c98037d64749273d2f264720edcd",
-          "title": "LLM 的工作原理：直观的可视化指南",
-          "title_zh": "LLM 的工作原理：直观的可视化指南",
-          "title_en": null,
-          "title_original": "LLM 的工作原理：直观的可视化指南",
+          "id": "73994957e17766260a54197bd68fae9bb2b2e906",
+          "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.jonathanlhuang.com/llms",
-          "source": "www.jonathanlhuang.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-30T17:50:37.798000Z",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T15:09:24Z",
           "updated_at": null,
           "recency_basis": null
         },
         {
-          "id": "01f6387abdd424a4f3473454275dc783d49995f5",
-          "title": "LLM 的工作原理：直观的可视化指南 / How LLMs work, an intuitive and visual guide",
-          "title_zh": "LLM 的工作原理：直观的可视化指南",
-          "title_en": "How LLMs work, an intuitive and visual guide",
-          "title_original": "How LLMs work, an intuitive and visual guide",
+          "id": "5f4545c2fffefe27b720ddc9e6450a5a53926d8b",
+          "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+          "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.jonathanlhuang.com/llms",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-30T16:38:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "5efc8420eda0e922dda6598ba829014e69b9bd2a",
-          "title": "LLM如何运作，直观且直观的指南 / How LLMs work, an intuitive and visual guide",
-          "title_zh": "LLM如何运作，直观且直观的指南",
-          "title_en": "How LLMs work, an intuitive and visual guide",
-          "title_original": "How LLMs work, an intuitive and visual guide",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51120884",
+          "url": "https://news.ycombinator.com/item?id=51133791",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-30T16:38:29Z",
+          "published_at": "2026-12-31T15:09:24Z",
           "updated_at": null,
           "recency_basis": null
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5247,
-      "importance": 0.5247,
-      "importance_score": 0.5247,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5403,
+      "importance": 0.5403,
+      "importance_score": 0.5403,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7441,
-        "story_heat": 0.5
+        "recency": 0.9693,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-30T16:38:29Z",
-      "latest_at": "2026-12-30T17:50:37.798000Z",
+      "earliest_at": "2026-12-31T15:09:24Z",
+      "latest_at": "2026-12-31T15:09:24Z",
       "primary_item": {
-        "id": "5919ea657e40c98037d64749273d2f264720edcd",
-        "title": "LLM 的工作原理：直观的可视化指南",
-        "title_zh": "LLM 的工作原理：直观的可视化指南",
-        "title_en": null,
-        "title_original": "LLM 的工作原理：直观的可视化指南",
+        "id": "73994957e17766260a54197bd68fae9bb2b2e906",
+        "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "title_zh": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+        "title_en": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "title_original": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://www.jonathanlhuang.com/llms",
-        "source": "www.jonathanlhuang.com",
-        "source_name": "Buzzing"
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     },
     {
@@ -2303,21 +2362,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7526,
-      "importance": 0.7526,
-      "importance_score": 0.7526,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9168,
+        "recency": 0.878,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-31T08:18:03.058997Z",
       "latest_at": "2026-12-31T08:18:03.058997Z",
@@ -2337,7 +2395,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-31T14:22:46.605692Z"
+        "scored_at": "2026-12-31T17:24:50.336655Z"
       }
     }
   ]
