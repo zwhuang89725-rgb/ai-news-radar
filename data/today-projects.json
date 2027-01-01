@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:24:12.286446Z",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-01T17:21:26.730575Z",
+  "date": "2027-01-02",
   "total_items": 4,
   "items": [
     {
@@ -15,21 +15,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2027-01-01T14:18:00.449744Z"
+      "observed_at": "2027-01-01T17:17:21.676038Z"
     },
     {
-      "id": "project_566bf4d43fa8",
-      "project_name": "Skope",
-      "url": "https://www.producthunt.com/products/skope-4",
-      "summary": "Give your AI agent taste in design",
+      "id": "project_799d7395d3f7",
+      "project_name": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude",
+      "summary": "Turn one phone into a two-way voice translator",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Give your AI agent taste in design」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Give your AI agent taste in design\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-31T08:56:40Z",
-      "updated_at": "2027-01-01T14:21:37Z",
+      "recommend_reason_zh": "体验它主打的「Turn one phone into a two-way voice translator」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Turn one phone into a two-way voice translator\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-28T19:29:53Z",
+      "updated_at": "2027-01-01T17:20:15Z",
       "recency_basis": "updated_at",
-      "observed_at": "2027-01-01T14:24:03.688195Z"
+      "observed_at": "2027-01-01T17:21:15.182000Z"
     },
     {
       "id": "project_9eb0b2fa15a1",
@@ -43,21 +43,21 @@
       "published_at": null,
       "updated_at": null,
       "recency_basis": null,
-      "observed_at": "2027-01-01T14:18:00.449744Z"
+      "observed_at": "2027-01-01T17:17:21.676038Z"
     },
     {
-      "id": "project_799d7395d3f7",
-      "project_name": "Claude Live Translation",
-      "url": "https://www.producthunt.com/products/claude",
-      "summary": "Turn one phone into a two-way voice translator",
+      "id": "project_566bf4d43fa8",
+      "project_name": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "summary": "Give your AI agent taste in design",
       "site_id": "producthunt",
       "site_name": "Product Hunt",
-      "recommend_reason_zh": "体验它主打的「Turn one phone into a two-way voice translator」，看看是否解决你当前的问题。",
-      "recommend_reason_en": "Try what it promises (\"Turn one phone into a two-way voice translator\") and see whether it solves a problem you have right now.",
-      "published_at": "2026-12-28T19:29:53Z",
-      "updated_at": "2027-01-01T14:21:32Z",
+      "recommend_reason_zh": "体验它主打的「Give your AI agent taste in design」，看看是否解决你当前的问题。",
+      "recommend_reason_en": "Try what it promises (\"Give your AI agent taste in design\") and see whether it solves a problem you have right now.",
+      "published_at": "2026-12-31T08:56:40Z",
+      "updated_at": "2027-01-01T17:19:48Z",
       "recency_basis": "updated_at",
-      "observed_at": "2027-01-01T14:24:03.688195Z"
+      "observed_at": "2027-01-01T17:21:15.182000Z"
     }
   ],
   "sources": [
@@ -66,15 +66,15 @@
       "site_name": "GitHub Trending",
       "ok": true,
       "item_count": 15,
-      "duration_ms": 232,
+      "duration_ms": 210,
       "error": null
     },
     {
       "site_id": "producthunt",
       "site_name": "Product Hunt",
       "ok": true,
-      "item_count": 49,
-      "duration_ms": 127,
+      "item_count": 48,
+      "duration_ms": 162,
       "error": null
     }
   ]
