@@ -1,8 +1,159 @@
 {
-  "generated_at": "2027-01-02T02:18:35.158733Z",
+  "generated_at": "2027-01-02T05:17:45.455583Z",
   "window_hours": 24,
-  "total_items": 18,
+  "total_items": 15,
   "items": [
+    {
+      "story_id": "story_e0fccc8b634f",
+      "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 的 2026 年：工具循环之年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "title_zh": "LLM 的 2026 年：工具循环之年",
+          "title_en": null,
+          "title_original": "LLM 的 2026 年：工具循环之年",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Simon Willison",
+        "hackernews",
+        "simonwillison.net"
+      ],
+      "items": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 的 2026 年：工具循环之年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "d0f9cd16c68807036861cc322c21856f144ea0e2",
+          "title": "LLM 的 2026 年：工具循环之年",
+          "title_zh": "LLM 的 2026 年：工具循环之年",
+          "title_en": null,
+          "title_original": "LLM 的 2026 年：工具循环之年",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "simonwillison.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T04:43:52.633000Z",
+          "updated_at": null,
+          "recency_basis": null
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "title_zh": "LLM 2026 年：循环工具年",
+          "title_en": "2026 in LLMs: The year of tools in a loop",
+          "title_original": "2026 in LLMs: The year of tools in a loop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z",
+          "updated_at": null,
+          "recency_basis": null
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.622,
+      "importance": 0.622,
+      "importance_score": 0.622,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.5112,
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.926,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T23:58:18Z",
+      "latest_at": "2027-01-02T04:43:52.633000Z",
+      "primary_item": {
+        "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+        "title": "LLM 的 2026 年：工具循环之年 / 2026 in LLMs: The year of tools in a loop",
+        "title_zh": "LLM 的 2026 年：工具循环之年",
+        "title_en": "2026 in LLMs: The year of tools in a loop",
+        "title_original": "2026 in LLMs: The year of tools in a loop",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2027-01-02T05:22:21.121462Z"
+      }
+    },
     {
       "story_id": "story_8448081cced3",
       "title": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方 / Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -85,15 +236,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6052,
-      "importance": 0.6052,
-      "importance_score": 0.6052,
+      "score": 0.5986,
+      "importance": 0.5986,
+      "importance_score": 0.5986,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.8735,
+        "recency": 0.8367,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -118,125 +269,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
-      }
-    },
-    {
-      "story_id": "story_e0fccc8b634f",
-      "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-      "source": "Simon Willison",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
-          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "title_zh": "LLM 2026 年：循环工具年",
-          "title_en": "2026 in LLMs: The year of tools in a loop",
-          "title_original": "2026 in LLMs: The year of tools in a loop",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-          "source": "Simon Willison",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2027-01-01T23:58:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
-          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "title_zh": "LLM 2026 年：循环工具年",
-          "title_en": "2026 in LLMs: The year of tools in a loop",
-          "title_original": "2026 in LLMs: The year of tools in a loop",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51154827",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-02T01:14:47Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Simon Willison",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
-          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "title_zh": "LLM 2026 年：循环工具年",
-          "title_en": "2026 in LLMs: The year of tools in a loop",
-          "title_original": "2026 in LLMs: The year of tools in a loop",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-          "source": "Simon Willison",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2027-01-01T23:58:18Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
-          "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-          "title_zh": "LLM 2026 年：循环工具年",
-          "title_en": "2026 in LLMs: The year of tools in a loop",
-          "title_original": "2026 in LLMs: The year of tools in a loop",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51154827",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-02T01:14:47Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6044,
-      "importance": 0.6044,
-      "importance_score": 0.6044,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5112,
-        "source_tier": 0.5,
-        "ai_relevance": 0.71,
-        "recency": 0.9668,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T23:58:18Z",
-      "latest_at": "2027-01-02T01:14:47Z",
-      "primary_item": {
-        "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
-        "title": "LLM 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
-        "title_zh": "LLM 2026 年：循环工具年",
-        "title_en": "2026 in LLMs: The year of tools in a loop",
-        "title_original": "2026 in LLMs: The year of tools in a loop",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
-        "source": "Simon Willison",
-        "source_name": "OPML RSS"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -260,7 +293,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T02:12:32Z",
+          "updated_at": "2027-01-02T05:07:10Z",
           "recency_basis": "updated_at"
         },
         {
@@ -299,7 +332,7 @@
           "source_name": "Product Hunt",
           "site_id": "producthunt",
           "published_at": "2026-12-28T19:29:53Z",
-          "updated_at": "2027-01-02T02:12:32Z",
+          "updated_at": "2027-01-02T05:07:10Z",
           "recency_basis": "updated_at"
         },
         {
@@ -321,15 +354,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5939,
-      "importance": 0.5939,
-      "importance_score": 0.5939,
+      "score": 0.5937,
+      "importance": 0.5937,
+      "importance_score": 0.5937,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9985,
+        "recency": 0.9975,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -337,7 +370,7 @@
         "multi_source"
       ],
       "earliest_at": "2027-01-01T14:24:03.194000Z",
-      "latest_at": "2027-01-02T02:12:32Z",
+      "latest_at": "2027-01-02T05:07:10Z",
       "primary_item": {
         "id": "041100f23a5c98e78aa21a52efefa7d22db34ed7",
         "title": "Claude Live Translation — 将一部手机变成双向语音翻译器 / Claude Live Translation — Turn one phone into a two-way voice translator",
@@ -354,7 +387,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -472,15 +505,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5675,
-      "importance": 0.5675,
-      "importance_score": 0.5675,
+      "score": 0.56,
+      "importance": 0.56,
+      "importance_score": 0.56,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9817,
+        "recency": 0.9402,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -505,7 +538,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -623,15 +656,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5654,
-      "importance": 0.5654,
-      "importance_score": 0.5654,
+      "score": 0.558,
+      "importance": 0.558,
+      "importance_score": 0.558,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9701,
+        "recency": 0.9292,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -656,7 +689,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -741,15 +774,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5918,
-      "importance": 0.5918,
-      "importance_score": 0.5918,
+      "score": 0.5843,
+      "importance": 0.5843,
+      "importance_score": 0.5843,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9868,
+        "recency": 0.9451,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -774,7 +807,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -859,15 +892,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5591,
-      "importance": 0.5591,
-      "importance_score": 0.5591,
+      "score": 0.553,
+      "importance": 0.553,
+      "importance_score": 0.553,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8051,
+        "recency": 0.7711,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -892,7 +925,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -920,7 +953,7 @@
           "recency_basis": null
         },
         {
-          "id": "9a13d9b518f10dd5601a0c1a62ed22c0ca3948b2",
+          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
           "title": "SpaceX取得所有输入Grok内容的版权 / SpaceX takes ownership of all inputs to Grok",
           "title_zh": "SpaceX取得所有输入Grok内容的版权",
           "title_en": "SpaceX takes ownership of all inputs to Grok",
@@ -928,9 +961,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T17:37:41Z",
           "updated_at": null,
           "recency_basis": null
@@ -954,7 +987,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "twitter.com"
       ],
@@ -976,7 +1009,7 @@
           "recency_basis": null
         },
         {
-          "id": "9a13d9b518f10dd5601a0c1a62ed22c0ca3948b2",
+          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
           "title": "SpaceX取得所有输入Grok内容的版权 / SpaceX takes ownership of all inputs to Grok",
           "title_zh": "SpaceX取得所有输入Grok内容的版权",
           "title_en": "SpaceX takes ownership of all inputs to Grok",
@@ -984,9 +1017,9 @@
           "summary": null,
           "recommend_reason_zh": null,
           "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T17:37:41Z",
           "updated_at": null,
           "recency_basis": null
@@ -1010,15 +1043,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.555,
-      "importance": 0.555,
-      "importance_score": 0.555,
+      "score": 0.5481,
+      "importance": 0.5481,
+      "importance_score": 0.5481,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9121,
+        "recency": 0.8736,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1043,7 +1076,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -1161,15 +1194,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5531,
-      "importance": 0.5531,
-      "importance_score": 0.5531,
+      "score": 0.5462,
+      "importance": 0.5462,
+      "importance_score": 0.5462,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9017,
+        "recency": 0.8636,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1194,7 +1227,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -1312,15 +1345,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5488,
-      "importance": 0.5488,
-      "importance_score": 0.5488,
+      "score": 0.5421,
+      "importance": 0.5421,
+      "importance_score": 0.5421,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8777,
+        "recency": 0.8407,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1345,7 +1378,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -1463,15 +1496,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.547,
-      "importance": 0.547,
-      "importance_score": 0.547,
+      "score": 0.5404,
+      "importance": 0.5404,
+      "importance_score": 0.5404,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8676,
+        "recency": 0.831,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1496,7 +1529,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -1581,15 +1614,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5397,
-      "importance": 0.5397,
-      "importance_score": 0.5397,
+      "score": 0.5324,
+      "importance": 0.5324,
+      "importance_score": 0.5324,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9664,
+        "recency": 0.9256,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1614,7 +1647,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -1732,15 +1765,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.531,
-      "importance": 0.531,
-      "importance_score": 0.531,
+      "score": 0.5251,
+      "importance": 0.5251,
+      "importance_score": 0.5251,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.779,
+        "recency": 0.7461,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1765,361 +1798,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
-      }
-    },
-    {
-      "story_id": "story_31d842c5e5cf",
-      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "support.claude.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": null,
-          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "support.claude.com"
-      ],
-      "items": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": null,
-          "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "title_en": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "title_original": "Chat titles and location data erroneously shared with fraud prevention provider",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5238,
-      "importance": 0.5238,
-      "importance_score": 0.5238,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8777,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:25:31Z",
-      "latest_at": "2027-01-01T17:16:36.370000Z",
-      "primary_item": {
-        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "title_zh": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "title_en": null,
-        "title_original": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-        "source": "support.claude.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
-      }
-    },
-    {
-      "story_id": "story_0f35c8c146d0",
-      "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "primary_url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-          "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "title_zh": "Anthropic 表示已将 2 年的用户数据发送给外部公司",
-          "title_en": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "title_original": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T06:52:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_zh": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据",
-          "title_en": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_original": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:53:16Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-          "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "title_zh": "Anthropic 表示已将 2 年的用户数据发送给外部公司",
-          "title_en": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "title_original": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T06:52:09Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "db59f914a6e374c1e499cd56d34d7f0b500b3a77",
-          "title": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_zh": "Anthropic 称其“无意”向外部公司发送了 2 年的用户数据",
-          "title_en": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "title_original": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:53:16Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5017,
-      "importance": 0.5017,
-      "importance_score": 0.5017,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7552,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T04:53:16Z",
-      "latest_at": "2027-01-01T06:52:09Z",
-      "primary_item": {
-        "id": "67fbca14bb4f84803260153c2de1c4dcc7c441c6",
-        "title": "Anthropic 表示已将 2 年的用户数据发送给外部公司 / Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-        "title_zh": "Anthropic 表示已将 2 年的用户数据发送给外部公司",
-        "title_en": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-        "title_original": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
-      }
-    },
-    {
-      "story_id": "story_fcb0c671cd07",
-      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-      "url": "https://news.ycombinator.com/item?id=51142955",
-      "primary_url": "https://news.ycombinator.com/item?id=51142955",
-      "source": "hackernews",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51142955",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51142955",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        },
-        {
-          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
-          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-          "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T04:39:29Z",
-          "updated_at": null,
-          "recency_basis": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4975,
-      "importance": 0.4975,
-      "importance_score": 0.4975,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7315,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T04:39:29Z",
-      "latest_at": "2027-01-01T04:39:29Z",
-      "primary_item": {
-        "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
-        "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
-        "title_zh": "我，机器人 – 第 10 部分：可避免的冲突 (2012)",
-        "title_en": "I, Robot – part 10: The Avoidable Conflict (2012)",
-        "title_original": "I, Robot – part 10: The Avoidable Conflict (2012)",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://news.ycombinator.com/item?id=51142955",
-        "source": "hackernews",
-        "source_name": "NewsNow"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 0,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -2204,15 +1883,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5269,
-      "importance": 0.5269,
-      "importance_score": 0.5269,
+      "score": 0.5201,
+      "importance": 0.5201,
+      "importance_score": 0.5201,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8948,
+        "recency": 0.8571,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2237,7 +1916,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     },
     {
@@ -2322,15 +2001,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5167,
-      "importance": 0.5167,
-      "importance_score": 0.5167,
+      "score": 0.5103,
+      "importance": 0.5103,
+      "importance_score": 0.5103,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8381,
+        "recency": 0.8027,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -2355,7 +2034,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2027-01-02T02:22:31.525964Z"
+        "scored_at": "2027-01-02T05:22:21.121462Z"
       }
     }
   ]
